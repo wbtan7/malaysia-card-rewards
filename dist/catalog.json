@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T17:15:51Z",
-  "cardCount": 45,
+  "generatedAt": "2026-12-03T17:16:21Z",
+  "cardCount": 46,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -3891,6 +3891,62 @@
           "notes": "RM1,500 statement-month eligible spend unlocks 10%, capped RM15 each for petrol, selected grocers, dining and Grab. Below threshold: 0.2%.",
           "lastVerified": "2026-11-07",
           "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bank-islam-visa-ptptn-debit-i",
+      "cardName": "Bank Islam Visa PTPTN Debit Card-i",
+      "issuer": "Bank Islam",
+      "issuerId": "bankislam-my",
+      "cardType": "DEBIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "notes": "Earn on eligible local and foreign retail purchases. This is a 0.5% PTPTN e-voucher comparison value, not cash. The bank automatically redeems in blocks of 2,000 TruPoints for RM10 vouchers credited to Simpan SSPN Prime or the PTPTN loan account where applicable. Redemption is monthly, not per purchase; blocks, expiry, and account eligibility are not simulated. Exclude cash withdrawals, fees, service tax, FPX, JomPAY, transfers, e-wallet transactions, and SSPN deposits or loan repayments. MCC and merchant hints cannot identify all excluded payments.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TruPoint/RM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.005
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4829",
+            "6010",
+            "6011",
+            "6540"
+          ],
+          "merchantsExclude": [
+            "PTPTN",
+            "SSPN",
+            "JomPAY",
+            "FPX"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankislam.com/wp-content/uploads/PDS-Debit-BI-Effective-16-July-2025.pdf#page=6",
+          "lastVerified": "2026-12-03",
+          "notes": "Debit product disclosure confirms earn rate and PTPTN-only redemption value."
+        },
+        {
+          "url": "https://www.bankislam.com/wp-content/uploads/TC-BANK-ISLAM-VISA-PTPTN-DEBIT-CARD-i.pdf#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Clauses 2.2 and 2.3 confirm eligible spending, exclusions, and automatic PTPTN redemption blocks."
+        },
+        {
+          "url": "https://www.bankislam.com/wp-content/uploads/FREQUENTLY-ASKED-QUESTIONS-FOR-BANK-ISLAM-VISA-PTPTN-DEBIT-CARD-i-.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer FAQ confirms the debit variant, reward and non-cash restrictions."
         }
       ]
     },
