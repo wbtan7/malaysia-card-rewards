@@ -1,0 +1,59 @@
+{
+  "id": "youtrip-malaysia",
+  "cardName": "YouTrip Malaysia",
+  "issuer": "YouTrip",
+  "cardType": "PREPAID",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "colorHex": "#6C3CE9",
+  "cycle": "CALENDAR",
+  "minMonthlySpend": 0.0,
+  "maxMonthlyCashbackCap": 25.0,
+  "fxFeePercent": 0.0,
+  "searchAliases": [
+    "youtrip",
+    "travel",
+    "prepaid",
+    "multi-currency"
+  ],
+  "notes": "Early Access launched Dec 2026: 3% cashback on overseas in-store foreign-currency spend for first 6 months, capped RM25/calendar month, 0% FX across 150+ currencies.",
+  "rules": [
+    {
+      "categoryName": "Overseas In-Store (3% Promo)",
+      "ratePercent": 3.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 25.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": true,
+        "onlineOnly": false,
+        "overseasOnly": true
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "validFrom": "2026-12-02"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.you.co/my/",
+      "notes": "3% overseas in-store foreign-currency cashback capped RM25/calendar month for first 6 months; 0% FX fee.",
+      "lastVerified": "2026-12-03",
+      "contentHash": null
+    }
+  ]
+}

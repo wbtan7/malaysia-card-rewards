@@ -1,0 +1,210 @@
+{
+  "id": "cimb-petronas-visa-infinite-i",
+  "cardName": "CIMB Petronas Visa Infinite-i",
+  "issuer": "CIMB",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "colorHex": "#7B1FA2",
+  "cycle": "STATEMENT",
+  "minMonthlySpend": 1500.0,
+  "maxMonthlyCashbackCap": 0.0,
+  "searchAliases": [
+    "cimb",
+    "octo",
+    "petronas",
+    "setel"
+  ],
+  "notes": "Tier depends on qualifying statement balance (RM1,500-3,999 vs RM4,000+).",
+  "rules": [
+    {
+      "categoryName": "Petrol (Petronas & Setel)",
+      "ratePercent": 12.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 60.0,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5541",
+        "5542",
+        "6540"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "minCycleSpend": 4000.0,
+      "lowerTierRate": 6.0,
+      "merchantsInclude": [
+        "Petronas",
+        "Setel",
+        "PDB",
+        "PSS"
+      ],
+      "merchantsExclude": [
+        "Shell",
+        "Caltex",
+        "Petron",
+        "BHP",
+        "BPC"
+      ],
+      "appPackageName": "com.setel.biz"
+    },
+    {
+      "categoryName": "Dining",
+      "ratePercent": 6.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 60.0,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5813",
+        "5814",
+        "5921"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "sharedCapGroup": "dining-groceries-parking",
+      "minCycleSpend": 4000.0,
+      "lowerTierRate": 3.0
+    },
+    {
+      "categoryName": "Groceries",
+      "ratePercent": 6.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 60.0,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5411",
+        "5422",
+        "5451"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "sharedCapGroup": "dining-groceries-parking",
+      "minCycleSpend": 4000.0,
+      "lowerTierRate": 3.0
+    },
+    {
+      "categoryName": "Cashless Parking",
+      "ratePercent": 6.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 60.0,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "7523"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "sharedCapGroup": "dining-groceries-parking",
+      "minCycleSpend": 4000.0,
+      "lowerTierRate": 3.0
+    },
+    {
+      "categoryName": "Overseas Spend",
+      "ratePercent": 1.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": true
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.cimb.com.my/content/dam/cimb/personal/documents/tnc/cards/credit-card/islamic/cimb-petronas-visa-infinite-i-tnc-eng.pdf",
+      "notes": "RM1,500-3,999 statement balance: 6% Petronas/Setel, 3% dining/groceries/parking. RM4,000+: 12% / 6%. Caps RM60 petrol + RM60 shared.",
+      "lastVerified": "2026-11-07",
+      "contentHash": null
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "gx-card",
+  "cardName": "GX Card",
+  "issuer": "GXBank",
+  "cardType": "DEBIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "colorHex": "#4B22F4",
+  "cycle": "CALENDAR",
+  "minMonthlySpend": 0.0,
+  "maxMonthlyCashbackCap": 0.0,
+  "fxFeePercent": 0.0,
+  "searchAliases": [
+    "gx",
+    "gxbank",
+    "digital",
+    "debit",
+    "travel"
+  ],
+  "rules": [
+    {
+      "categoryName": "Overseas In-Store (1%)",
+      "ratePercent": 1.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": true,
+        "onlineOnly": false,
+        "overseasOnly": true
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "validUntil": "2026-12-31"
+    },
+    {
+      "categoryName": "Other eligible retail",
+      "ratePercent": 0.1,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://gxbank.my/debit-card",
+      "notes": "Unlimited 1% overseas in-store cashback with 0% FX markup (through 31 Dec 2026) + unlimited 0.1% local retail cashback.",
+      "lastVerified": "2026-12-03",
+      "contentHash": null
+    }
+  ]
+}

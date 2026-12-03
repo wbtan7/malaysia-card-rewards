@@ -1,0 +1,57 @@
+{
+  "id": "public-bank-quantum-visa",
+  "cardName": "Public Bank Quantum Visa",
+  "issuer": "Public Bank",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "colorHex": "#D32F2F",
+  "cycle": "STATEMENT",
+  "minMonthlySpend": 0.0,
+  "maxMonthlyCashbackCap": 20.0,
+  "searchAliases": [
+    "pb",
+    "pbb",
+    "pbe",
+    "quantum"
+  ],
+  "rules": [
+    {
+      "categoryName": "Contactless Spend",
+      "ratePercent": 1.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 20.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": true,
+        "physicalPosOnly": true,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "minTxAmount": 100.0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pbebank.com/en/cards/our-cards/pb-quantum-credit-cards-2/",
+      "notes": "1% contactless cashback, minimum RM100 per transaction, capped RM20 per statement cycle.",
+      "lastVerified": "2026-11-07",
+      "contentHash": null
+    }
+  ]
+}

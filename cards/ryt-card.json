@@ -1,0 +1,58 @@
+{
+  "id": "ryt-card",
+  "cardName": "Ryt Card",
+  "issuer": "Ryt Bank",
+  "cardType": "DEBIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "colorHex": "#1A3BFF",
+  "cycle": "CALENDAR",
+  "minMonthlySpend": 0.0,
+  "maxMonthlyCashbackCap": 0.0,
+  "fxFeePercent": 0.0,
+  "searchAliases": [
+    "ryt",
+    "rytbank",
+    "digital",
+    "debit",
+    "travel"
+  ],
+  "rules": [
+    {
+      "categoryName": "Overseas In-Store (1.2%)",
+      "ratePercent": 1.2,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": true,
+        "onlineOnly": false,
+        "overseasOnly": true
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rytbank.my/ryt-card",
+      "notes": "Unlimited 1.2% cashback on eligible overseas in-store spend.",
+      "lastVerified": "2026-12-03",
+      "contentHash": null
+    }
+  ]
+}

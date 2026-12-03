@@ -1,0 +1,200 @@
+{
+  "id": "uob-one-platinum",
+  "cardName": "UOB One Platinum",
+  "issuer": "UOB",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "colorHex": "#003366",
+  "cycle": "STATEMENT",
+  "minMonthlySpend": 1500.0,
+  "maxMonthlyCashbackCap": 0.0,
+  "searchAliases": [
+    "uob one visa",
+    "uob"
+  ],
+  "rules": [
+    {
+      "categoryName": "Petrol",
+      "ratePercent": 10.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15.0,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5541",
+        "5542"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryName": "Dining",
+      "ratePercent": 10.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15.0,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5812",
+        "5814"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryName": "Groceries",
+      "ratePercent": 10.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15.0,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5411"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "merchantsInclude": [
+        "AEON",
+        "Ben's Independent Grocer",
+        "Cold Storage",
+        "Econsave",
+        "Everise",
+        "Giant",
+        "Jaya Grocer",
+        "Lotus",
+        "Tesco",
+        "Mercato",
+        "Mydin",
+        "Servay",
+        "Village Grocer",
+        "Maxvalue",
+        "The Food Merchant"
+      ]
+    },
+    {
+      "categoryName": "Grab",
+      "ratePercent": 10.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15.0,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "4121",
+        "4215",
+        "5814",
+        "5499",
+        "6540",
+        "4789"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "requiresApp": true,
+      "appPackageName": "com.grabtaxi.passenger"
+    },
+    {
+      "categoryName": "Other eligible retail",
+      "ratePercent": 0.2,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.uob.com.my/assets/web-resources/personal/pdf/cards/credit-cards/one-card/one-card-tnc-eng.pdf",
+      "notes": "RM1,500 statement-month eligible spend unlocks 10%, capped RM15 each for petrol, selected grocers, dining and Grab. Below threshold: 0.2%.",
+      "lastVerified": "2026-11-07",
+      "contentHash": null
+    }
+  ]
+}

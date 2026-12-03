@@ -1,0 +1,41 @@
+name: Validate and Build Catalog
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install jsonschema
+        run: pip install --quiet jsonschema
+
+      - name: Validate cards and build catalog
+        run: python3 scripts/build_catalog.py
+
+      - name: Verify catalog.json is up to date (ignoring generatedAt)
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, sys
+          cur = json.loads(open("dist/catalog.json", encoding="utf-8").read())
+          head_raw = subprocess.check_output(["git", "show", "HEAD:dist/catalog.json"], text=True)
+          head = json.loads(head_raw)
+          cur.pop("generatedAt", None)
+          head.pop("generatedAt", None)
+          if cur != head:
+              print("dist/catalog.json is out of date. Run `python3 scripts/build_catalog.py` and commit the result.", file=sys.stderr)
+              sys.exit(1)
+          print(f"dist/catalog.json matches cards/ ({cur['cardCount']} cards).")
+          PY

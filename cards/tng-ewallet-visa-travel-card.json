@@ -1,0 +1,150 @@
+{
+  "id": "tng-ewallet-visa-travel-card",
+  "cardName": "TNG eWallet Visa Travel Card",
+  "issuer": "Touch 'n Go",
+  "cardType": "PREPAID",
+  "network": "VISA",
+  "currency": "MYR",
+  "colorHex": "#005EB8",
+  "cycle": "CALENDAR",
+  "minMonthlySpend": 0.0,
+  "maxMonthlyCashbackCap": 0.0,
+  "fxFeePercent": 0.0,
+  "searchAliases": [
+    "tng",
+    "tngd",
+    "travel",
+    "prepaid",
+    "visa"
+  ],
+  "notes": "Travel Cashback Campaign 3.0 until 31 Dec 2026. Separate limited-redemption travel vouchers can be configured with maxRedemptionsPerCycle.",
+  "rules": [
+    {
+      "categoryName": "Overseas In-Store (RM300+)",
+      "ratePercent": 3.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": true,
+        "onlineOnly": false,
+        "overseasOnly": true
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "minTxAmount": 300.0,
+      "validUntil": "2026-12-31"
+    },
+    {
+      "categoryName": "Overseas In-Store (RM150-299)",
+      "ratePercent": 1.5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": true,
+        "onlineOnly": false,
+        "overseasOnly": true
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "minTxAmount": 150.0,
+      "validUntil": "2026-12-31"
+    },
+    {
+      "categoryName": "Overseas In-Store (RM2-149)",
+      "ratePercent": 0.5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": true,
+        "onlineOnly": false,
+        "overseasOnly": true
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "minTxAmount": 2.0,
+      "validUntil": "2026-12-31"
+    },
+    {
+      "categoryName": "Overseas Online (Wed 1%)",
+      "ratePercent": 1.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": true,
+        "overseasOnly": true
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "validUntil": "2026-12-31"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.tngdigital.com.my/tnc/tng-ewallet-visa-card-travel-cashback-campaign-3-0-2026/",
+      "notes": "Campaign 3.0: overseas POS tiered 0.5% (RM2-149.99), 1.5% (RM150-299.99), 3.0% (RM300+). Wed overseas online 1%. Zero FX fee during waiver.",
+      "lastVerified": "2026-12-03",
+      "contentHash": null
+    }
+  ]
+}

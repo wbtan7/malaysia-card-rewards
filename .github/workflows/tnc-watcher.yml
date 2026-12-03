@@ -1,0 +1,49 @@
+name: Weekly T&C Watcher
+
+on:
+  schedule:
+    - cron: "0 1 * * 1" # Every Monday at 01:00 UTC (09:00 MYT)
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  watch-tnc:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check issuer T&C URLs
+        id: check
+        continue-on-error: true
+        run: |
+          set +e
+          python3 scripts/check_tnc_updates.py --report tnc-report.md
+          code=$?
+          echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+          if [ "$code" -eq 2 ]; then
+            echo "changes_detected=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changes_detected=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open GitHub Issue on T&C Changes
+        if: steps.check.outputs.changes_detected == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "T&C Change Detected ($(date -u +%Y-%m-%d))" \
+            --body-file tnc-report.md \
+            --label "tnc-update" || \
+          gh issue create \
+            --title "T&C Change Detected ($(date -u +%Y-%m-%d))" \
+            --body-file tnc-report.md

@@ -1,0 +1,2009 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-03T14:07:44Z",
+  "cardCount": 15,
+  "cards": [
+    {
+      "id": "alliance-bank-virtual-credit-card",
+      "cardName": "Alliance Bank Virtual Credit Card",
+      "issuer": "Alliance Bank",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "colorHex": "#00796B",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 0.0,
+      "maxMonthlyCashbackCap": 0.0,
+      "searchAliases": [
+        "abmb",
+        "vcc",
+        "alliance"
+      ],
+      "notes": "TBP valued at 600 TBP = RM1 (8x = 1.3333%, 3x = 0.5%, 1x = 0.1667%).",
+      "rules": [
+        {
+          "categoryName": "E-Wallet Reload (8x TBP)",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "monthlyCap": 40.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "6540",
+            "7372",
+            "4784"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minCycleSpend": 3000.0,
+          "lowerTierRate": 1.3333,
+          "isMarginalTier": true,
+          "tierSpendByCategory": true
+        },
+        {
+          "categoryName": "Online Shopping (8x TBP)",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "monthlyCap": 40.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": true,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542",
+            "6540",
+            "7372",
+            "4784"
+          ],
+          "minCycleSpend": 3000.0,
+          "lowerTierRate": 1.3333,
+          "isMarginalTier": true,
+          "tierSpendByCategory": true
+        },
+        {
+          "categoryName": "Dining (3x TBP)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "monthlyCap": 0.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5812",
+            "5814"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryName": "Overseas (3x TBP)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542"
+          ]
+        },
+        {
+          "categoryName": "Other eligible retail",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.alliancebank.com.my/Alliance/media/Documents/Cards/Personal/Credit-Cards/Credit-Card-Terms-Conditions-TNC-EN.pdf",
+          "notes": "8x TBP on e-wallet top-ups and e-commerce up to RM3,000/cycle each (~RM40 value), 1x thereafter. 3x dining & overseas.",
+          "lastVerified": "2026-11-07",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "id": "bank-muamalat-eon-visa-infinite-i",
+      "cardName": "Bank Muamalat Eon Visa Infinite-i",
+      "issuer": "Bank Muamalat",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "colorHex": "#388E3C",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 0.0,
+      "maxMonthlyCashbackCap": 0.0,
+      "searchAliases": [
+        "bmmb",
+        "muamalat",
+        "eon"
+      ],
+      "rules": [
+        {
+          "categoryName": "Contactless Spend",
+          "ratePercent": 5.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 50.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": true,
+            "physicalPosOnly": true,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryName": "Overseas Retail",
+          "ratePercent": 1.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": true,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.muamalat.com.my/card/personal/credit-card-i/muamalat-eon-visa-infinite-i/",
+          "notes": "5% contactless cashback capped RM50/month, plus uncapped 1% overseas face-to-face retail.",
+          "lastVerified": "2026-11-07",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "id": "cimb-petronas-visa-infinite-i",
+      "cardName": "CIMB Petronas Visa Infinite-i",
+      "issuer": "CIMB",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "colorHex": "#7B1FA2",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 1500.0,
+      "maxMonthlyCashbackCap": 0.0,
+      "searchAliases": [
+        "cimb",
+        "octo",
+        "petronas",
+        "setel"
+      ],
+      "notes": "Tier depends on qualifying statement balance (RM1,500-3,999 vs RM4,000+).",
+      "rules": [
+        {
+          "categoryName": "Petrol (Petronas & Setel)",
+          "ratePercent": 12.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 60.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5541",
+            "5542",
+            "6540"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minCycleSpend": 4000.0,
+          "lowerTierRate": 6.0,
+          "merchantsInclude": [
+            "Petronas",
+            "Setel",
+            "PDB",
+            "PSS"
+          ],
+          "merchantsExclude": [
+            "Shell",
+            "Caltex",
+            "Petron",
+            "BHP",
+            "BPC"
+          ],
+          "appPackageName": "com.setel.biz"
+        },
+        {
+          "categoryName": "Dining",
+          "ratePercent": 6.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 60.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814",
+            "5921"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "sharedCapGroup": "dining-groceries-parking",
+          "minCycleSpend": 4000.0,
+          "lowerTierRate": 3.0
+        },
+        {
+          "categoryName": "Groceries",
+          "ratePercent": 6.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 60.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5451"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "sharedCapGroup": "dining-groceries-parking",
+          "minCycleSpend": 4000.0,
+          "lowerTierRate": 3.0
+        },
+        {
+          "categoryName": "Cashless Parking",
+          "ratePercent": 6.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 60.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "7523"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "sharedCapGroup": "dining-groceries-parking",
+          "minCycleSpend": 4000.0,
+          "lowerTierRate": 3.0
+        },
+        {
+          "categoryName": "Overseas Spend",
+          "ratePercent": 1.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cimb.com.my/content/dam/cimb/personal/documents/tnc/cards/credit-card/islamic/cimb-petronas-visa-infinite-i-tnc-eng.pdf",
+          "notes": "RM1,500-3,999 statement balance: 6% Petronas/Setel, 3% dining/groceries/parking. RM4,000+: 12% / 6%. Caps RM60 petrol + RM60 shared.",
+          "lastVerified": "2026-11-07",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "id": "cimb-preferred-visa-infinite",
+      "cardName": "CIMB Preferred Visa Infinite",
+      "issuer": "CIMB",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "colorHex": "#4A148C",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 0.0,
+      "maxMonthlyCashbackCap": 0.0,
+      "searchAliases": [
+        "cimb",
+        "octo",
+        "pvi"
+      ],
+      "notes": "Base points modeled at 500 BP = RM1. 8x BP AUM campaign requires separate AUM qualification.",
+      "rules": [
+        {
+          "categoryName": "Overseas base (2 BP/RM)",
+          "ratePercent": 0.4,
+          "rewardUnit": "POINTS",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryName": "Other eligible retail",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cimb.com.my/content/dam/cimb/personal/documents/tnc/campaigns/cimb-pvi-pvii-campaigns/pvi-8x-bp-tnc-oct2026-en.pdf",
+          "notes": "Base 1 BP/RM local, 2 BP/RM overseas (8x dining/overseas campaign 1 Oct 2026-30 Sep 2027 requires Preferred AUM).",
+          "lastVerified": "2026-11-07",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "id": "hlb-essential",
+      "cardName": "HLB Essential",
+      "issuer": "Hong Leong Bank",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "colorHex": "#0288D1",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 0.0,
+      "maxMonthlyCashbackCap": 0.0,
+      "searchAliases": [
+        "hlb",
+        "hong leong"
+      ],
+      "rules": [
+        {
+          "categoryName": "Insurance",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5960",
+            "6300"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryName": "Retail & Shopping",
+          "ratePercent": 1.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5309",
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5699",
+            "5977"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minCycleSpend": 3000.01,
+          "lowerTierRate": 0.5
+        },
+        {
+          "categoryName": "Travel",
+          "ratePercent": 1.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "3000-3299",
+            "3501-3999",
+            "4511",
+            "4722",
+            "4723",
+            "7011"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minCycleSpend": 3000.01,
+          "lowerTierRate": 0.5
+        },
+        {
+          "categoryName": "Other eligible retail",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/Essential/2022/hlb-essential-credit-card-tnc-en.pdf",
+          "notes": "Uncapped cashback: 0.5% insurance; 0.5% up to RM3,000 and 1% above RM3,000 for shopping/travel; 0.2% other retail.",
+          "lastVerified": "2026-11-07",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "id": "hlb-wise",
+      "cardName": "HLB Wise",
+      "issuer": "Hong Leong Bank",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "colorHex": "#1976D2",
+      "cycle": "CALENDAR",
+      "minMonthlySpend": 1000.0,
+      "maxMonthlyCashbackCap": 0.0,
+      "searchAliases": [
+        "hlb",
+        "hong leong"
+      ],
+      "rules": [
+        {
+          "categoryName": "Dining (Weekend)",
+          "ratePercent": 15.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 20.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "weekdayRate": 0.5
+        },
+        {
+          "categoryName": "Groceries",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5411"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "sharedCapGroup": "groceries-essentials",
+          "weekdayRate": 0.5
+        },
+        {
+          "categoryName": "Pharmacy",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5912"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "sharedCapGroup": "groceries-essentials",
+          "weekdayRate": 0.5
+        },
+        {
+          "categoryName": "Selected convenience stores",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5499"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "sharedCapGroup": "groceries-essentials",
+          "weekdayRate": 0.5,
+          "merchantsInclude": [
+            "MyNews",
+            "7-Eleven"
+          ]
+        },
+        {
+          "categoryName": "Petrol",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": true,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5542"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "weekdayRate": 0.5,
+          "merchantsExclude": [
+            "Setel"
+          ]
+        },
+        {
+          "categoryName": "Online & E-Wallet",
+          "ratePercent": 1.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": true,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [],
+          "merchantsInclude": [
+            "Lazada",
+            "Shopee",
+            "Grab",
+            "Foodpanda",
+            "Touch 'n Go",
+            "Touch ’n Go",
+            "TNG",
+            "MYEG",
+            "Spotify",
+            "Netflix",
+            "Apple Music"
+          ]
+        },
+        {
+          "categoryName": "Other eligible retail",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/Wise-Card/hlb-wise-credit-card-tnc-en.pdf",
+          "notes": "RM1,000 calendar-month spend. Weekends: 15% dining (RM20 cap), 10% groceries/pharmacy/convenience (RM15 shared cap), 10% physical petrol MCC5542 (RM15 cap). Weekday rate 0.5%.",
+          "lastVerified": "2026-11-07",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "id": "maybank-krisflyer-amex-platinum",
+      "cardName": "Maybank Krisflyer Amex",
+      "issuer": "Maybank",
+      "cardType": "CREDIT",
+      "network": "AMEX",
+      "currency": "MYR",
+      "colorHex": "#FFC107",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 0.0,
+      "maxMonthlyCashbackCap": 0.0,
+      "searchAliases": [
+        "mbb",
+        "m2u",
+        "mae",
+        "sia",
+        "krisflyer"
+      ],
+      "notes": "Rates shown assume RM0.02 per KrisFlyer mile for comparison.",
+      "rules": [
+        {
+          "categoryName": "SIA / Scoot / KrisShop online (1 mile/RM)",
+          "ratePercent": 2.0,
+          "rewardUnit": "MILES",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": true,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "merchantsInclude": [
+            "Singapore Airlines",
+            "SIA",
+            "Scoot",
+            "KrisShop"
+          ]
+        },
+        {
+          "categoryName": "Online (0.5 mile/RM)",
+          "ratePercent": 1.0,
+          "rewardUnit": "MILES",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": true,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4900",
+            "6300",
+            "5960",
+            "4814"
+          ]
+        },
+        {
+          "categoryName": "Overseas (0.5 mile/RM)",
+          "ratePercent": 1.0,
+          "rewardUnit": "MILES",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryName": "Other eligible retail",
+          "ratePercent": 0.8,
+          "rewardUnit": "MILES",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.americanexpress.com/en-my/network/credit-cards/maybank/sia-krisflyer-platinum-card.html/",
+          "notes": "1 mpd SIA/Scoot/KrisShop online; 0.5 mpd online or overseas; 0.4 mpd local retail.",
+          "lastVerified": "2026-11-07",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "id": "public-bank-quantum-mastercard",
+      "cardName": "Public Bank Quantum Master",
+      "issuer": "Public Bank",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "colorHex": "#C2185B",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 0.0,
+      "maxMonthlyCashbackCap": 20.0,
+      "searchAliases": [
+        "pb",
+        "pbb",
+        "pbe",
+        "quantum"
+      ],
+      "rules": [
+        {
+          "categoryName": "Overseas Spend",
+          "ratePercent": 2.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 20.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minTxAmount": 100.0
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pbebank.com/en/cards/our-cards/pb-quantum-credit-cards-2/",
+          "notes": "2% overseas cashback, minimum RM100 per transaction, capped RM20 per statement cycle.",
+          "lastVerified": "2026-11-07",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "id": "public-bank-quantum-visa",
+      "cardName": "Public Bank Quantum Visa",
+      "issuer": "Public Bank",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "colorHex": "#D32F2F",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 0.0,
+      "maxMonthlyCashbackCap": 20.0,
+      "searchAliases": [
+        "pb",
+        "pbb",
+        "pbe",
+        "quantum"
+      ],
+      "rules": [
+        {
+          "categoryName": "Contactless Spend",
+          "ratePercent": 1.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 20.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": true,
+            "physicalPosOnly": true,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minTxAmount": 100.0
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pbebank.com/en/cards/our-cards/pb-quantum-credit-cards-2/",
+          "notes": "1% contactless cashback, minimum RM100 per transaction, capped RM20 per statement cycle.",
+          "lastVerified": "2026-11-07",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "id": "uob-one-classic",
+      "cardName": "UOB One Classic",
+      "issuer": "UOB",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "colorHex": "#004B8D",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 800.0,
+      "maxMonthlyCashbackCap": 0.0,
+      "searchAliases": [
+        "uob"
+      ],
+      "rules": [
+        {
+          "categoryName": "Petrol",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 10.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryName": "Dining",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 10.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5812",
+            "5814"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryName": "Groceries",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 10.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5411"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "merchantsInclude": [
+            "AEON",
+            "Ben's Independent Grocer",
+            "Cold Storage",
+            "Econsave",
+            "Everise",
+            "Giant",
+            "Jaya Grocer",
+            "Lotus",
+            "Tesco",
+            "Mercato",
+            "Mydin",
+            "Servay",
+            "Village Grocer",
+            "Maxvalue",
+            "The Food Merchant"
+          ]
+        },
+        {
+          "categoryName": "Grab",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 10.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "4121",
+            "4215",
+            "5814",
+            "5499",
+            "6540",
+            "4789"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "requiresApp": true,
+          "appPackageName": "com.grabtaxi.passenger"
+        },
+        {
+          "categoryName": "Other eligible retail",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/assets/web-resources/personal/pdf/cards/credit-cards/one-card/one-card-tnc-eng.pdf",
+          "notes": "RM800 statement-month eligible spend unlocks 10%, capped RM10 each for petrol, selected grocers, dining and Grab.",
+          "lastVerified": "2026-11-07",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "id": "uob-one-platinum",
+      "cardName": "UOB One Platinum",
+      "issuer": "UOB",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "colorHex": "#003366",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 1500.0,
+      "maxMonthlyCashbackCap": 0.0,
+      "searchAliases": [
+        "uob one visa",
+        "uob"
+      ],
+      "rules": [
+        {
+          "categoryName": "Petrol",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryName": "Dining",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5812",
+            "5814"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryName": "Groceries",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5411"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "merchantsInclude": [
+            "AEON",
+            "Ben's Independent Grocer",
+            "Cold Storage",
+            "Econsave",
+            "Everise",
+            "Giant",
+            "Jaya Grocer",
+            "Lotus",
+            "Tesco",
+            "Mercato",
+            "Mydin",
+            "Servay",
+            "Village Grocer",
+            "Maxvalue",
+            "The Food Merchant"
+          ]
+        },
+        {
+          "categoryName": "Grab",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15.0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "4121",
+            "4215",
+            "5814",
+            "5499",
+            "6540",
+            "4789"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "requiresApp": true,
+          "appPackageName": "com.grabtaxi.passenger"
+        },
+        {
+          "categoryName": "Other eligible retail",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/assets/web-resources/personal/pdf/cards/credit-cards/one-card/one-card-tnc-eng.pdf",
+          "notes": "RM1,500 statement-month eligible spend unlocks 10%, capped RM15 each for petrol, selected grocers, dining and Grab. Below threshold: 0.2%.",
+          "lastVerified": "2026-11-07",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "id": "gx-card",
+      "cardName": "GX Card",
+      "issuer": "GXBank",
+      "cardType": "DEBIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "colorHex": "#4B22F4",
+      "cycle": "CALENDAR",
+      "minMonthlySpend": 0.0,
+      "maxMonthlyCashbackCap": 0.0,
+      "fxFeePercent": 0.0,
+      "searchAliases": [
+        "gx",
+        "gxbank",
+        "digital",
+        "debit",
+        "travel"
+      ],
+      "rules": [
+        {
+          "categoryName": "Overseas In-Store (1%)",
+          "ratePercent": 1.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": true,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "validUntil": "2026-12-31"
+        },
+        {
+          "categoryName": "Other eligible retail",
+          "ratePercent": 0.1,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://gxbank.my/debit-card",
+          "notes": "Unlimited 1% overseas in-store cashback with 0% FX markup (through 31 Dec 2026) + unlimited 0.1% local retail cashback.",
+          "lastVerified": "2026-12-03",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "id": "ryt-card",
+      "cardName": "Ryt Card",
+      "issuer": "Ryt Bank",
+      "cardType": "DEBIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "colorHex": "#1A3BFF",
+      "cycle": "CALENDAR",
+      "minMonthlySpend": 0.0,
+      "maxMonthlyCashbackCap": 0.0,
+      "fxFeePercent": 0.0,
+      "searchAliases": [
+        "ryt",
+        "rytbank",
+        "digital",
+        "debit",
+        "travel"
+      ],
+      "rules": [
+        {
+          "categoryName": "Overseas In-Store (1.2%)",
+          "ratePercent": 1.2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": true,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.rytbank.my/ryt-card",
+          "notes": "Unlimited 1.2% cashback on eligible overseas in-store spend.",
+          "lastVerified": "2026-12-03",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "id": "tng-ewallet-visa-travel-card",
+      "cardName": "TNG eWallet Visa Travel Card",
+      "issuer": "Touch 'n Go",
+      "cardType": "PREPAID",
+      "network": "VISA",
+      "currency": "MYR",
+      "colorHex": "#005EB8",
+      "cycle": "CALENDAR",
+      "minMonthlySpend": 0.0,
+      "maxMonthlyCashbackCap": 0.0,
+      "fxFeePercent": 0.0,
+      "searchAliases": [
+        "tng",
+        "tngd",
+        "travel",
+        "prepaid",
+        "visa"
+      ],
+      "notes": "Travel Cashback Campaign 3.0 until 31 Dec 2026. Separate limited-redemption travel vouchers can be configured with maxRedemptionsPerCycle.",
+      "rules": [
+        {
+          "categoryName": "Overseas In-Store (RM300+)",
+          "ratePercent": 3.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": true,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minTxAmount": 300.0,
+          "validUntil": "2026-12-31"
+        },
+        {
+          "categoryName": "Overseas In-Store (RM150-299)",
+          "ratePercent": 1.5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": true,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minTxAmount": 150.0,
+          "validUntil": "2026-12-31"
+        },
+        {
+          "categoryName": "Overseas In-Store (RM2-149)",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": true,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minTxAmount": 2.0,
+          "validUntil": "2026-12-31"
+        },
+        {
+          "categoryName": "Overseas Online (Wed 1%)",
+          "ratePercent": 1.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": true,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "validUntil": "2026-12-31"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.tngdigital.com.my/tnc/tng-ewallet-visa-card-travel-cashback-campaign-3-0-2026/",
+          "notes": "Campaign 3.0: overseas POS tiered 0.5% (RM2-149.99), 1.5% (RM150-299.99), 3.0% (RM300+). Wed overseas online 1%. Zero FX fee during waiver.",
+          "lastVerified": "2026-12-03",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "id": "youtrip-malaysia",
+      "cardName": "YouTrip Malaysia",
+      "issuer": "YouTrip",
+      "cardType": "PREPAID",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "colorHex": "#6C3CE9",
+      "cycle": "CALENDAR",
+      "minMonthlySpend": 0.0,
+      "maxMonthlyCashbackCap": 25.0,
+      "fxFeePercent": 0.0,
+      "searchAliases": [
+        "youtrip",
+        "travel",
+        "prepaid",
+        "multi-currency"
+      ],
+      "notes": "Early Access launched Dec 2026: 3% cashback on overseas in-store foreign-currency spend for first 6 months, capped RM25/calendar month, 0% FX across 150+ currencies.",
+      "rules": [
+        {
+          "categoryName": "Overseas In-Store (3% Promo)",
+          "ratePercent": 3.0,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 25.0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": true,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "validFrom": "2026-12-02"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.you.co/my/",
+          "notes": "3% overseas in-store foreign-currency cashback capped RM25/calendar month for first 6 months; 0% FX fee.",
+          "lastVerified": "2026-12-03",
+          "contentHash": null
+        }
+      ]
+    }
+  ]
+}

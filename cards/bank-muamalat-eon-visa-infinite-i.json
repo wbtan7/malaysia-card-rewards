@@ -1,0 +1,83 @@
+{
+  "id": "bank-muamalat-eon-visa-infinite-i",
+  "cardName": "Bank Muamalat Eon Visa Infinite-i",
+  "issuer": "Bank Muamalat",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "colorHex": "#388E3C",
+  "cycle": "STATEMENT",
+  "minMonthlySpend": 0.0,
+  "maxMonthlyCashbackCap": 0.0,
+  "searchAliases": [
+    "bmmb",
+    "muamalat",
+    "eon"
+  ],
+  "rules": [
+    {
+      "categoryName": "Contactless Spend",
+      "ratePercent": 5.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 50.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": true,
+        "physicalPosOnly": true,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryName": "Overseas Retail",
+      "ratePercent": 1.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": true,
+        "onlineOnly": false,
+        "overseasOnly": true
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.muamalat.com.my/card/personal/credit-card-i/muamalat-eon-visa-infinite-i/",
+      "notes": "5% contactless cashback capped RM50/month, plus uncapped 1% overseas face-to-face retail.",
+      "lastVerified": "2026-11-07",
+      "contentHash": null
+    }
+  ]
+}

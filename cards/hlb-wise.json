@@ -1,0 +1,249 @@
+{
+  "id": "hlb-wise",
+  "cardName": "HLB Wise",
+  "issuer": "Hong Leong Bank",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "colorHex": "#1976D2",
+  "cycle": "CALENDAR",
+  "minMonthlySpend": 1000.0,
+  "maxMonthlyCashbackCap": 0.0,
+  "searchAliases": [
+    "hlb",
+    "hong leong"
+  ],
+  "rules": [
+    {
+      "categoryName": "Dining (Weekend)",
+      "ratePercent": 15.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 20.0,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5814"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "weekdayRate": 0.5
+    },
+    {
+      "categoryName": "Groceries",
+      "ratePercent": 10.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15.0,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5411"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "sharedCapGroup": "groceries-essentials",
+      "weekdayRate": 0.5
+    },
+    {
+      "categoryName": "Pharmacy",
+      "ratePercent": 10.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15.0,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5912"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "sharedCapGroup": "groceries-essentials",
+      "weekdayRate": 0.5
+    },
+    {
+      "categoryName": "Selected convenience stores",
+      "ratePercent": 10.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15.0,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5499"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "sharedCapGroup": "groceries-essentials",
+      "weekdayRate": 0.5,
+      "merchantsInclude": [
+        "MyNews",
+        "7-Eleven"
+      ]
+    },
+    {
+      "categoryName": "Petrol",
+      "ratePercent": 10.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15.0,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": true,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5542"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "weekdayRate": 0.5,
+      "merchantsExclude": [
+        "Setel"
+      ]
+    },
+    {
+      "categoryName": "Online & E-Wallet",
+      "ratePercent": 1.0,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": true,
+        "overseasOnly": false
+      },
+      "mccInclude": [],
+      "mccExclude": [],
+      "merchantsInclude": [
+        "Lazada",
+        "Shopee",
+        "Grab",
+        "Foodpanda",
+        "Touch 'n Go",
+        "Touch ’n Go",
+        "TNG",
+        "MYEG",
+        "Spotify",
+        "Netflix",
+        "Apple Music"
+      ]
+    },
+    {
+      "categoryName": "Other eligible retail",
+      "ratePercent": 0.2,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0.0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/Wise-Card/hlb-wise-credit-card-tnc-en.pdf",
+      "notes": "RM1,000 calendar-month spend. Weekends: 15% dining (RM20 cap), 10% groceries/pharmacy/convenience (RM15 shared cap), 10% physical petrol MCC5542 (RM15 cap). Weekday rate 0.5%.",
+      "lastVerified": "2026-11-07",
+      "contentHash": null
+    }
+  ]
+}
