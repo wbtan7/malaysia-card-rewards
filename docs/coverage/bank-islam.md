@@ -43,3 +43,8 @@ The [Bank Islam Debit Card-i disclosure, page 1](https://www.bankislam.com/wp-co
 - Be U Visa Debit Card-i is not a current offering. The [issuer's migration notice](https://www.getbeu.com/nextchapter) says the card stops being active after 31 July 2026.
 - The issuer-authored [BIMB Mobile release notes](https://apps.apple.com/sg/app/bimb-mobile/id6670779902) document a FIFA World Cup 2026 Visa card design. Do not assume current issuance or add a distinct permanent rewards formula without issuer documentation.
 - No standalone prepaid product was verified in the issuer disclosures reviewed.
+
+## Schema v1 data conversion: first batch
+
+- Added Bank Islam Visa PTPTN Debit Card-i at the verified retail earn rate and a PTPTN-restricted comparison value. The issuer rewards terms and latest cited debit PDS agree on 2,000 TruPoints per RM10; this is not cashback and cannot be used as a general Bank Islam card point valuation.
+- The Visa credit cashback terms have ordered reward types, bonus tiers, and transaction eligibility that includes auto-billing. Do not equate the program's precedence with the schema's highest-reward rule without evidence they are equivalent. Mastercard credit TruPoints require a defensible current redemption basis and the products with capped bonus points need the actual cap/fallback behavior verified. Other debits and campaigns were not converted.
