@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "hsbc-travelone",
+  "cardName": "HSBC TravelOne Credit Card",
+  "issuer": "HSBC Bank Malaysia",
+  "issuerId": "hsbc-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "CALENDAR",
+  "notes": "Base-rate comparison only: 1 HSBC Reward point per whole RM1 on posted eligible retail. Exclude issuer-ineligible transaction types before estimating; v1.0.0 cannot check JomPAY, FPX, HSBC bill pay, instalments or transaction rounding. Foreign-currency, local travel and local dining accelerated points (and caps) are not modelled. Value assumes RM0.02 per KrisFlyer mile and converts 25 HSBC points to one mile, not a cashback rate.",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Eligible retail base points only",
+      "ratePercent": 0.08,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HSBC Reward Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.0008
+      },
+      "matchAllRetail": true,
+      "minTxAmount": 1,
+      "mccExclude": [
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "8398",
+        "8641",
+        "8651",
+        "8661",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.hsbc.com.my/credit-cards/products/travelone/",
+      "lastVerified": "2026-12-03",
+      "notes": "Card details and current earning bands."
+    },
+    {
+      "url": "https://www.hsbc.com.my/content/dam/hsbc/my/docs/TravelOne-credit-card-terms-and-conditions.pdf",
+      "lastVerified": "2026-12-03",
+      "notes": "Clauses 14–18: eligibility, base rate, caps, posted amounts and rounding."
+    },
+    {
+      "url": "https://www.hsbc.com.my/credit-cards/products/travelone/rewards/",
+      "lastVerified": "2026-12-03",
+      "notes": "Issuer redemption table: 25 Reward points per KrisFlyer mile."
+    }
+  ]
+}
