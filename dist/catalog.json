@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T17:11:55Z",
-  "cardCount": 15,
+  "generatedAt": "2026-12-03T17:12:51Z",
+  "cardCount": 23,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -1071,6 +1071,238 @@
     {
       "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
+      "id": "maybank-2-gold-mastercard",
+      "cardName": "Maybank 2 Gold Mastercard (Companion Card)",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. This is the companion card only; American Express rewards do not apply. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_2_gold_card.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/M2C-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "maybank-2-gold-visa",
+      "cardName": "Maybank 2 Gold Visa (Companion Card)",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. This is the companion card only; American Express rewards do not apply. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_2_gold_card.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/M2C-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "maybank-2-platinum-mastercard",
+      "cardName": "Maybank 2 Platinum Mastercard (Companion Card)",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. This is the companion card only; American Express rewards do not apply. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_2_platinum_card.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/M2C-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "maybank-2-platinum-visa",
+      "cardName": "Maybank 2 Platinum Visa (Companion Card)",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. This is the companion card only; American Express rewards do not apply. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_2_platinum_card.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/M2C-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "maybank-krisflyer-amex-platinum",
       "cardName": "Maybank Krisflyer Amex",
       "issuer": "Maybank",
@@ -1244,6 +1476,246 @@
           "notes": "1 mpd SIA/Scoot/KrisShop online; 0.5 mpd online or overseas; 0.4 mpd local retail.",
           "lastVerified": "2026-11-07",
           "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "maybank-mastercard-classic",
+      "cardName": "Maybank Mastercard Classic",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_mastercard_classic.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/MasterVisa-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "maybank-mastercard-gold",
+      "cardName": "Maybank Mastercard Gold",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_mastercard_gold.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/MasterVisa-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "maybank-visa-classic",
+      "cardName": "Maybank Visa Classic",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_visa_classic.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/MasterVisa-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "maybank-visa-gold",
+      "cardName": "Maybank Visa Gold",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_visa_gold.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/MasterVisa-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
         }
       ]
     },
