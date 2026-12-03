@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T16:48:14Z",
+  "generatedAt": "2026-12-03T17:12:51Z",
   "cardCount": 23,
   "cards": [
     {
@@ -2268,9 +2268,9 @@
       "currency": "MYR",
       "colorHex": "#4B22F4",
       "cycle": "CALENDAR",
-      "minMonthlySpend": 0.0,
-      "maxMonthlyCashbackCap": 0.0,
-      "fxFeePercent": 0.0,
+      "minMonthlySpend": 0,
+      "maxMonthlyCashbackCap": 0,
+      "fxFeePercent": 0,
       "searchAliases": [
         "gx",
         "gxbank",
@@ -2282,9 +2282,9 @@
         {
           "categoryKey": "OVERSEAS",
           "categoryName": "Overseas In-Store (1%)",
-          "ratePercent": 1.0,
+          "ratePercent": 1,
           "rewardUnit": "CASHBACK",
-          "monthlyCap": 0.0,
+          "monthlyCap": 0,
           "matchAllRetail": true,
           "channels": {
             "contactlessOnly": false,
@@ -2294,11 +2294,28 @@
           },
           "mccInclude": [],
           "mccExclude": [
+            "1520",
+            "1711",
+            "1731",
+            "1740",
+            "1750",
+            "1761",
+            "1771",
+            "1799",
+            "2741",
+            "2842",
+            "4829",
             "6010",
             "6011",
+            "6012",
             "6050",
             "6051",
+            "6211",
+            "6300",
+            "6513",
+            "6540",
             "7995",
+            "8398",
             "9211",
             "9222",
             "9223",
@@ -2307,46 +2324,33 @@
             "9402",
             "9405"
           ],
-          "validUntil": "2026-12-31"
-        },
-        {
-          "categoryKey": "RETAIL",
-          "categoryName": "Other eligible retail",
-          "ratePercent": 0.1,
-          "rewardUnit": "CASHBACK",
-          "monthlyCap": 0.0,
-          "matchAllRetail": true,
-          "channels": {
-            "contactlessOnly": false,
-            "physicalPosOnly": false,
-            "onlineOnly": false,
-            "overseasOnly": false
-          },
-          "mccInclude": [],
-          "mccExclude": [
-            "6010",
-            "6011",
-            "6050",
-            "6051",
-            "7995",
-            "9211",
-            "9222",
-            "9223",
-            "9311",
-            "9399",
-            "9402",
-            "9405"
+          "validUntil": "2026-12-31",
+          "validFrom": "2025-08-26",
+          "minTxAmount": 1,
+          "merchantsExclude": [
+            "AirPay Malaysia",
+            "FassPay",
+            "Codashop",
+            "SSPN Prime",
+            "SSPN Plus"
           ]
         }
       ],
       "sources": [
         {
-          "url": "https://gxbank.my/debit-card",
-          "notes": "Unlimited 1% overseas in-store cashback with 0% FX markup (through 31 Dec 2026) + unlimited 0.1% local retail cashback.",
+          "url": "https://www.gxbank.my/debit-card",
+          "notes": "Issuer product page distinguishes local and overseas cashback and describes whole-sen rounding",
+          "lastVerified": "2026-12-03",
+          "contentHash": null
+        },
+        {
+          "url": "https://gxbank.my/docs/terms/GX%20Card%20Rewards%20Campaign%20TnC%20(ENG).pdf",
+          "notes": "27 October 2026 terms: campaign period, physical card eligibility, exclusions (MCC mappings in data are proxies) and rounding",
           "lastVerified": "2026-12-03",
           "contentHash": null
         }
-      ]
+      ],
+      "notes": "The 1% overseas cashback campaign requires the physical GX Card used for eligible in-store purchases. Cashback is rounded down to whole sen. The bank product page separately advertises 0.1% on eligible local spend; this is not modeled because v1 cannot restrict a retail rule to domestic transactions. The formal overseas campaign terms list further transaction exclusions (e.g. transfers, refunds and card fees) that v1 does not fully enforce."
     },
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -2360,9 +2364,9 @@
       "currency": "MYR",
       "colorHex": "#1A3BFF",
       "cycle": "CALENDAR",
-      "minMonthlySpend": 0.0,
-      "maxMonthlyCashbackCap": 0.0,
-      "fxFeePercent": 0.0,
+      "minMonthlySpend": 0,
+      "maxMonthlyCashbackCap": 0,
+      "fxFeePercent": 0,
       "searchAliases": [
         "ryt",
         "rytbank",
@@ -2376,7 +2380,7 @@
           "categoryName": "Overseas In-Store (1.2%)",
           "ratePercent": 1.2,
           "rewardUnit": "CASHBACK",
-          "monthlyCap": 0.0,
+          "monthlyCap": 0,
           "matchAllRetail": true,
           "channels": {
             "contactlessOnly": false,
@@ -2386,19 +2390,30 @@
           },
           "mccInclude": [],
           "mccExclude": [
+            "4829",
             "6010",
             "6011",
-            "6050",
+            "6012",
             "6051",
+            "6211",
+            "6300",
+            "6540",
+            "7800",
+            "7801",
             "7995",
+            "8398",
             "9211",
             "9222",
             "9223",
             "9311",
             "9399",
             "9402",
-            "9405"
-          ]
+            "9405",
+            "9406"
+          ],
+          "minTxAmount": 0.84,
+          "validFrom": "2025-08-18",
+          "validUntil": "2026-12-31"
         }
       ],
       "sources": [
@@ -2407,8 +2422,21 @@
           "notes": "Unlimited 1.2% cashback on eligible overseas in-store spend.",
           "lastVerified": "2026-12-03",
           "contentHash": null
+        },
+        {
+          "url": "https://www.rytbank.my/foreign-cashback-campaign-terms-and-conditions",
+          "notes": "Official campaign dates, physical card eligibility and cashback crediting",
+          "lastVerified": "2026-12-03",
+          "contentHash": null
+        },
+        {
+          "url": "https://assets.rytbank.my/reward/document/reward-document-mcc-exclusion-list.pdf",
+          "notes": "Exact excluded merchant category codes linked by the foreign cashback campaign",
+          "lastVerified": "2026-12-03",
+          "contentHash": null
         }
-      ]
+      ],
+      "notes": "The 1.2% campaign requires the physical Ryt Card presented at an overseas merchant. Online or telephone orders, virtual-card payments, wallet top-ups, quasi-cash and other ineligible transactions do not qualify. Cashback is rounded down to whole sen upon settlement; rate calculations under v1 are estimates."
     },
     {
       "$schema": "../schema/v1/card.schema.json",
