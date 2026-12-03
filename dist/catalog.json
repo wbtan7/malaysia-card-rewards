@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T15:21:51Z",
-  "cardCount": 15,
+  "generatedAt": "2026-12-03T16:56:23Z",
+  "cardCount": 18,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -1065,6 +1065,138 @@
           "notes": "RM1,000 calendar-month spend. Weekends: 15% dining (RM20 cap), 10% groceries/pharmacy/convenience (RM15 shared cap), 10% physical petrol MCC5542 (RM15 cap). Weekday rate 0.5%.",
           "lastVerified": "2026-11-07",
           "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "icbc-visa-classic",
+      "cardName": "ICBC Visa Classic Credit Card",
+      "issuer": "ICBC Malaysia",
+      "issuerId": "icbc-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "MYR eligible retail points estimate, not cashback. Reference value uses the bank’s published annual-fee redemption ratio of 150 Bonus Points for RM1 of fee; voucher ratios may differ. The card issuer lists qualifying card spend in MYR and RMB separately. This record does not model the RMB earn rate, FX, non-retail transactions, or card-term exceptions. Verify new issuance with the bank.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR retail",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.6666666666666666,
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.006666666666666667
+          },
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://malaysia.icbc.com.cn/en/column/1438058793715253368.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer lists all three Visa variants and the Bonus Point earning basis."
+        },
+        {
+          "url": "https://malaysia.icbc.com.cn/en/column/1438058793912385632.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer mobile guide confirms eligible MYR retail earning and merged principal/supplementary points."
+        },
+        {
+          "url": "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Malaysia/photo/2023/ICBC_CC_Bonus_Points_Rewards.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer published redemption table: 11,250 points offset RM75 annual fee, equivalent to 150 points per RM1."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "icbc-visa-gold",
+      "cardName": "ICBC Visa Gold Credit Card",
+      "issuer": "ICBC Malaysia",
+      "issuerId": "icbc-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "MYR eligible retail points estimate, not cashback. Reference value uses the bank’s published annual-fee redemption ratio of 150 Bonus Points for RM1 of fee; voucher ratios may differ. The card issuer lists qualifying card spend in MYR and RMB separately. This record does not model the RMB earn rate, FX, non-retail transactions, or card-term exceptions. Verify new issuance with the bank.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR retail",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.6666666666666666,
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.006666666666666667
+          },
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://malaysia.icbc.com.cn/en/column/1438058793715253368.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer lists all three Visa variants and the Bonus Point earning basis."
+        },
+        {
+          "url": "https://malaysia.icbc.com.cn/en/column/1438058793912385632.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer mobile guide confirms eligible MYR retail earning and merged principal/supplementary points."
+        },
+        {
+          "url": "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Malaysia/photo/2023/ICBC_CC_Bonus_Points_Rewards.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer published redemption table: 11,250 points offset RM75 annual fee, equivalent to 150 points per RM1."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "icbc-visa-platinum",
+      "cardName": "ICBC Visa Platinum Credit Card",
+      "issuer": "ICBC Malaysia",
+      "issuerId": "icbc-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "MYR eligible retail points estimate, not cashback. Reference value uses the bank’s published annual-fee redemption ratio of 150 Bonus Points for RM1 of fee; voucher ratios may differ. The card issuer lists qualifying card spend in MYR and RMB separately. This record does not model the RMB earn rate, FX, non-retail transactions, or card-term exceptions. Verify new issuance with the bank.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR retail",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.6666666666666666,
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.006666666666666667
+          },
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://malaysia.icbc.com.cn/en/column/1438058793715253368.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer lists all three Visa variants and the Bonus Point earning basis."
+        },
+        {
+          "url": "https://malaysia.icbc.com.cn/en/column/1438058793912385632.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer mobile guide confirms eligible MYR retail earning and merged principal/supplementary points."
+        },
+        {
+          "url": "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Malaysia/photo/2023/ICBC_CC_Bonus_Points_Rewards.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer published redemption table: 11,250 points offset RM75 annual fee, equivalent to 150 points per RM1."
         }
       ]
     },
