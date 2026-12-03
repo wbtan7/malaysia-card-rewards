@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "pb-visa-platinum",
+  "cardName": "PB Visa Platinum Credit Card",
+  "issuer": "Public Bank",
+  "issuerId": "pbb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Eligible local and overseas retail",
+      "rewardUnit": "CASHBACK",
+      "ratePercent": 0.2,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "5541",
+        "5542",
+        "5172",
+        "5960",
+        "6300",
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9399",
+        "9311",
+        "9402",
+        "9405",
+        "8398",
+        "7995"
+      ]
+    }
+  ],
+  "notes": "Applies only to qualifying posted retail purchases. Exclude recurring and direct debit, cash advances, balance transfers, Flexipay instalments, PB Easy Cash, UTAR and TARC-campus transactions, Public Bank internet/mobile banking payments, and ATM payments. Some exclusions require transaction information outside v1. E-wallet reloads and casino transactions are excluded.",
+  "sources": [
+    {
+      "url": "https://www.pbebank.com/en/cards/our-cards/pb-visa-platinum-credit-card/",
+      "lastVerified": "2026-12-03",
+      "notes": "Current issuer product cashback rates."
+    },
+    {
+      "url": "https://www.pbebank.com/media/rdvptenz/exclusion-list-for-card-rewards.pdf",
+      "lastVerified": "2026-12-03",
+      "notes": "Public Bank credit-card reward exclusions."
+    },
+    {
+      "url": "https://www.pbebank.com/media/rczb0ouh/pds-credit-card-en.pdf",
+      "lastVerified": "2026-12-03",
+      "notes": "Current Public Bank credit-card product disclosure."
+    }
+  ]
+}
