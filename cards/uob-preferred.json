@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "uob-preferred",
+  "cardName": "UOB Preferred Card",
+  "issuer": "UOB",
+  "issuerId": "uob-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "searchAliases": [
+    "uob preferred",
+    "uob preferred platinum"
+  ],
+  "notes": "Partial estimate for the MCC-only bonus categories; not a full card estimate. Each category has its own statement-cycle eligible spend cap. The reward cap is expressed as the reference MYR value of the corresponding points cap; spend above each cap earns no points. Streaming requires a matching merchant and MCC; recurring spend requires a recurring-transaction flag. Those tiers and the 1X other-retail fallback are deliberately not modeled to avoid misclassifying those transactions. Use only posted, issuer-eligible, unreversed transactions; v1 cannot simulate issuer posting, supplements or reversals.",
+  "rules": [
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining",
+      "ratePercent": 0.625,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.00125
+      },
+      "mccInclude": [
+        "5812",
+        "5813",
+        "5814"
+      ],
+      "monthlyCap": 6.25,
+      "validFrom": "2026-09-01"
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Entertainment",
+      "ratePercent": 0.625,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.00125
+      },
+      "mccInclude": [
+        "7832",
+        "7922",
+        "7929",
+        "7933",
+        "7993",
+        "7994",
+        "7996"
+      ],
+      "monthlyCap": 6.25,
+      "validFrom": "2026-09-01"
+    },
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Groceries",
+      "ratePercent": 0.625,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.00125
+      },
+      "mccInclude": [
+        "5411",
+        "5422"
+      ],
+      "monthlyCap": 6.25,
+      "validFrom": "2026-09-01"
+    },
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Petrol",
+      "ratePercent": 0.375,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.00125
+      },
+      "mccInclude": [
+        "5541",
+        "5542"
+      ],
+      "monthlyCap": 1.875,
+      "validFrom": "2026-09-01"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.uob.com.my/assets/web-resources/personal/pdf/cards/credit-cards/uob-preferred-platinum/preferred-platinum-tnc-eng.pdf",
+      "notes": "Tables B and C: 5X on dining, entertainment and grocery spend (RM1,000 per category); 3X on petrol (RM500); no points above those limits.",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "url": "https://www.uob.com.my/assets/web-resources/personal/pdf/useful/pds-eng-credit-card-dec26.pdf",
+      "notes": "UOB identifies the EVOL product as Visa and the Preferred product as Mastercard.",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "url": "https://unirm.my/Member/Products/Product_Catalogue_Detail.aspx?PId=MjYwMjEzMTcyNTM4NjIxNzQ3MDk%3D-b06Met12gqQ%3D",
+      "notes": "EVOL and Preferred are listed for the RM50 TNG eWallet reload PIN for 40,000 UNIRM. This is a noncash, nontransferable reload reference valuation (RM0.00125/point); transferable reload incurs a fee.",
+      "lastVerified": "2026-12-03"
+    }
+  ]
+}
