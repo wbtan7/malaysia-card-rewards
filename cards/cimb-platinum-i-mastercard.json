@@ -1,0 +1,48 @@
+{
+  "id": "cimb-platinum-i-mastercard",
+  "cardName": "CIMB Platinum-i Mastercard Credit Card",
+  "issuer": "CIMB",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Base estimate: 1 Bonus Point per RM1 of eligible retail spend reflected in the statement. 0.2% is a value equivalent at CIMB's Pay With Points rate (500 points = RM1 at participating merchants), not cashback. Fuel MCCs are a proxy for the issuer's petrol-kiosk exclusion. Do not use this rule for recurring or direct-debit payments, FPX, JomPAY, DuitNow QR, instalments, fees, or other excluded transaction types that the schema cannot distinguish. No promotional rewards are modeled.",
+  "rules": [
+    {
+      "categoryName": "Eligible retail spend (points value estimate)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "matchAllRetail": true,
+      "mccExclude": [
+        "5541",
+        "5542",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "6540"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/cards/credit-card/cimb-platinum-i-credit-card.html",
+      "lastVerified": "2026-12-03",
+      "notes": "Issuer product and base earning rate"
+    },
+    {
+      "url": "https://www.cimb.com.my/content/dam/cimb/personal/documents/tnc/cards/credit-card-services/member-rewards/member-rewards-programme-tnc.pdf",
+      "lastVerified": "2026-12-03",
+      "notes": "Part B clauses 4 and 8.1(a): eligibility exclusions and earning rate"
+    },
+    {
+      "url": "https://www.cimb.com.my/memberrewards",
+      "lastVerified": "2026-12-03",
+      "notes": "Pay With Points valuation at participating merchants"
+    }
+  ]
+}
