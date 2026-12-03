@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T15:21:51Z",
-  "cardCount": 15,
+  "generatedAt": "2026-12-03T16:50:11Z",
+  "cardCount": 18,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -1065,6 +1065,456 @@
           "notes": "RM1,000 calendar-month spend. Weekends: 15% dining (RM20 cap), 10% groceries/pharmacy/convenience (RM15 shared cap), 10% physical petrol MCC5542 (RM15 cap). Weekday rate 0.5%.",
           "lastVerified": "2026-11-07",
           "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "hlb-infinite",
+      "cardName": "Hong Leong Visa Infinite Credit Card",
+      "issuer": "Hong Leong Bank",
+      "issuerId": "hlb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Enrich voucher-value estimate, not cash back: MYR 50 for 5,000 Enrich Points, subject to airline terms. Actual points accrue on eligible posted transactions, rounded down to whole points for each transaction; v1 estimates omit that rounding. Requires eligible Enrich membership and a qualifying card account. Exclude government and JomPAY, FPX, HLB Connect QR Pay, DuitNow AutoDebit, cash and quasi-cash, credits/reversals, card protection, financing products and fees; transaction-type exclusions are not fully machine-enforceable. No promotions modeled.",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining",
+          "rewardUnit": "POINTS",
+          "ratePercent": 1,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Travel",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.25,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.25,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 4,
+          "mccInclude": [
+            "3000-3299",
+            "3501-3999",
+            "4511",
+            "4722-4723",
+            "7011"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Retail shopping",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.25,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.25,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 4,
+          "mccInclude": [
+            "5309",
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5699",
+            "5977"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other eligible retail",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.16666666666666666,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.16666666666666666,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 6,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/Infinite/infinite-card-tnc-en.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer reward terms, eligible posted transaction MCCs and rates."
+        },
+        {
+          "url": "https://www.hlb.com.my/en/personal-banking/credit-cards/travel/infinite.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer product and availability conditions."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Reference value: RM50 Enrich e-gift voucher for 5,000 points; not cash redemption."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "hlb-infinite-doctors",
+      "cardName": "Hong Leong Visa Infinite Doctor’s Edition Credit Card",
+      "issuer": "Hong Leong Bank",
+      "issuerId": "hlb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Enrich voucher-value estimate, not cash back: MYR 50 for 5,000 Enrich Points, subject to airline terms. Actual points accrue on eligible posted transactions, rounded down to whole points for each transaction; v1 estimates omit that rounding. Requires eligible Enrich membership and a qualifying card account. Exclude government and JomPAY, FPX, HLB Connect QR Pay, DuitNow AutoDebit, cash and quasi-cash, credits/reversals, card protection, financing products and fees; transaction-type exclusions are not fully machine-enforceable. No promotions modeled. Offered to registered doctors and dentists.",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining",
+          "rewardUnit": "POINTS",
+          "ratePercent": 1,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Travel",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.25,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.25,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 4,
+          "mccInclude": [
+            "3000-3299",
+            "3501-3999",
+            "4511",
+            "4722-4723",
+            "7011"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Retail shopping",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.25,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.25,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 4,
+          "mccInclude": [
+            "5309",
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5699",
+            "5977"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other eligible retail",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.16666666666666666,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.16666666666666666,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 6,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/infinite-doctor/visa-infinite-doctor-edition-credit-card-terms-conditions-en.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer reward terms, eligible posted transaction MCCs and rates."
+        },
+        {
+          "url": "https://www.hlb.com.my/en/personal-banking/credit-cards/travel/infinite-doctors.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer product and availability conditions."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Reference value: RM50 Enrich e-gift voucher for 5,000 points; not cash redemption."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "hlb-infinite-p",
+      "cardName": "Hong Leong Visa Infinite P Credit Card",
+      "issuer": "Hong Leong Bank",
+      "issuerId": "hlb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Enrich voucher-value estimate, not cash back: MYR 50 for 5,000 Enrich Points, subject to airline terms. Actual points accrue on eligible posted transactions, rounded down to whole points for each transaction; v1 estimates omit that rounding. Requires eligible Enrich membership and a qualifying card account. Exclude government and JomPAY, FPX, HLB Connect QR Pay, DuitNow AutoDebit, cash and quasi-cash, credits/reversals, card protection, financing products and fees; transaction-type exclusions are not fully machine-enforceable. No promotions modeled. Invitation only.",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining",
+          "rewardUnit": "POINTS",
+          "ratePercent": 1,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Travel",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.3333333333333333,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.3333333333333333,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 3,
+          "mccInclude": [
+            "3000-3299",
+            "3501-3999",
+            "4511",
+            "4722-4723",
+            "7011"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Retail shopping",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.3333333333333333,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.3333333333333333,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 3,
+          "mccInclude": [
+            "5309",
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5699",
+            "5977"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other eligible retail",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.2,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.2,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 5,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/InfiniteP/Infinite%20P%20card%20Terms%20and%20Conditions%20-%20EN.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer reward terms, eligible posted transaction MCCs and rates."
+        },
+        {
+          "url": "https://www.hlb.com.my/en/personal-banking/credit-cards/travel/infinite-p.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer product and availability conditions."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Reference value: RM50 Enrich e-gift voucher for 5,000 points; not cash redemption."
         }
       ]
     },
