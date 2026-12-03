@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "affin-duo-mastercard-rewards-i",
+  "cardName": "AFFIN DUO-i Mastercard Rewards",
+  "issuer": "AFFIN Islamic",
+  "issuerId": "affin-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Points valuation uses AFFIN's 600-point RM1 redemption reference, not cash. Only the issuer's three qualifying MCC groups earn on this Mastercard; the companion Visa cashback is separate. Apply to qualifying posted retail only; the issuer excludes non-personal/business transactions, refunds, financing instalments, cash advances, fees and card account payments. Those exclusions cannot all be identified by MCC.",
+  "rules": [
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining (3 points/RM)",
+      "ratePercent": 0.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AFFIN Rewards Points",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.0016666666666666668
+      },
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5814"
+      ]
+    },
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Groceries (3 points/RM)",
+      "ratePercent": 0.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AFFIN Rewards Points",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.0016666666666666668
+      },
+      "mccInclude": [
+        "5411"
+      ]
+    },
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Petrol (3 points/RM)",
+      "ratePercent": 0.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AFFIN Rewards Points",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.0016666666666666668
+      },
+      "mccInclude": [
+        "5541",
+        "5542"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.affinalways.com/en/affin-duo-i",
+      "notes": "Official card page and earn rates.",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "url": "https://www.affinalways.com/storage/AffinAlways%20Collaterals/PersonalCollaterals2/Islamic%20Cards/CreditCard-i-GenericTnC-ENG.pdf",
+      "notes": "Effective 23 November 2026; section 8 specifies earning terms and exceptions.",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "url": "https://www.affinalways.com/storage/AffinAlways%20Collaterals/Personal%20Collaterals/Cards%20Conventional/FAQ/AFFINDUO-FAQ-ENG.pdf",
+      "notes": "Issuer FAQ identifies Mastercard Rewards dining, groceries and petrol MCCs.",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "url": "https://www.affinalways.com/storage/FAQs/FAQ-Revision-of-AFFIN-Rewards-Points-Redemption-Value-ENG.pdf",
+      "notes": "Redemption reference of 600 AFFIN Rewards Points per RM1, effective 1 June 2025.",
+      "lastVerified": "2026-12-03"
+    }
+  ]
+}
