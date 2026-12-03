@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T15:21:51Z",
-  "cardCount": 15,
+  "generatedAt": "2026-12-03T16:56:23Z",
+  "cardCount": 16,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -228,6 +228,159 @@
           "notes": "8x TBP on e-wallet top-ups and e-commerce up to RM3,000/cycle each (~RM40 value), 1x thereafter. 3x dining & overseas.",
           "lastVerified": "2026-11-07",
           "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "al-rajhi-visa-platinum-i",
+      "cardName": "alrajhi bank Malaysia Visa Platinum Credit Card-i",
+      "issuer": "alrajhi bank Malaysia",
+      "issuerId": "alrajhi-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Partial estimate: only the 5% bonus categories are modeled. The issuer also pays 0.2% on other eligible retail transactions, which v1 cannot add without potentially awarding it to online bonus-category purchases after the RM30 cap. The RM30 cap shown here is per statement across all bonus categories and principal/supplementary cards, not a cap on the omitted retail base. Based on posted eligible spend; bank uses whole RM blocks per transaction, so estimated amounts above RM1 may differ slightly. Online banking, JomPAY, FPX, mail/telephone orders, e-wallet reloads, instalments and cash-like transactions do not earn rewards. Named transaction types are not fully enforceable in v1.",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 5,
+          "minTxAmount": 1,
+          "monthlyCap": 30,
+          "sharedCapGroup": "platinum-bonus",
+          "validFrom": "2026-03-18",
+          "mccExclude": [
+            "6050",
+            "6051",
+            "6540",
+            "8398",
+            "5541",
+            "5542",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 5,
+          "minTxAmount": 1,
+          "monthlyCap": 30,
+          "sharedCapGroup": "platinum-bonus",
+          "validFrom": "2026-03-18",
+          "mccExclude": [
+            "6050",
+            "6051",
+            "6540",
+            "8398",
+            "5541",
+            "5542",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online purchases",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 5,
+          "minTxAmount": 1,
+          "monthlyCap": 30,
+          "sharedCapGroup": "platinum-bonus",
+          "validFrom": "2026-03-18",
+          "mccExclude": [
+            "6050",
+            "6051",
+            "6540",
+            "8398",
+            "5541",
+            "5542",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          }
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 5,
+          "minTxAmount": 1,
+          "monthlyCap": 30,
+          "sharedCapGroup": "platinum-bonus",
+          "validFrom": "2026-03-18",
+          "mccExclude": [
+            "6050",
+            "6051",
+            "6540",
+            "8398",
+            "5541",
+            "5542",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4812",
+            "4813",
+            "4814",
+            "4816",
+            "4821",
+            "4899",
+            "4900"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.alrajhibank.com.my/personal/cards/credit-cards",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer product page and disclosure link."
+        },
+        {
+          "url": "https://www.alrajhibank.com.my/assets/files/ARBM_Cash_Back_TC_ENG_bc01b5ff5b.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Official cashback terms, effective 18 March 2026; Tables 1-3 and clauses 4-7."
         }
       ]
     },
