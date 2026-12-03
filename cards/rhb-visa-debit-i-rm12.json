@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "rhb-visa-debit-i-rm12",
+  "cardName": "RHB Visa Debit Card-i (RM12)",
+  "issuer": "RHB Islamic Bank",
+  "issuerId": "rhbi-my",
+  "cardType": "DEBIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "CALENDAR",
+  "fxFeePercent": 1,
+  "notes": "Only the RM12 variant earns cashback; the RM8 variant does not. Cashback applies to eligible overseas purchases on active cards, not withdrawals, and is credited monthly. Cashback is gross; foreign-currency conversion fees are separate.",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail purchases",
+      "ratePercent": 0.5,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rhbgroup.com/islamic/cards/debit-cards/rhb-debit-card-visa-i/index.html",
+      "lastVerified": "2026-12-03",
+      "notes": "Card identity and retail cashback"
+    },
+    {
+      "url": "https://www.rhbgroup.com/-/media/Microsites/mcv/files/TnC_Debit_Character_Debit_Card_i.pdf",
+      "lastVerified": "2026-12-03",
+      "notes": "Clauses 7 and 9: conversion fee, cashback and withdrawal exclusions"
+    },
+    {
+      "url": "https://www.rhbgroup.com/-/media/Microsites/overview_premier/files/TnC_Debit_Character_Debit_Card_i.pdf",
+      "lastVerified": "2026-12-03",
+      "notes": "Terms effective 7 December 2026 retain the 0.5% RM12 cashback"
+    }
+  ]
+}
