@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T15:21:51Z",
-  "cardCount": 15,
+  "generatedAt": "2026-12-03T16:51:00Z",
+  "cardCount": 17,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -228,6 +228,204 @@
           "notes": "8x TBP on e-wallet top-ups and e-commerce up to RM3,000/cycle each (~RM40 value), 1x thereafter. 3x dining & overseas.",
           "lastVerified": "2026-11-07",
           "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "ambank-visa-platinum",
+      "cardName": "AmBank Visa Platinum Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "AmBonus points, not automatic cashback. Reference value uses the November 2026 issuer catalogue's RM50 credit for 32,000 points. Rate is estimated for eligible personal retail spend posted to the statement. No points on petrol or e-wallet reloads; minimum-payment status, business use, prepayments, reversals, instalments and JomPAY/FPX/DuitNow QR exclusions must be determined outside this JSON. Issuer classifies card-present overseas spend; no overseas uplift is modelled for purchases marked online.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend",
+          "ratePercent": 0.15625,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "channels": {}
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail in person",
+          "ratePercent": 0.3125,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-visa-platinum-card",
+          "notes": "Conventional and Islamic Visa Platinum product page; overseas in-person multiplier.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "Section II: base earn, statement posting and exclusions.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "November 2026 redemption catalogue, MNY50: RM50 credit for 32,000 points.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "ambank-islamic-visa-platinum",
+      "cardName": "AmBank Islamic Visa Platinum Card",
+      "issuer": "AmBank Islamic",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "AmBonus points, not automatic cashback. Reference value uses the November 2026 issuer catalogue's RM50 credit for 32,000 points. Rate is estimated for eligible personal retail spend posted to the statement. No points on petrol or e-wallet reloads; minimum-payment status, business use, prepayments, reversals, instalments and JomPAY/FPX/DuitNow QR exclusions must be determined outside this JSON. Issuer classifies card-present overseas spend; no overseas uplift is modelled for purchases marked online.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend",
+          "ratePercent": 0.15625,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "channels": {}
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail in person",
+          "ratePercent": 0.3125,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-visa-platinum-card",
+          "notes": "Conventional and Islamic Visa Platinum product page; overseas in-person multiplier.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "Section II: base earn, statement posting and exclusions.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "November 2026 redemption catalogue, MNY50: RM50 credit for 32,000 points.",
+          "lastVerified": "2026-12-03"
         }
       ]
     },
