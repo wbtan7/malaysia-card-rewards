@@ -1,7 +1,10 @@
 {
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
   "id": "hlb-essential",
   "cardName": "HLB Essential",
   "issuer": "Hong Leong Bank",
+  "issuerId": "hlb-my",
   "cardType": "CREDIT",
   "network": "VISA",
   "currency": "MYR",
@@ -15,6 +18,7 @@
   ],
   "rules": [
     {
+      "categoryKey": "INSURANCE",
       "categoryName": "Insurance",
       "ratePercent": 0.5,
       "rewardUnit": "CASHBACK",
@@ -46,6 +50,7 @@
       ]
     },
     {
+      "categoryKey": "RETAIL",
       "categoryName": "Retail & Shopping",
       "ratePercent": 1.0,
       "rewardUnit": "CASHBACK",
@@ -89,6 +94,7 @@
       "lowerTierRate": 0.5
     },
     {
+      "categoryKey": "TRAVEL",
       "categoryName": "Travel",
       "ratePercent": 1.0,
       "rewardUnit": "CASHBACK",
@@ -126,6 +132,7 @@
       "lowerTierRate": 0.5
     },
     {
+      "categoryKey": "RETAIL",
       "categoryName": "Other eligible retail",
       "ratePercent": 0.2,
       "rewardUnit": "CASHBACK",

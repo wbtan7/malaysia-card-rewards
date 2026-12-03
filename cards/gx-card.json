@@ -1,7 +1,10 @@
 {
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
   "id": "gx-card",
   "cardName": "GX Card",
   "issuer": "GXBank",
+  "issuerId": "gxbank-my",
   "cardType": "DEBIT",
   "network": "MASTERCARD",
   "currency": "MYR",
@@ -19,6 +22,7 @@
   ],
   "rules": [
     {
+      "categoryKey": "OVERSEAS",
       "categoryName": "Overseas In-Store (1%)",
       "ratePercent": 1.0,
       "rewardUnit": "CASHBACK",
@@ -48,6 +52,7 @@
       "validUntil": "2026-12-31"
     },
     {
+      "categoryKey": "RETAIL",
       "categoryName": "Other eligible retail",
       "ratePercent": 0.1,
       "rewardUnit": "CASHBACK",

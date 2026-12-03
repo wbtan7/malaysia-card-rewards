@@ -1,7 +1,10 @@
 {
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
   "id": "ryt-card",
   "cardName": "Ryt Card",
   "issuer": "Ryt Bank",
+  "issuerId": "ryt-my",
   "cardType": "DEBIT",
   "network": "VISA",
   "currency": "MYR",
@@ -19,6 +22,7 @@
   ],
   "rules": [
     {
+      "categoryKey": "OVERSEAS",
       "categoryName": "Overseas In-Store (1.2%)",
       "ratePercent": 1.2,
       "rewardUnit": "CASHBACK",

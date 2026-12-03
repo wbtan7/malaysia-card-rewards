@@ -1,7 +1,10 @@
 {
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
   "id": "tng-ewallet-visa-travel-card",
   "cardName": "TNG eWallet Visa Travel Card",
   "issuer": "Touch 'n Go",
+  "issuerId": "tngd-my",
   "cardType": "PREPAID",
   "network": "VISA",
   "currency": "MYR",
@@ -20,6 +23,7 @@
   "notes": "Travel Cashback Campaign 3.0 until 31 Dec 2026. Separate limited-redemption travel vouchers can be configured with maxRedemptionsPerCycle.",
   "rules": [
     {
+      "categoryKey": "OVERSEAS",
       "categoryName": "Overseas In-Store (RM300+)",
       "ratePercent": 3.0,
       "rewardUnit": "CASHBACK",
@@ -50,6 +54,7 @@
       "validUntil": "2026-12-31"
     },
     {
+      "categoryKey": "OVERSEAS",
       "categoryName": "Overseas In-Store (RM150-299)",
       "ratePercent": 1.5,
       "rewardUnit": "CASHBACK",
@@ -80,6 +85,7 @@
       "validUntil": "2026-12-31"
     },
     {
+      "categoryKey": "OVERSEAS",
       "categoryName": "Overseas In-Store (RM2-149)",
       "ratePercent": 0.5,
       "rewardUnit": "CASHBACK",
@@ -110,6 +116,7 @@
       "validUntil": "2026-12-31"
     },
     {
+      "categoryKey": "OVERSEAS",
       "categoryName": "Overseas Online (Wed 1%)",
       "ratePercent": 1.0,
       "rewardUnit": "CASHBACK",
@@ -136,7 +143,10 @@
         "9402",
         "9405"
       ],
-      "validUntil": "2026-12-31"
+      "validUntil": "2026-12-31",
+      "daysOfWeek": [
+        "WED"
+      ]
     }
   ],
   "sources": [

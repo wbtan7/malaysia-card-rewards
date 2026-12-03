@@ -1,7 +1,10 @@
 {
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
   "id": "public-bank-quantum-visa",
   "cardName": "Public Bank Quantum Visa",
   "issuer": "Public Bank",
+  "issuerId": "pbb-my",
   "cardType": "CREDIT",
   "network": "VISA",
   "currency": "MYR",
@@ -17,6 +20,7 @@
   ],
   "rules": [
     {
+      "categoryKey": "CONTACTLESS",
       "categoryName": "Contactless Spend",
       "ratePercent": 1.0,
       "rewardUnit": "CASHBACK",

@@ -1,7 +1,10 @@
 {
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
   "id": "hlb-wise",
   "cardName": "HLB Wise",
   "issuer": "Hong Leong Bank",
+  "issuerId": "hlb-my",
   "cardType": "CREDIT",
   "network": "VISA",
   "currency": "MYR",
@@ -15,6 +18,7 @@
   ],
   "rules": [
     {
+      "categoryKey": "DINING",
       "categoryName": "Dining (Weekend)",
       "ratePercent": 15.0,
       "rewardUnit": "CASHBACK",
@@ -48,6 +52,7 @@
       "weekdayRate": 0.5
     },
     {
+      "categoryKey": "GROCERIES",
       "categoryName": "Groceries",
       "ratePercent": 10.0,
       "rewardUnit": "CASHBACK",
@@ -80,6 +85,7 @@
       "weekdayRate": 0.5
     },
     {
+      "categoryKey": "PHARMACY",
       "categoryName": "Pharmacy",
       "ratePercent": 10.0,
       "rewardUnit": "CASHBACK",
@@ -112,6 +118,7 @@
       "weekdayRate": 0.5
     },
     {
+      "categoryKey": "CONVENIENCE",
       "categoryName": "Selected convenience stores",
       "ratePercent": 10.0,
       "rewardUnit": "CASHBACK",
@@ -148,6 +155,7 @@
       ]
     },
     {
+      "categoryKey": "PETROL",
       "categoryName": "Petrol",
       "ratePercent": 10.0,
       "rewardUnit": "CASHBACK",
@@ -182,6 +190,7 @@
       ]
     },
     {
+      "categoryKey": "EWALLET",
       "categoryName": "Online & E-Wallet",
       "ratePercent": 1.0,
       "rewardUnit": "CASHBACK",
@@ -210,6 +219,7 @@
       ]
     },
     {
+      "categoryKey": "RETAIL",
       "categoryName": "Other eligible retail",
       "ratePercent": 0.2,
       "rewardUnit": "CASHBACK",

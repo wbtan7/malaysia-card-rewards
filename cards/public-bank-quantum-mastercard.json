@@ -1,7 +1,10 @@
 {
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
   "id": "public-bank-quantum-mastercard",
   "cardName": "Public Bank Quantum Master",
   "issuer": "Public Bank",
+  "issuerId": "pbb-my",
   "cardType": "CREDIT",
   "network": "MASTERCARD",
   "currency": "MYR",
@@ -17,6 +20,7 @@
   ],
   "rules": [
     {
+      "categoryKey": "OVERSEAS",
       "categoryName": "Overseas Spend",
       "ratePercent": 2.0,
       "rewardUnit": "CASHBACK",

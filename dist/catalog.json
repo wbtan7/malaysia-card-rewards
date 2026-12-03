@@ -1,12 +1,16 @@
 {
+  "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T14:07:44Z",
+  "generatedAt": "2026-12-03T15:21:51Z",
   "cardCount": 15,
   "cards": [
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "alliance-bank-virtual-credit-card",
       "cardName": "Alliance Bank Virtual Credit Card",
       "issuer": "Alliance Bank",
+      "issuerId": "abmb-my",
       "cardType": "CREDIT",
       "network": "VISA",
       "currency": "MYR",
@@ -22,6 +26,7 @@
       "notes": "TBP valued at 600 TBP = RM1 (8x = 1.3333%, 3x = 0.5%, 1x = 0.1667%).",
       "rules": [
         {
+          "categoryKey": "EWALLET",
           "categoryName": "E-Wallet Reload (8x TBP)",
           "ratePercent": 0.1667,
           "rewardUnit": "POINTS",
@@ -55,9 +60,16 @@
           "minCycleSpend": 3000.0,
           "lowerTierRate": 1.3333,
           "isMarginalTier": true,
-          "tierSpendByCategory": true
+          "tierSpendByCategory": true,
+          "pointsSpec": {
+            "pointName": "Timeless Bonus Points",
+            "pointsPerMyr": 1.0,
+            "lowerTierPointsPerMyr": 8.0,
+            "assumedMyrPerPoint": 0.001667
+          }
         },
         {
+          "categoryKey": "ONLINE",
           "categoryName": "Online Shopping (8x TBP)",
           "ratePercent": 0.1667,
           "rewardUnit": "POINTS",
@@ -92,9 +104,16 @@
           "minCycleSpend": 3000.0,
           "lowerTierRate": 1.3333,
           "isMarginalTier": true,
-          "tierSpendByCategory": true
+          "tierSpendByCategory": true,
+          "pointsSpec": {
+            "pointName": "Timeless Bonus Points",
+            "pointsPerMyr": 1.0,
+            "lowerTierPointsPerMyr": 8.0,
+            "assumedMyrPerPoint": 0.001667
+          }
         },
         {
+          "categoryKey": "DINING",
           "categoryName": "Dining (3x TBP)",
           "ratePercent": 0.5,
           "rewardUnit": "POINTS",
@@ -123,9 +142,15 @@
             "9399",
             "9402",
             "9405"
-          ]
+          ],
+          "pointsSpec": {
+            "pointName": "Timeless Bonus Points",
+            "pointsPerMyr": 3.0,
+            "assumedMyrPerPoint": 0.001667
+          }
         },
         {
+          "categoryKey": "OVERSEAS",
           "categoryName": "Overseas (3x TBP)",
           "ratePercent": 0.5,
           "rewardUnit": "POINTS",
@@ -153,9 +178,15 @@
             "9405",
             "5541",
             "5542"
-          ]
+          ],
+          "pointsSpec": {
+            "pointName": "Timeless Bonus Points",
+            "pointsPerMyr": 3.0,
+            "assumedMyrPerPoint": 0.001667
+          }
         },
         {
+          "categoryKey": "RETAIL",
           "categoryName": "Other eligible retail",
           "ratePercent": 0.1667,
           "rewardUnit": "POINTS",
@@ -183,7 +214,12 @@
             "9405",
             "5541",
             "5542"
-          ]
+          ],
+          "pointsSpec": {
+            "pointName": "Timeless Bonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.001667
+          }
         }
       ],
       "sources": [
@@ -196,9 +232,12 @@
       ]
     },
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "bank-muamalat-eon-visa-infinite-i",
       "cardName": "Bank Muamalat Eon Visa Infinite-i",
       "issuer": "Bank Muamalat",
+      "issuerId": "bmmb-my",
       "cardType": "CREDIT",
       "network": "VISA",
       "currency": "MYR",
@@ -213,6 +252,7 @@
       ],
       "rules": [
         {
+          "categoryKey": "CONTACTLESS",
           "categoryName": "Contactless Spend",
           "ratePercent": 5.0,
           "rewardUnit": "CASHBACK",
@@ -241,6 +281,7 @@
           ]
         },
         {
+          "categoryKey": "OVERSEAS",
           "categoryName": "Overseas Retail",
           "ratePercent": 1.0,
           "rewardUnit": "CASHBACK",
@@ -279,14 +320,18 @@
       ]
     },
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "cimb-petronas-visa-infinite-i",
       "cardName": "CIMB Petronas Visa Infinite-i",
       "issuer": "CIMB",
+      "issuerId": "cimb-my",
       "cardType": "CREDIT",
       "network": "VISA",
       "currency": "MYR",
       "colorHex": "#7B1FA2",
       "cycle": "STATEMENT",
+      "tierBasis": "STATEMENT_BALANCE",
       "minMonthlySpend": 1500.0,
       "maxMonthlyCashbackCap": 0.0,
       "searchAliases": [
@@ -298,6 +343,7 @@
       "notes": "Tier depends on qualifying statement balance (RM1,500-3,999 vs RM4,000+).",
       "rules": [
         {
+          "categoryKey": "PETROL",
           "categoryName": "Petrol (Petronas & Setel)",
           "ratePercent": 12.0,
           "rewardUnit": "CASHBACK",
@@ -346,6 +392,7 @@
           "appPackageName": "com.setel.biz"
         },
         {
+          "categoryKey": "DINING",
           "categoryName": "Dining",
           "ratePercent": 6.0,
           "rewardUnit": "CASHBACK",
@@ -383,6 +430,7 @@
           "lowerTierRate": 3.0
         },
         {
+          "categoryKey": "GROCERIES",
           "categoryName": "Groceries",
           "ratePercent": 6.0,
           "rewardUnit": "CASHBACK",
@@ -418,6 +466,7 @@
           "lowerTierRate": 3.0
         },
         {
+          "categoryKey": "PARKING",
           "categoryName": "Cashless Parking",
           "ratePercent": 6.0,
           "rewardUnit": "CASHBACK",
@@ -451,6 +500,7 @@
           "lowerTierRate": 3.0
         },
         {
+          "categoryKey": "OVERSEAS",
           "categoryName": "Overseas Spend",
           "ratePercent": 1.0,
           "rewardUnit": "CASHBACK",
@@ -489,9 +539,12 @@
       ]
     },
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "cimb-preferred-visa-infinite",
       "cardName": "CIMB Preferred Visa Infinite",
       "issuer": "CIMB",
+      "issuerId": "cimb-my",
       "cardType": "CREDIT",
       "network": "VISA",
       "currency": "MYR",
@@ -507,6 +560,7 @@
       "notes": "Base points modeled at 500 BP = RM1. 8x BP AUM campaign requires separate AUM qualification.",
       "rules": [
         {
+          "categoryKey": "OVERSEAS",
           "categoryName": "Overseas base (2 BP/RM)",
           "ratePercent": 0.4,
           "rewardUnit": "POINTS",
@@ -532,9 +586,15 @@
             "9399",
             "9402",
             "9405"
-          ]
+          ],
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 2.0,
+            "assumedMyrPerPoint": 0.002
+          }
         },
         {
+          "categoryKey": "RETAIL",
           "categoryName": "Other eligible retail",
           "ratePercent": 0.2,
           "rewardUnit": "POINTS",
@@ -560,7 +620,12 @@
             "9399",
             "9402",
             "9405"
-          ]
+          ],
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.002
+          }
         }
       ],
       "sources": [
@@ -573,9 +638,12 @@
       ]
     },
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "hlb-essential",
       "cardName": "HLB Essential",
       "issuer": "Hong Leong Bank",
+      "issuerId": "hlb-my",
       "cardType": "CREDIT",
       "network": "VISA",
       "currency": "MYR",
@@ -589,6 +657,7 @@
       ],
       "rules": [
         {
+          "categoryKey": "INSURANCE",
           "categoryName": "Insurance",
           "ratePercent": 0.5,
           "rewardUnit": "CASHBACK",
@@ -620,6 +689,7 @@
           ]
         },
         {
+          "categoryKey": "RETAIL",
           "categoryName": "Retail & Shopping",
           "ratePercent": 1.0,
           "rewardUnit": "CASHBACK",
@@ -663,6 +733,7 @@
           "lowerTierRate": 0.5
         },
         {
+          "categoryKey": "TRAVEL",
           "categoryName": "Travel",
           "ratePercent": 1.0,
           "rewardUnit": "CASHBACK",
@@ -700,6 +771,7 @@
           "lowerTierRate": 0.5
         },
         {
+          "categoryKey": "RETAIL",
           "categoryName": "Other eligible retail",
           "ratePercent": 0.2,
           "rewardUnit": "CASHBACK",
@@ -738,9 +810,12 @@
       ]
     },
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "hlb-wise",
       "cardName": "HLB Wise",
       "issuer": "Hong Leong Bank",
+      "issuerId": "hlb-my",
       "cardType": "CREDIT",
       "network": "VISA",
       "currency": "MYR",
@@ -754,6 +829,7 @@
       ],
       "rules": [
         {
+          "categoryKey": "DINING",
           "categoryName": "Dining (Weekend)",
           "ratePercent": 15.0,
           "rewardUnit": "CASHBACK",
@@ -787,6 +863,7 @@
           "weekdayRate": 0.5
         },
         {
+          "categoryKey": "GROCERIES",
           "categoryName": "Groceries",
           "ratePercent": 10.0,
           "rewardUnit": "CASHBACK",
@@ -819,6 +896,7 @@
           "weekdayRate": 0.5
         },
         {
+          "categoryKey": "PHARMACY",
           "categoryName": "Pharmacy",
           "ratePercent": 10.0,
           "rewardUnit": "CASHBACK",
@@ -851,6 +929,7 @@
           "weekdayRate": 0.5
         },
         {
+          "categoryKey": "CONVENIENCE",
           "categoryName": "Selected convenience stores",
           "ratePercent": 10.0,
           "rewardUnit": "CASHBACK",
@@ -887,6 +966,7 @@
           ]
         },
         {
+          "categoryKey": "PETROL",
           "categoryName": "Petrol",
           "ratePercent": 10.0,
           "rewardUnit": "CASHBACK",
@@ -921,6 +1001,7 @@
           ]
         },
         {
+          "categoryKey": "EWALLET",
           "categoryName": "Online & E-Wallet",
           "ratePercent": 1.0,
           "rewardUnit": "CASHBACK",
@@ -949,6 +1030,7 @@
           ]
         },
         {
+          "categoryKey": "RETAIL",
           "categoryName": "Other eligible retail",
           "ratePercent": 0.2,
           "rewardUnit": "CASHBACK",
@@ -987,9 +1069,12 @@
       ]
     },
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "maybank-krisflyer-amex-platinum",
       "cardName": "Maybank Krisflyer Amex",
       "issuer": "Maybank",
+      "issuerId": "maybank-my",
       "cardType": "CREDIT",
       "network": "AMEX",
       "currency": "MYR",
@@ -1007,6 +1092,7 @@
       "notes": "Rates shown assume RM0.02 per KrisFlyer mile for comparison.",
       "rules": [
         {
+          "categoryKey": "TRAVEL",
           "categoryName": "SIA / Scoot / KrisShop online (1 mile/RM)",
           "ratePercent": 2.0,
           "rewardUnit": "MILES",
@@ -1038,9 +1124,15 @@
             "SIA",
             "Scoot",
             "KrisShop"
-          ]
+          ],
+          "pointsSpec": {
+            "pointName": "KrisFlyer Miles",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.02
+          }
         },
         {
+          "categoryKey": "ONLINE",
           "categoryName": "Online (0.5 mile/RM)",
           "ratePercent": 1.0,
           "rewardUnit": "MILES",
@@ -1070,9 +1162,15 @@
             "6300",
             "5960",
             "4814"
-          ]
+          ],
+          "pointsSpec": {
+            "pointName": "KrisFlyer Miles",
+            "pointsPerMyr": 0.5,
+            "assumedMyrPerPoint": 0.02
+          }
         },
         {
+          "categoryKey": "OVERSEAS",
           "categoryName": "Overseas (0.5 mile/RM)",
           "ratePercent": 1.0,
           "rewardUnit": "MILES",
@@ -1098,9 +1196,15 @@
             "9399",
             "9402",
             "9405"
-          ]
+          ],
+          "pointsSpec": {
+            "pointName": "KrisFlyer Miles",
+            "pointsPerMyr": 0.5,
+            "assumedMyrPerPoint": 0.02
+          }
         },
         {
+          "categoryKey": "RETAIL",
           "categoryName": "Other eligible retail",
           "ratePercent": 0.8,
           "rewardUnit": "MILES",
@@ -1126,7 +1230,12 @@
             "9399",
             "9402",
             "9405"
-          ]
+          ],
+          "pointsSpec": {
+            "pointName": "KrisFlyer Miles",
+            "pointsPerMyr": 0.4,
+            "assumedMyrPerPoint": 0.02
+          }
         }
       ],
       "sources": [
@@ -1139,9 +1248,12 @@
       ]
     },
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "public-bank-quantum-mastercard",
       "cardName": "Public Bank Quantum Master",
       "issuer": "Public Bank",
+      "issuerId": "pbb-my",
       "cardType": "CREDIT",
       "network": "MASTERCARD",
       "currency": "MYR",
@@ -1157,6 +1269,7 @@
       ],
       "rules": [
         {
+          "categoryKey": "OVERSEAS",
           "categoryName": "Overseas Spend",
           "ratePercent": 2.0,
           "rewardUnit": "CASHBACK",
@@ -1196,9 +1309,12 @@
       ]
     },
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "public-bank-quantum-visa",
       "cardName": "Public Bank Quantum Visa",
       "issuer": "Public Bank",
+      "issuerId": "pbb-my",
       "cardType": "CREDIT",
       "network": "VISA",
       "currency": "MYR",
@@ -1214,6 +1330,7 @@
       ],
       "rules": [
         {
+          "categoryKey": "CONTACTLESS",
           "categoryName": "Contactless Spend",
           "ratePercent": 1.0,
           "rewardUnit": "CASHBACK",
@@ -1253,9 +1370,12 @@
       ]
     },
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "uob-one-classic",
       "cardName": "UOB One Classic",
       "issuer": "UOB",
+      "issuerId": "uob-my",
       "cardType": "CREDIT",
       "network": "VISA",
       "currency": "MYR",
@@ -1268,6 +1388,7 @@
       ],
       "rules": [
         {
+          "categoryKey": "PETROL",
           "categoryName": "Petrol",
           "ratePercent": 10.0,
           "rewardUnit": "CASHBACK",
@@ -1299,6 +1420,7 @@
           ]
         },
         {
+          "categoryKey": "DINING",
           "categoryName": "Dining",
           "ratePercent": 10.0,
           "rewardUnit": "CASHBACK",
@@ -1330,6 +1452,7 @@
           ]
         },
         {
+          "categoryKey": "GROCERIES",
           "categoryName": "Groceries",
           "ratePercent": 10.0,
           "rewardUnit": "CASHBACK",
@@ -1377,6 +1500,7 @@
           ]
         },
         {
+          "categoryKey": "TRANSPORT",
           "categoryName": "Grab",
           "ratePercent": 10.0,
           "rewardUnit": "CASHBACK",
@@ -1414,6 +1538,7 @@
           "appPackageName": "com.grabtaxi.passenger"
         },
         {
+          "categoryKey": "RETAIL",
           "categoryName": "Other eligible retail",
           "ratePercent": 0.2,
           "rewardUnit": "CASHBACK",
@@ -1452,9 +1577,12 @@
       ]
     },
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "uob-one-platinum",
       "cardName": "UOB One Platinum",
       "issuer": "UOB",
+      "issuerId": "uob-my",
       "cardType": "CREDIT",
       "network": "VISA",
       "currency": "MYR",
@@ -1468,6 +1596,7 @@
       ],
       "rules": [
         {
+          "categoryKey": "PETROL",
           "categoryName": "Petrol",
           "ratePercent": 10.0,
           "rewardUnit": "CASHBACK",
@@ -1499,6 +1628,7 @@
           ]
         },
         {
+          "categoryKey": "DINING",
           "categoryName": "Dining",
           "ratePercent": 10.0,
           "rewardUnit": "CASHBACK",
@@ -1530,6 +1660,7 @@
           ]
         },
         {
+          "categoryKey": "GROCERIES",
           "categoryName": "Groceries",
           "ratePercent": 10.0,
           "rewardUnit": "CASHBACK",
@@ -1577,6 +1708,7 @@
           ]
         },
         {
+          "categoryKey": "TRANSPORT",
           "categoryName": "Grab",
           "ratePercent": 10.0,
           "rewardUnit": "CASHBACK",
@@ -1614,6 +1746,7 @@
           "appPackageName": "com.grabtaxi.passenger"
         },
         {
+          "categoryKey": "RETAIL",
           "categoryName": "Other eligible retail",
           "ratePercent": 0.2,
           "rewardUnit": "CASHBACK",
@@ -1652,9 +1785,12 @@
       ]
     },
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "gx-card",
       "cardName": "GX Card",
       "issuer": "GXBank",
+      "issuerId": "gxbank-my",
       "cardType": "DEBIT",
       "network": "MASTERCARD",
       "currency": "MYR",
@@ -1672,6 +1808,7 @@
       ],
       "rules": [
         {
+          "categoryKey": "OVERSEAS",
           "categoryName": "Overseas In-Store (1%)",
           "ratePercent": 1.0,
           "rewardUnit": "CASHBACK",
@@ -1701,6 +1838,7 @@
           "validUntil": "2026-12-31"
         },
         {
+          "categoryKey": "RETAIL",
           "categoryName": "Other eligible retail",
           "ratePercent": 0.1,
           "rewardUnit": "CASHBACK",
@@ -1739,9 +1877,12 @@
       ]
     },
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "ryt-card",
       "cardName": "Ryt Card",
       "issuer": "Ryt Bank",
+      "issuerId": "ryt-my",
       "cardType": "DEBIT",
       "network": "VISA",
       "currency": "MYR",
@@ -1759,6 +1900,7 @@
       ],
       "rules": [
         {
+          "categoryKey": "OVERSEAS",
           "categoryName": "Overseas In-Store (1.2%)",
           "ratePercent": 1.2,
           "rewardUnit": "CASHBACK",
@@ -1797,9 +1939,12 @@
       ]
     },
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "tng-ewallet-visa-travel-card",
       "cardName": "TNG eWallet Visa Travel Card",
       "issuer": "Touch 'n Go",
+      "issuerId": "tngd-my",
       "cardType": "PREPAID",
       "network": "VISA",
       "currency": "MYR",
@@ -1818,6 +1963,7 @@
       "notes": "Travel Cashback Campaign 3.0 until 31 Dec 2026. Separate limited-redemption travel vouchers can be configured with maxRedemptionsPerCycle.",
       "rules": [
         {
+          "categoryKey": "OVERSEAS",
           "categoryName": "Overseas In-Store (RM300+)",
           "ratePercent": 3.0,
           "rewardUnit": "CASHBACK",
@@ -1848,6 +1994,7 @@
           "validUntil": "2026-12-31"
         },
         {
+          "categoryKey": "OVERSEAS",
           "categoryName": "Overseas In-Store (RM150-299)",
           "ratePercent": 1.5,
           "rewardUnit": "CASHBACK",
@@ -1878,6 +2025,7 @@
           "validUntil": "2026-12-31"
         },
         {
+          "categoryKey": "OVERSEAS",
           "categoryName": "Overseas In-Store (RM2-149)",
           "ratePercent": 0.5,
           "rewardUnit": "CASHBACK",
@@ -1908,6 +2056,7 @@
           "validUntil": "2026-12-31"
         },
         {
+          "categoryKey": "OVERSEAS",
           "categoryName": "Overseas Online (Wed 1%)",
           "ratePercent": 1.0,
           "rewardUnit": "CASHBACK",
@@ -1934,7 +2083,10 @@
             "9402",
             "9405"
           ],
-          "validUntil": "2026-12-31"
+          "validUntil": "2026-12-31",
+          "daysOfWeek": [
+            "WED"
+          ]
         }
       ],
       "sources": [
@@ -1947,9 +2099,12 @@
       ]
     },
     {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "youtrip-malaysia",
       "cardName": "YouTrip Malaysia",
       "issuer": "YouTrip",
+      "issuerId": "youtrip-my",
       "cardType": "PREPAID",
       "network": "MASTERCARD",
       "currency": "MYR",
@@ -1967,6 +2122,7 @@
       "notes": "Early Access launched Dec 2026: 3% cashback on overseas in-store foreign-currency spend for first 6 months, capped RM25/calendar month, 0% FX across 150+ currencies.",
       "rules": [
         {
+          "categoryKey": "OVERSEAS",
           "categoryName": "Overseas In-Store (3% Promo)",
           "ratePercent": 3.0,
           "rewardUnit": "CASHBACK",

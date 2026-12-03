@@ -7,10 +7,10 @@
 [![Validate and Build Catalog](https://github.com/wbtan7/malaysia-card-rewards/actions/workflows/validate-and-build.yml/badge.svg)](https://github.com/wbtan7/malaysia-card-rewards/actions/workflows/validate-and-build.yml)
 [![Weekly T&C Watcher](https://github.com/wbtan7/malaysia-card-rewards/actions/workflows/tnc-watcher.yml/badge.svg)](https://github.com/wbtan7/malaysia-card-rewards/actions/workflows/tnc-watcher.yml)
 ![Cards Tracked](https://img.shields.io/badge/cards-15%20verified-00A86B?style=flat)
-![Schema](https://img.shields.io/badge/JSON%20Schema-Draft%202020--12-blue?style=flat)
+![Schema](https://img.shields.io/badge/JSON%20Schema-v1.0.0%20(Draft%202020--12)-blue?style=flat)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-[📦 Raw `catalog.json`](https://raw.githubusercontent.com/wbtan7/malaysia-card-rewards/main/dist/catalog.json) · [📐 JSON Schema](schema/card.schema.json) · [🃏 Browse Cards](cards/) · [🤝 Contribute](#-contributing)
+[📦 Raw `catalog.json`](https://raw.githubusercontent.com/wbtan7/malaysia-card-rewards/main/dist/catalog.json) · [📐 Schema v1](schema/v1/card.schema.json) · [📖 Spec](SPEC.md) · [🧩 TS & Kotlin Types](types/) · [🃏 Browse Cards](cards/) · [🤝 Contribute](#-contributing)
 
 </div>
 

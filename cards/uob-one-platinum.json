@@ -1,7 +1,10 @@
 {
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
   "id": "uob-one-platinum",
   "cardName": "UOB One Platinum",
   "issuer": "UOB",
+  "issuerId": "uob-my",
   "cardType": "CREDIT",
   "network": "VISA",
   "currency": "MYR",
@@ -15,6 +18,7 @@
   ],
   "rules": [
     {
+      "categoryKey": "PETROL",
       "categoryName": "Petrol",
       "ratePercent": 10.0,
       "rewardUnit": "CASHBACK",
@@ -46,6 +50,7 @@
       ]
     },
     {
+      "categoryKey": "DINING",
       "categoryName": "Dining",
       "ratePercent": 10.0,
       "rewardUnit": "CASHBACK",
@@ -77,6 +82,7 @@
       ]
     },
     {
+      "categoryKey": "GROCERIES",
       "categoryName": "Groceries",
       "ratePercent": 10.0,
       "rewardUnit": "CASHBACK",
@@ -124,6 +130,7 @@
       ]
     },
     {
+      "categoryKey": "TRANSPORT",
       "categoryName": "Grab",
       "ratePercent": 10.0,
       "rewardUnit": "CASHBACK",
@@ -161,6 +168,7 @@
       "appPackageName": "com.grabtaxi.passenger"
     },
     {
+      "categoryKey": "RETAIL",
       "categoryName": "Other eligible retail",
       "ratePercent": 0.2,
       "rewardUnit": "CASHBACK",
