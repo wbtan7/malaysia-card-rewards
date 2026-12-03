@@ -1,7 +1,10 @@
 {
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
   "id": "cimb-preferred-visa-infinite",
   "cardName": "CIMB Preferred Visa Infinite",
   "issuer": "CIMB",
+  "issuerId": "cimb-my",
   "cardType": "CREDIT",
   "network": "VISA",
   "currency": "MYR",
@@ -17,6 +20,7 @@
   "notes": "Base points modeled at 500 BP = RM1. 8x BP AUM campaign requires separate AUM qualification.",
   "rules": [
     {
+      "categoryKey": "OVERSEAS",
       "categoryName": "Overseas base (2 BP/RM)",
       "ratePercent": 0.4,
       "rewardUnit": "POINTS",
@@ -42,9 +46,15 @@
         "9399",
         "9402",
         "9405"
-      ]
+      ],
+      "pointsSpec": {
+        "pointName": "Bonus Points",
+        "pointsPerMyr": 2.0,
+        "assumedMyrPerPoint": 0.002
+      }
     },
     {
+      "categoryKey": "RETAIL",
       "categoryName": "Other eligible retail",
       "ratePercent": 0.2,
       "rewardUnit": "POINTS",
@@ -70,7 +80,12 @@
         "9399",
         "9402",
         "9405"
-      ]
+      ],
+      "pointsSpec": {
+        "pointName": "Bonus Points",
+        "pointsPerMyr": 1.0,
+        "assumedMyrPerPoint": 0.002
+      }
     }
   ],
   "sources": [

@@ -1,7 +1,10 @@
 {
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
   "id": "alliance-bank-virtual-credit-card",
   "cardName": "Alliance Bank Virtual Credit Card",
   "issuer": "Alliance Bank",
+  "issuerId": "abmb-my",
   "cardType": "CREDIT",
   "network": "VISA",
   "currency": "MYR",
@@ -17,6 +20,7 @@
   "notes": "TBP valued at 600 TBP = RM1 (8x = 1.3333%, 3x = 0.5%, 1x = 0.1667%).",
   "rules": [
     {
+      "categoryKey": "EWALLET",
       "categoryName": "E-Wallet Reload (8x TBP)",
       "ratePercent": 0.1667,
       "rewardUnit": "POINTS",
@@ -50,9 +54,16 @@
       "minCycleSpend": 3000.0,
       "lowerTierRate": 1.3333,
       "isMarginalTier": true,
-      "tierSpendByCategory": true
+      "tierSpendByCategory": true,
+      "pointsSpec": {
+        "pointName": "Timeless Bonus Points",
+        "pointsPerMyr": 1.0,
+        "lowerTierPointsPerMyr": 8.0,
+        "assumedMyrPerPoint": 0.001667
+      }
     },
     {
+      "categoryKey": "ONLINE",
       "categoryName": "Online Shopping (8x TBP)",
       "ratePercent": 0.1667,
       "rewardUnit": "POINTS",
@@ -87,9 +98,16 @@
       "minCycleSpend": 3000.0,
       "lowerTierRate": 1.3333,
       "isMarginalTier": true,
-      "tierSpendByCategory": true
+      "tierSpendByCategory": true,
+      "pointsSpec": {
+        "pointName": "Timeless Bonus Points",
+        "pointsPerMyr": 1.0,
+        "lowerTierPointsPerMyr": 8.0,
+        "assumedMyrPerPoint": 0.001667
+      }
     },
     {
+      "categoryKey": "DINING",
       "categoryName": "Dining (3x TBP)",
       "ratePercent": 0.5,
       "rewardUnit": "POINTS",
@@ -118,9 +136,15 @@
         "9399",
         "9402",
         "9405"
-      ]
+      ],
+      "pointsSpec": {
+        "pointName": "Timeless Bonus Points",
+        "pointsPerMyr": 3.0,
+        "assumedMyrPerPoint": 0.001667
+      }
     },
     {
+      "categoryKey": "OVERSEAS",
       "categoryName": "Overseas (3x TBP)",
       "ratePercent": 0.5,
       "rewardUnit": "POINTS",
@@ -148,9 +172,15 @@
         "9405",
         "5541",
         "5542"
-      ]
+      ],
+      "pointsSpec": {
+        "pointName": "Timeless Bonus Points",
+        "pointsPerMyr": 3.0,
+        "assumedMyrPerPoint": 0.001667
+      }
     },
     {
+      "categoryKey": "RETAIL",
       "categoryName": "Other eligible retail",
       "ratePercent": 0.1667,
       "rewardUnit": "POINTS",
@@ -178,7 +208,12 @@
         "9405",
         "5541",
         "5542"
-      ]
+      ],
+      "pointsSpec": {
+        "pointName": "Timeless Bonus Points",
+        "pointsPerMyr": 1.0,
+        "assumedMyrPerPoint": 0.001667
+      }
     }
   ],
   "sources": [

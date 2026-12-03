@@ -1,4 +1,6 @@
 {
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
   "id": "cimb-platinum-mastercard",
   "cardName": "CIMB Platinum Mastercard Credit Card",
   "issuer": "CIMB",
@@ -9,6 +11,7 @@
   "notes": "Base estimate: 1 Bonus Point per RM1 of eligible retail spend reflected in the statement. 0.2% is a value equivalent at CIMB's Pay With Points rate (500 points = RM1 at participating merchants), not cashback. Fuel MCCs are a proxy for the issuer's petrol-kiosk exclusion. Do not use this rule for recurring or direct-debit payments, FPX, JomPAY, DuitNow QR, instalments, fees, or other excluded transaction types that the schema cannot distinguish.",
   "rules": [
     {
+      "categoryKey": "RETAIL",
       "categoryName": "Eligible retail spend (points value estimate)",
       "ratePercent": 0.2,
       "rewardUnit": "POINTS",
@@ -25,7 +28,12 @@
         "9402",
         "9405",
         "6540"
-      ]
+      ],
+      "pointsSpec": {
+        "pointName": "Bonus Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002
+      }
     }
   ],
   "sources": [
@@ -44,5 +52,6 @@
       "lastVerified": "2026-12-03",
       "notes": "Pay With Points valuation at participating merchants"
     }
-  ]
+  ],
+  "issuerId": "cimb-my"
 }

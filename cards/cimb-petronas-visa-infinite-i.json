@@ -1,12 +1,16 @@
 {
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
   "id": "cimb-petronas-visa-infinite-i",
   "cardName": "CIMB Petronas Visa Infinite-i",
   "issuer": "CIMB",
+  "issuerId": "cimb-my",
   "cardType": "CREDIT",
   "network": "VISA",
   "currency": "MYR",
   "colorHex": "#7B1FA2",
   "cycle": "STATEMENT",
+  "tierBasis": "STATEMENT_BALANCE",
   "minMonthlySpend": 1500.0,
   "maxMonthlyCashbackCap": 0.0,
   "searchAliases": [
@@ -18,6 +22,7 @@
   "notes": "Tier depends on qualifying statement balance (RM1,500-3,999 vs RM4,000+).",
   "rules": [
     {
+      "categoryKey": "PETROL",
       "categoryName": "Petrol (Petronas & Setel)",
       "ratePercent": 12.0,
       "rewardUnit": "CASHBACK",
@@ -66,6 +71,7 @@
       "appPackageName": "com.setel.biz"
     },
     {
+      "categoryKey": "DINING",
       "categoryName": "Dining",
       "ratePercent": 6.0,
       "rewardUnit": "CASHBACK",
@@ -103,6 +109,7 @@
       "lowerTierRate": 3.0
     },
     {
+      "categoryKey": "GROCERIES",
       "categoryName": "Groceries",
       "ratePercent": 6.0,
       "rewardUnit": "CASHBACK",
@@ -138,6 +145,7 @@
       "lowerTierRate": 3.0
     },
     {
+      "categoryKey": "PARKING",
       "categoryName": "Cashless Parking",
       "ratePercent": 6.0,
       "rewardUnit": "CASHBACK",
@@ -171,6 +179,7 @@
       "lowerTierRate": 3.0
     },
     {
+      "categoryKey": "OVERSEAS",
       "categoryName": "Overseas Spend",
       "ratePercent": 1.0,
       "rewardUnit": "CASHBACK",

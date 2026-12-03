@@ -1,7 +1,10 @@
 {
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
   "id": "bank-muamalat-eon-visa-infinite-i",
   "cardName": "Bank Muamalat Eon Visa Infinite-i",
   "issuer": "Bank Muamalat",
+  "issuerId": "bmmb-my",
   "cardType": "CREDIT",
   "network": "VISA",
   "currency": "MYR",
@@ -16,6 +19,7 @@
   ],
   "rules": [
     {
+      "categoryKey": "CONTACTLESS",
       "categoryName": "Contactless Spend",
       "ratePercent": 5.0,
       "rewardUnit": "CASHBACK",
@@ -44,6 +48,7 @@
       ]
     },
     {
+      "categoryKey": "OVERSEAS",
       "categoryName": "Overseas Retail",
       "ratePercent": 1.0,
       "rewardUnit": "CASHBACK",

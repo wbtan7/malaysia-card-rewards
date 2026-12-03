@@ -1,0 +1,318 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/wbtan7/malaysia-card-rewards/main/schema/v1/card.schema.json",
+  "title": "Malaysia Payment Card Reward Specification (v1.0.0)",
+  "description": "Open data specification for Malaysian credit, debit, and prepaid card cashback, points, miles, and campaign voucher rules.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "cardName",
+    "issuer",
+    "issuerId",
+    "cardType",
+    "network",
+    "currency",
+    "cycle",
+    "rules",
+    "sources"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Optional JSON Schema URI for IDE autocomplete and live validation."
+    },
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^1\\.\\d+\\.\\d+$",
+      "description": "Semantic version of the card schema (v1.x.x)."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Unique URL-safe slug matching the filename (e.g., uob-one-platinum, tng-ewallet-visa-travel-card)."
+    },
+    "cardName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "issuer": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Human-readable issuing bank or e-money institution name."
+    },
+    "issuerId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+-my$",
+      "description": "Canonical issuer identifier (e.g., uob-my, hlb-my, cimb-my, tngd-my, youtrip-my)."
+    },
+    "cardType": {
+      "type": "string",
+      "enum": ["CREDIT", "DEBIT", "PREPAID"]
+    },
+    "network": {
+      "type": "string",
+      "enum": ["VISA", "MASTERCARD", "AMEX", "UNIONPAY", "MYDEBIT"]
+    },
+    "currency": {
+      "type": "string",
+      "const": "MYR"
+    },
+    "colorHex": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "cycle": {
+      "type": "string",
+      "enum": ["STATEMENT", "CALENDAR", "CAMPAIGN"],
+      "description": "Billing or reward cycle basis."
+    },
+    "tierBasis": {
+      "type": "string",
+      "enum": ["CYCLE_SPEND", "STATEMENT_BALANCE"],
+      "default": "CYCLE_SPEND",
+      "description": "Metric evaluated against minMonthlySpend / minCycleSpend (default CYCLE_SPEND; CIMB Petronas uses STATEMENT_BALANCE)."
+    },
+    "minMonthlySpend": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0,
+      "description": "Minimum eligible cycle spend (MYR) to unlock bonus tiers. 0 if none."
+    },
+    "maxMonthlyCashbackCap": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0,
+      "description": "Card-wide monthly cashback cap (MYR). 0 means uncapped at card level."
+    },
+    "fxFeePercent": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Foreign currency markup / cross-border fee percentage (0 for zero-FX travel cards)."
+    },
+    "searchAliases": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": []
+    },
+    "notes": {
+      "type": "string"
+    },
+    "rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["categoryKey", "categoryName", "ratePercent"],
+        "additionalProperties": false,
+        "properties": {
+          "categoryKey": {
+            "type": "string",
+            "enum": [
+              "DINING",
+              "GROCERIES",
+              "PHARMACY",
+              "CONVENIENCE",
+              "PETROL",
+              "EWALLET",
+              "ONLINE",
+              "OVERSEAS",
+              "CONTACTLESS",
+              "TRAVEL",
+              "INSURANCE",
+              "PARKING",
+              "TRANSPORT",
+              "RETAIL",
+              "OTHER"
+            ],
+            "description": "Canonical machine-readable category key for cross-card grouping and filtering."
+          },
+          "categoryName": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Human-readable label for display in UI."
+          },
+          "ratePercent": {
+            "type": "number",
+            "minimum": 0,
+            "description": "Effective cashback percentage (for points/miles cards, derived from pointsSpec)."
+          },
+          "rewardUnit": {
+            "type": "string",
+            "enum": ["CASHBACK", "POINTS", "MILES"],
+            "default": "CASHBACK"
+          },
+          "pointsSpec": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["pointName", "pointsPerMyr", "assumedMyrPerPoint"],
+            "description": "Structured valuation for POINTS or MILES rules.",
+            "properties": {
+              "pointName": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Program unit name (e.g., KrisFlyer Miles, Timeless Bonus Points, Bonus Points)."
+              },
+              "pointsPerMyr": {
+                "type": "number",
+                "minimum": 0,
+                "description": "Points or miles earned per RM1 spent at the primary rate."
+              },
+              "lowerTierPointsPerMyr": {
+                "type": "number",
+                "minimum": 0,
+                "description": "Optional points/miles per RM1 at lowerTierRate."
+              },
+              "assumedMyrPerPoint": {
+                "type": "number",
+                "minimum": 0,
+                "description": "Reference valuation in MYR per 1 point/mile used to compute ratePercent."
+              }
+            }
+          },
+          "monthlyCap": {
+            "type": "number",
+            "minimum": 0,
+            "default": 0,
+            "description": "Monthly cashback cap in MYR for this rule (0 = uncapped)."
+          },
+          "sharedCapGroup": {
+            "type": ["string", "null"],
+            "default": null,
+            "description": "Identifier linking rules that share a single monthly cap."
+          },
+          "matchAllRetail": {
+            "type": "boolean",
+            "default": false
+          },
+          "minTxAmount": {
+            "type": "number",
+            "minimum": 0,
+            "default": 0
+          },
+          "minCycleSpend": {
+            "type": "number",
+            "minimum": 0,
+            "default": 0
+          },
+          "lowerTierRate": {
+            "type": "number",
+            "minimum": 0,
+            "default": 0
+          },
+          "weekdayRate": {
+            "type": ["number", "null"],
+            "minimum": 0,
+            "default": null,
+            "description": "If set, ratePercent applies on weekends (Sat/Sun) and weekdayRate applies Mon-Fri."
+          },
+          "daysOfWeek": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"]
+            },
+            "uniqueItems": true,
+            "description": "If non-empty, rule only applies on the listed days of the week (e.g., [\"WED\"] for Wednesday promos)."
+          },
+          "isMarginalTier": {
+            "type": "boolean",
+            "default": false
+          },
+          "tierSpendByCategory": {
+            "type": "boolean",
+            "default": false
+          },
+          "maxRedemptionsPerCycle": {
+            "type": "integer",
+            "minimum": 0,
+            "default": 0,
+            "description": "Maximum number of transactions/vouchers eligible per cycle (0 = unlimited)."
+          },
+          "validFrom": {
+            "type": ["string", "null"],
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+            "default": null
+          },
+          "validUntil": {
+            "type": ["string", "null"],
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+            "default": null
+          },
+          "channels": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "contactlessOnly": { "type": "boolean", "default": false },
+              "physicalPosOnly": { "type": "boolean", "default": false },
+              "onlineOnly": { "type": "boolean", "default": false },
+              "overseasOnly": { "type": "boolean", "default": false }
+            }
+          },
+          "mccInclude": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^\\d{4}(-\\d{4})?$"
+            },
+            "default": []
+          },
+          "mccExclude": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^\\d{4}(-\\d{4})?$"
+            },
+            "default": []
+          },
+          "merchantsInclude": {
+            "type": "array",
+            "items": { "type": "string" },
+            "default": []
+          },
+          "merchantsExclude": {
+            "type": "array",
+            "items": { "type": "string" },
+            "default": []
+          },
+          "requiresApp": {
+            "type": "boolean",
+            "default": false
+          },
+          "appPackageName": {
+            "type": ["string", "null"],
+            "default": null
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["url", "lastVerified"],
+        "additionalProperties": false,
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "lastVerified": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "contentHash": {
+            "type": ["string", "null"],
+            "default": null,
+            "description": "SHA-256 hex digest of normalized source document text for automated T&C change detection."
+          }
+        }
+      }
+    }
+  }
+}
