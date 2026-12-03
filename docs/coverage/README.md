@@ -25,6 +25,7 @@ Reviewed 2026-12-03. The rows below link to issuer-sourced inventory pull reques
 | AmBank | [#20](https://github.com/wbtan7/malaysia-card-rewards/pull/20) |
 | Al Rajhi | [#21](https://github.com/wbtan7/malaysia-card-rewards/pull/21) |
 | CIMB | [#22](https://github.com/wbtan7/malaysia-card-rewards/pull/22) |
+| Citi (commercial only) | [#30](https://github.com/wbtan7/malaysia-card-rewards/pull/30) |
 | AEON Bank | [#23](https://github.com/wbtan7/malaysia-card-rewards/pull/23) |
 | AEON Credit | [#24](https://github.com/wbtan7/malaysia-card-rewards/pull/24) |
 | BSN | [#25](https://github.com/wbtan7/malaysia-card-rewards/pull/25) |
@@ -35,7 +36,7 @@ Reviewed 2026-12-03. The rows below link to issuer-sourced inventory pull reques
 ## Coverage boundary
 
 - Scope is Malaysian-issued credit, debit and prepaid cards. Conventional and Islamic entities within one group are usually in the same inventory. Legacy, invitation-only and business cards are identified where the issuer states those restrictions.
-- Use the [Bank Negara Financial Service Providers Directory](https://www.bnm.gov.my/directories/financial-service-providers-fsp-directory/) and [ABM member list](https://www.abm.org.my/about-us/abm-members/) to cross-check the issuer universe. A bank licence alone does not establish a retail card programme. This is a coverage snapshot, not a claim to cover every available card or non-bank prepaid programme.
+- Use the [Bank Negara Financial Service Providers Directory](https://www.bnm.gov.my/directories/financial-service-providers-fsp-directory/) and [ABM member list](https://www.abm.org.my/about-us/abm-members/) to cross-check the issuer universe. [PayNet’s MyDebit participant list](https://paynet.my/business-solutions/mydebit.html) is an additional check; participation is not evidence of a currently available personal card. A bank licence alone does not establish a retail card programme. This is a coverage snapshot, not a claim to cover every available card or non-bank prepaid programme.
 - [Citi transferred its Malaysia consumer banking and credit card business](https://www.citigroup.com/global/news/press-release/2022/citi-completes-sale-of-malaysia-and-thailand-consumer-banking-to-uob-group) to UOB. This is not a claim about Citi's institutional charge-card products.
 - KFH Malaysia [announced discontinuation](https://www.kfh.com.my/malaysia/personal/announcements/Discontinuation-of-Banking-Services---MyDebit--KFH-Cash-Recycler-Machines-Services---KFH-Debit-Card-i.html) of its debit card and MyDebit services effective 31 October 2026; do not treat its older product terms as an active card.
 - Verify availability and reward rules against the issuer, not an aggregator. Avoid zero-rate placeholders for unknown rewards.
