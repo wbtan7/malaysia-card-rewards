@@ -22,6 +22,11 @@ jobs:
       - name: Install jsonschema
         run: pip install --quiet jsonschema
 
+      - name: Check issuer coverage records and audit tests
+        run: |
+          python3 scripts/audit_coverage.py --check
+          python3 -m unittest discover -s tests
+
       - name: Validate cards and build catalog
         run: python3 scripts/build_catalog.py
 
