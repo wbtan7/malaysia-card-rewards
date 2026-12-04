@@ -1,0 +1,25 @@
+{
+  "issuer": "gxbank",
+  "checkedOn": "2026-12-03",
+  "status": "partial",
+  "sources": [
+    "https://www.gxbank.my/debit-card",
+    "https://www.gxbank.my/docs/terms/GX%20Card%20PDS%20-%20ENG%20and%20BM%20-%20Oct%202026.pdf"
+  ],
+  "notes": "The first-pass issuer inventory confirmed GX Card. It did not establish that there are no other cards or fully audit current campaigns.",
+  "products": [
+    {
+      "id": "gx-card",
+      "name": "GX Card",
+      "availability": "issuer-listed",
+      "catalogStatus": "partial",
+      "cardIds": [
+        "gx-card"
+      ],
+      "sources": [
+        "https://www.gxbank.my/debit-card"
+      ],
+      "notes": "Catalog models overseas cashback; domestic cashback is documented but not calculated by v1."
+    }
+  ]
+}
