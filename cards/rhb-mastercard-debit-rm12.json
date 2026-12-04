@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "rhb-mastercard-debit-rm12",
+  "cardName": "RHB Mastercard Debit Card (RM12)",
+  "issuer": "RHB Bank",
+  "issuerId": "rhb-my",
+  "cardType": "DEBIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "CALENDAR",
+  "fxFeePercent": 1,
+  "notes": "Only the RM12 variant earns cashback; the RM8 variant does not. Cashback applies to eligible overseas purchases on active cards, not withdrawals, and is credited monthly. Cashback is gross; foreign-currency conversion fees are separate.",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail purchases",
+      "ratePercent": 0.5,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rhbgroup.com/personal/cards/debit-cards/rhb-debit-card-mastercard/index.html",
+      "lastVerified": "2026-12-03",
+      "notes": "Card identity and retail cashback"
+    },
+    {
+      "url": "https://www.rhbgroup.com/-/media/Files/personal/current-account/overview/TnC_Debit_Card_Conventional.pdf",
+      "lastVerified": "2026-12-03",
+      "notes": "Clauses 7 and 9: conversion fee, cashback and withdrawal exclusions"
+    }
+  ]
+}
