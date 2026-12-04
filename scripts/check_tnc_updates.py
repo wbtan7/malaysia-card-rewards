@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import hashlib
 import json
 import re
@@ -53,6 +54,10 @@ def main() -> int:
     parser.add_argument("--report", type=Path, help="Optional Markdown report output path")
     args = parser.parse_args()
 
+    checked: dict[str, tuple[str | None, str | None]] = {}
+    source_count = stored_baseline_count = 0
+    today = dt.datetime.now(dt.timezone.utc).date()
+    expiry_labels: dict[tuple[str, str], set[str]] = {}
     changed: list[str] = []
     baseline_missing: list[str] = []
     errors: list[str] = []
@@ -60,14 +65,22 @@ def main() -> int:
     for path in sorted(CARDS_DIR.glob("*.json")):
         card = json.loads(path.read_text(encoding="utf-8"))
         modified = False
+        for rule in card.get("rules", []):
+            valid_until = rule.get("validUntil")
+            if valid_until and 0 <= (dt.date.fromisoformat(valid_until) - today).days <= 30:
+                expiry_labels.setdefault((valid_until, card["cardName"]), set()).add(rule["categoryName"])
         for src in card.get("sources", []):
             url = src["url"]
             old_hash = src.get("contentHash")
-            new_hash, err = fetch_normalized_hash(url)
+            source_count += 1
+            stored_baseline_count += bool(old_hash)
+            if url not in checked:
+                checked[url] = fetch_normalized_hash(url)
+            new_hash, err = checked[url]
             if err:
                 errors.append(f"- **{card['cardName']}** (`{path.name}`): failed to fetch {url} — `{err}`")
                 continue
-            if old_hash is None:
+            if not old_hash:
                 baseline_missing.append(f"- **{card['cardName']}** (`{path.name}`): baseline hash `{new_hash[:12]}` for {url}")
                 if args.update_hashes:
                     src["contentHash"] = new_hash
@@ -83,7 +96,20 @@ def main() -> int:
         if modified:
             path.write_text(json.dumps(card, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    lines = ["# Weekly T&C Watcher Report", ""]
+    failed_urls = sum(bool(error) for _, error in checked.values())
+    lines = [
+        "# Weekly T&C Watcher Report", "",
+        f"- Source references: {source_count}; distinct URLs fetched: {len(checked)}.",
+        f"- Stored baseline coverage: {stored_baseline_count}/{source_count} source references.",
+        f"- Failed URL fetches: {failed_urls}; changed baselines: {len(changed)} references.", "",
+    ]
+    if not stored_baseline_count:
+        lines.extend(["**No stored baselines. This run cannot detect a terms change.**", ""])
+    if expiry_labels:
+        lines.extend(["## Cataloged expiries in the next 30 days", ""])
+        for (end, name), labels in sorted(expiry_labels.items()):
+            lines.append(f"- {end}: **{name}** ({', '.join(sorted(labels))})")
+        lines.append("")
     if changed:
         lines += ["## Changed T&C Documents", *changed, ""]
     if baseline_missing:
