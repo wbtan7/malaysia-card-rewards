@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "affin-uitm-mastercard-i",
+  "cardName": "AFFIN UiTM Mastercard-i",
+  "issuer": "AFFIN Islamic",
+  "issuerId": "affin-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Points valuation uses AFFIN's 600-point RM1 redemption reference, not cash. Eligibility is limited to the issuer’s UiTM affinity groups. Apply to qualifying posted retail only; the issuer excludes non-personal/business transactions, refunds, financing instalments, cash advances, fees and card account payments. Those exclusions cannot all be identified by MCC.",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Weekend retail (5 points/RM)",
+      "ratePercent": 0.8333333333333334,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AFFIN Rewards Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.0016666666666666668
+      },
+      "daysOfWeek": [
+        "SAT",
+        "SUN"
+      ],
+      "matchAllRetail": true,
+      "mccExclude": [
+        "4814",
+        "4816",
+        "4821",
+        "4899",
+        "4900",
+        "5542",
+        "6010",
+        "6011",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Weekday retail (1 point/RM)",
+      "ratePercent": 0.16666666666666666,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AFFIN Rewards Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.0016666666666666668
+      },
+      "daysOfWeek": [
+        "MON",
+        "TUE",
+        "WED",
+        "THU",
+        "FRI"
+      ],
+      "matchAllRetail": true,
+      "mccExclude": [
+        "4814",
+        "4816",
+        "4821",
+        "4899",
+        "4900",
+        "5542",
+        "6010",
+        "6011",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.affinalways.com/en/affin-uitm",
+      "notes": "Official card page and earn rates.",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "url": "https://www.affinalways.com/storage/AffinAlways%20Collaterals/PersonalCollaterals2/Islamic%20Cards/CreditCard-i-GenericTnC-ENG.pdf",
+      "notes": "Effective 23 November 2026; section 8 specifies earning terms and exceptions.",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "url": "https://www.affinalways.com/storage/FAQs/FAQ-Revision-of-AFFIN-Rewards-Points-Redemption-Value-ENG.pdf",
+      "notes": "Redemption reference of 600 AFFIN Rewards Points per RM1, effective 1 June 2025.",
+      "lastVerified": "2026-12-03"
+    }
+  ]
+}
