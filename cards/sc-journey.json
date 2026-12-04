@@ -1,0 +1,153 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "sc-journey",
+  "cardName": "Standard Chartered Journey Credit Card",
+  "issuer": "Standard Chartered Bank Malaysia",
+  "issuerId": "sc-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Planning estimate for issuer-eligible posted retail only. One Journey Miles Point per RM1 for qualifying travel, dining and foreign-currency purchases outside Malaysia; one per RM5 on other eligible local MYR purchases. Domestic MYR conditions, merchant exclusions, day-level rounding, and FX-versus-geography are not fully machine-enforced by v1.0.0. Comparison value assumes RM0.02 per airline mile and two Journey Miles Points per airline mile; this is not a cash conversion rate.",
+  "rules": [
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Eligible MYR dining",
+      "ratePercent": 1,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Journey Miles Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "4814",
+        "4816",
+        "4829",
+        "4899",
+        "4900",
+        "4784",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6051",
+        "6540",
+        "7995",
+        "8999"
+      ],
+      "mccInclude": [
+        "5812",
+        "5813",
+        "5814"
+      ]
+    },
+    {
+      "categoryKey": "TRAVEL",
+      "categoryName": "Eligible MYR travel",
+      "ratePercent": 1,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Journey Miles Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "4814",
+        "4816",
+        "4829",
+        "4899",
+        "4900",
+        "4784",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6051",
+        "6540",
+        "7995",
+        "8999"
+      ],
+      "mccInclude": [
+        "3000-3299",
+        "3501-3999",
+        "4511",
+        "4722",
+        "7011",
+        "7012"
+      ]
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Eligible overseas foreign-currency retail",
+      "ratePercent": 1,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Journey Miles Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "4814",
+        "4816",
+        "4829",
+        "4899",
+        "4900",
+        "4784",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6051",
+        "6540",
+        "7995",
+        "8999"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible local MYR retail",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Journey Miles Points",
+        "pointsPerMyr": 0.2,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "4814",
+        "4816",
+        "4829",
+        "4899",
+        "4900",
+        "4784",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6051",
+        "6540",
+        "7995",
+        "8999"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://av.sc.com/my/content/docs/my-client-terms-and-product-terms-for-credit-card.pdf",
+      "lastVerified": "2026-12-03",
+      "notes": "2026 Consolidated Credit Card Terms §§1.4–1.9: earning rules, rounding and exclusions."
+    },
+    {
+      "url": "https://www.sc.com/my/credit-cards/journey/",
+      "lastVerified": "2026-12-03",
+      "notes": "Issuer product page and 2:1 airline transfer."
+    }
+  ]
+}

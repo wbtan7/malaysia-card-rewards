@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "bsn-g-card-al-aiman-visa",
+  "cardName": "BSN G-Card Al-Aiman Visa Credit Card",
+  "issuer": "BSN",
+  "issuerId": "bsn-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Eligible foreign-currency overseas retail",
+      "ratePercent": 0.57142857,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Happy Points",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.002857142857142857
+      },
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Eligible MYR local retail",
+      "ratePercent": 0.28571429,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Happy Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002857142857142857
+      },
+      "matchAllRetail": true,
+      "mccExclude": [
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.bsn.com.my/page/bsn-g-card-al-aiman-visa-credit-card-i",
+      "lastVerified": "2026-12-03",
+      "notes": "Issuer card-family page."
+    },
+    {
+      "url": "https://www.bsn.com.my/page/revised-effective-date-shariah-concept-conversion",
+      "lastVerified": "2026-12-03",
+      "notes": "Issuer-listed Islamic card variants."
+    },
+    {
+      "url": "https://www.bsn.com.my/cms/upload/pdf/islamic/cards/happy_reward/tnc.pdf?csrt=8524678803433861572",
+      "lastVerified": "2026-12-03",
+      "notes": "Issuer programme eligibility, earning rules and exclusions."
+    },
+    {
+      "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+      "lastVerified": "2026-12-03",
+      "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+    }
+  ]
+}
