@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-04T03:07:17Z",
-  "cardCount": 53,
+  "generatedAt": "2026-12-04T03:07:46Z",
+  "cardCount": 55,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -608,6 +608,196 @@
           "notes": "8x TBP on e-wallet top-ups and e-commerce up to RM3,000/cycle each (~RM40 value), 1x thereafter. 3x dining & overseas.",
           "lastVerified": "2026-11-07",
           "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "alliance-bank-visa-infinite",
+      "cardName": "Alliance Bank Visa Infinite",
+      "issuer": "Alliance Bank",
+      "issuerId": "abmb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Points estimate using a RM100 retailer voucher for 60,000 TBP, not cashback. The issuer rounds total posted cycle points down to a multiple of ten (minimum 10). On IPP, FPP, JomPAY and FPX the issuer awards 1x rather than category multipliers. V1 does not model these adjustments, or non-retail and reversed items; use eligible posted retail inputs only.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible overseas spend",
+          "ratePercent": 1.66666667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Three-year Bonus Points",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail",
+          "ratePercent": 0.16666667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Three-year Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.alliancebank.com.my/personal/Cards/Credit-Cards/Visa-Infinite-Credit-Card",
+          "notes": "Issuer product page.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.alliancebank.com.my/Alliance/media/Documents/Cards/Personal/Credit-Cards/Credit-Card-Product-Disclosure-Sheet-PDS-EN.pdf?ecid=RDGSPSCVECCGCCCENTACDCV01",
+          "notes": "26 May 2026 PDS; rates, MCCs, posting and exclusions.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.alliancebank.com.my/Rewards",
+          "notes": "Official rewards table and RM100 voucher redemptions at 60,000 TBP.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "alliance-bank-visa-platinum",
+      "cardName": "Alliance Bank Visa Platinum",
+      "issuer": "Alliance Bank",
+      "issuerId": "abmb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Points estimate using a RM100 retailer voucher for 60,000 TBP, not cashback. The issuer rounds total posted cycle points down to a multiple of ten (minimum 10). On IPP, FPP, JomPAY and FPX the issuer awards 1x rather than category multipliers. V1 does not model these adjustments, or non-retail and reversed items; use eligible posted retail inputs only.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible overseas spend",
+          "ratePercent": 0.83333333,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Three-year Bonus Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining",
+          "ratePercent": 0.83333333,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Three-year Bonus Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "mccInclude": [
+            "5812",
+            "5814"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries",
+          "ratePercent": 0.83333333,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Three-year Bonus Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "mccInclude": [
+            "5411"
+          ]
+        },
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol",
+          "ratePercent": 0.83333333,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Three-year Bonus Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "mccInclude": [
+            "5541",
+            "5542"
+          ]
+        },
+        {
+          "categoryKey": "PHARMACY",
+          "categoryName": "Drugstores and pharmacies",
+          "ratePercent": 0.83333333,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Three-year Bonus Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "mccInclude": [
+            "5912"
+          ]
+        },
+        {
+          "categoryKey": "CONVENIENCE",
+          "categoryName": "Convenience and specialty food stores",
+          "ratePercent": 0.83333333,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Three-year Bonus Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "mccInclude": [
+            "5499"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail",
+          "ratePercent": 0.16666667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Three-year Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.alliancebank.com.my/about-us/Media-Centre/Revision-to-Alliance-Bank-Credit-Card-Product-Features-and-Fees-Charges",
+          "notes": "Issuer product page.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.alliancebank.com.my/Alliance/media/Documents/Cards/Personal/Credit-Cards/Credit-Card-Product-Disclosure-Sheet-PDS-EN.pdf?ecid=RDGSPSCVECCGCCCENTACDCV01",
+          "notes": "26 May 2026 PDS; rates, MCCs, posting and exclusions.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.alliancebank.com.my/Rewards",
+          "notes": "Official rewards table and RM100 voucher redemptions at 60,000 TBP.",
+          "lastVerified": "2026-12-03"
         }
       ]
     },
