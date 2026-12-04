@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-04T03:10:05Z",
-  "cardCount": 82,
+  "generatedAt": "2026-12-04T03:11:08Z",
+  "cardCount": 83,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -7230,6 +7230,71 @@
         }
       ],
       "notes": "The 1.2% campaign requires the physical Ryt Card presented at an overseas merchant. Online or telephone orders, virtual-card payments, wallet top-ups, quasi-cash and other ineligible transactions do not qualify. Cashback is rounded down to whole sen upon settlement; rate calculations under v1 are estimates."
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "aeon-credit-member-plus-visa-prepaid",
+      "cardName": "AEON Member Plus Visa Prepaid Card",
+      "issuer": "AEON Credit Service",
+      "issuerId": "aeoncredit-my",
+      "cardType": "PREPAID",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "fxFeePercent": 1,
+      "searchAliases": [
+        "AEON Member Plus Visa prepaid",
+        "AEON AMP prepaid"
+      ],
+      "notes": "Partial estimate for posted eligible overseas Visa retail purchases. Not the AEON Bank Debit Card-i or AEON Member Plus credit cards. Do not count wallet reloads, cash, reversals, DuitNow transfers/QR or other issuer-ineligible purchases; transaction-type eligibility cannot be enforced by this schema. The April 2026 disclosure shows a 1% service charge for non-MYR card transactions and the points estimate is before that charge. The payment-plus-membership-recognition earn tiers at AEON stores, AEON BiG and associated retailers are not modeled because they require membership recognition and may depend on loyalty tier.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible overseas Visa retail",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.005
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540"
+          ],
+          "validFrom": "2026-11-20"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://myaeoncredit.com.my/aeon-cards/aeon-member-plus-visa-card/",
+          "notes": "Current product page: prepaid Visa, 1 AEON Point per RM1 for overseas payments and denomination of 200 AEON Points = RM1.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://myaeoncredit.com.my/wp-content/uploads/2026/02/AEON-Member-Plus-Product-Disclosure-Sheet-EN-BM.pdf",
+          "notes": "April 2026 disclosure, section 2 earning and exclusions and section 4 foreign-currency service charge.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://myaeoncredit.com.my/wp-content/uploads/2026/10/AEON-Member-Plus-Visa-Card.pdf",
+          "notes": "Revision 18 terms, clauses 20 and 37. The November loyalty transition moves the programme to AEON360.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://myaeoncredit.com.my/wp-content/uploads/2026/10/AEON_Loyalty_Programme-2.pdf",
+          "notes": "AEON360 programme terms, clause 5.1(d): 200 points per RM1.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
     },
     {
       "$schema": "../schema/v1/card.schema.json",
