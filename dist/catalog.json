@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-04T03:09:07Z",
-  "cardCount": 62,
+  "generatedAt": "2026-12-04T03:09:36Z",
+  "cardCount": 82,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -1368,6 +1368,1851 @@
           "url": "https://www.muamalat.com.my/downloads/documents/Credit-Card-Cardholde-Agreement-Tawarruq.pdf",
           "notes": "General Credit Card-i cardholder agreement.",
           "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-al-aiman-classic-mastercard",
+      "cardName": "BSN Al-Aiman Classic Mastercard Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/IslamicBanking/Cards-i/bsn-al-aiman-classic-credit-card?lang=en",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/page/revised-effective-date-shariah-concept-conversion",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer-listed Islamic card variants."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/islamic/cards/happy_reward/tnc.pdf?csrt=8524678803433861572",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-al-aiman-classic-visa",
+      "cardName": "BSN Al-Aiman Classic Visa Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/IslamicBanking/Cards-i/bsn-al-aiman-classic-credit-card?lang=en",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/page/revised-effective-date-shariah-concept-conversion",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer-listed Islamic card variants."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/islamic/cards/happy_reward/tnc.pdf?csrt=8524678803433861572",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-al-aiman-gold-mastercard",
+      "cardName": "BSN Al-Aiman Gold Mastercard Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/IslamicBanking/Cards-i/bsn-al-aiman-gold-credit-card?lang=en",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/page/revised-effective-date-shariah-concept-conversion",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer-listed Islamic card variants."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/islamic/cards/happy_reward/tnc.pdf?csrt=8524678803433861572",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-al-aiman-gold-visa",
+      "cardName": "BSN Al-Aiman Gold Visa Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/IslamicBanking/Cards-i/bsn-al-aiman-gold-credit-card?lang=en",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/page/revised-effective-date-shariah-concept-conversion",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer-listed Islamic card variants."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/islamic/cards/happy_reward/tnc.pdf?csrt=8524678803433861572",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-al-aiman-platinum-mastercard",
+      "cardName": "BSN Al-Aiman Platinum Mastercard Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-al-aiman-platinum-credit-card",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/page/revised-effective-date-shariah-concept-conversion",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer-listed Islamic card variants."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/islamic/cards/happy_reward/tnc.pdf?csrt=8524678803433861572",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-al-aiman-platinum-visa",
+      "cardName": "BSN Al-Aiman Platinum Visa Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-al-aiman-platinum-credit-card",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/page/revised-effective-date-shariah-concept-conversion",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer-listed Islamic card variants."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/islamic/cards/happy_reward/tnc.pdf?csrt=8524678803433861572",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-classic-mastercard",
+      "cardName": "BSN Classic Mastercard Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-classic-credit-card",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/tnc.pdf?csrt=9633481469365471971",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-classic-visa",
+      "cardName": "BSN Classic Visa Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-classic-credit-card",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/tnc.pdf?csrt=9633481469365471971",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-g-card-al-aiman-visa",
+      "cardName": "BSN G-Card Al-Aiman Visa Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-g-card-al-aiman-visa-credit-card-i",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/page/revised-effective-date-shariah-concept-conversion",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer-listed Islamic card variants."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/islamic/cards/happy_reward/tnc.pdf?csrt=8524678803433861572",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-g-card-visa",
+      "cardName": "BSN G-Card Visa Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-g-card-visa-credit-card",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/tnc.pdf?csrt=9633481469365471971",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-gold-mastercard",
+      "cardName": "BSN Gold Mastercard Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-gold-credit-card",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/tnc.pdf?csrt=9633481469365471971",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-gold-visa",
+      "cardName": "BSN Gold Visa Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-gold-credit-card",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/tnc.pdf?csrt=9633481469365471971",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-platinum-mastercard",
+      "cardName": "BSN Platinum Mastercard Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-platinum-credit-card",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/tnc.pdf?csrt=9633481469365471971",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-platinum-visa",
+      "cardName": "BSN Platinum Visa Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-platinum-credit-card",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/tnc.pdf?csrt=9633481469365471971",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-teachers-al-aiman-gold-mastercard",
+      "cardName": "BSN Teachers Al-Aiman Gold Mastercard Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Teachers-affinity product. Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-teachers-al-aiman-gold?csrt=5357340031089278477&lang=en",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/page/revised-effective-date-shariah-concept-conversion",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer-listed Islamic card variants."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/islamic/cards/happy_reward/tnc.pdf?csrt=8524678803433861572",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-teachers-al-aiman-gold-visa",
+      "cardName": "BSN Teachers Al-Aiman Gold Visa Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Teachers-affinity product. Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-teachers-al-aiman-gold?csrt=5357340031089278477&lang=en",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/page/revised-effective-date-shariah-concept-conversion",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer-listed Islamic card variants."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/islamic/cards/happy_reward/tnc.pdf?csrt=8524678803433861572",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-teachers-gold-mastercard",
+      "cardName": "BSN Teachers Gold Mastercard Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Teachers-affinity product. Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-teachers-gold",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/teachers-card/faq.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Visa and Mastercard teacher variants."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/tnc.pdf?csrt=9633481469365471971",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-teachers-gold-visa",
+      "cardName": "BSN Teachers Gold Visa Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Teachers-affinity product. Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-teachers-gold",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/teachers-card/faq.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Visa and Mastercard teacher variants."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/tnc.pdf?csrt=9633481469365471971",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-uum-al-aiman-gold-mastercard",
+      "cardName": "BSN UUM Al-Aiman Gold Mastercard Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "UUM-affinity product. Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/uum",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/page/revised-effective-date-shariah-concept-conversion",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer-listed Islamic card variants."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/islamic/cards/happy_reward/tnc.pdf?csrt=8524678803433861572",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bsn-uum-al-aiman-platinum-mastercard",
+      "cardName": "BSN UUM Al-Aiman Platinum Mastercard Credit Card",
+      "issuer": "BSN",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "UUM-affinity product. Eligible retail points only; value estimated at RM10 SSP for 3,500 points (requires eligible BSN Giro/-i account), not cashback. Use 2x only for foreign-currency retail outside Malaysia and 1x for Malaysian-ringgit retail within Malaysia. Overseas flag is a proxy and does not identify DCC. Excluded items include petrol stations, wallet reloads, government payments/taxes, non-retail, instalments, credit-protection premiums, JomPAY and FPX; not all channels are distinguishable in v1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible foreign-currency overseas retail",
+          "ratePercent": 0.57142857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR local retail",
+          "ratePercent": 0.28571429,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Happy Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857142857142857
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/uum",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer card-family page."
+        },
+        {
+          "url": "https://www.bsn.com.my/page/revised-effective-date-shariah-concept-conversion",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer-listed Islamic card variants."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/islamic/cards/happy_reward/tnc.pdf?csrt=8524678803433861572",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer programme eligibility, earning rules and exclusions."
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/happy_reward/catalogue.pdf?csrt=1488539467948889286#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Official Happy Rewards catalogue: 3,500 points for RM10 SSP voucher (BSN001)."
         }
       ]
     },
