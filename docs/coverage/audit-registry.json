@@ -1,0 +1,441 @@
+{
+  "universe": {
+    "reviewedOn": null,
+    "sources": [
+      "https://www.pidm.gov.my/general/how-we-protect-you/member-banks",
+      "https://www.bnm.gov.my/directories/financial-service-providers-fsp-directory/",
+      "https://www.bnm.gov.my/directories/financial-service-providers-fsp-directory/?institution=developmentfinancialinstitutions",
+      "https://www.abm.org.my/about-us/abm-members/",
+      "https://paynet.my/business-solutions/mydebit.html"
+    ]
+  },
+  "issuers": [
+    {
+      "id": "aeon-bank",
+      "name": "AEON Bank",
+      "kind": "bank",
+      "inventory": "docs/coverage/aeon-bank.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "aeon-credit",
+      "name": "AEON Credit",
+      "kind": "non-bank",
+      "inventory": "docs/coverage/aeon-credit.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "affin",
+      "name": "AFFIN / AFFIN Islamic",
+      "kind": "bank",
+      "inventory": "docs/coverage/affin.md",
+      "catalogIssuerIds": [
+        "affin-my"
+      ]
+    },
+    {
+      "id": "agrobank",
+      "name": "Agrobank",
+      "kind": "dfi",
+      "inventory": "docs/coverage/agrobank.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "al-rajhi",
+      "name": "Al Rajhi Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/al-rajhi.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "alliance-bank",
+      "name": "Alliance Bank / Alliance Islamic",
+      "kind": "bank",
+      "inventory": "docs/coverage/alliance-bank.md",
+      "catalogIssuerIds": [
+        "abmb-my"
+      ]
+    },
+    {
+      "id": "ambank",
+      "name": "AmBank / AmBank Islamic",
+      "kind": "bank",
+      "inventory": "docs/coverage/ambank.md",
+      "catalogIssuerIds": [
+        "ambank-my"
+      ]
+    },
+    {
+      "id": "bangkok-bank",
+      "name": "Bangkok Bank Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/bank-coverage-matrix.md",
+      "sources": [
+        "https://www.bangkokbank.com/en/international-banking/asean/malaysia-business-banking"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "bank-islam",
+      "name": "Bank Islam",
+      "kind": "bank",
+      "inventory": "docs/coverage/bank-islam.md",
+      "catalogIssuerIds": [
+        "bankislam-my"
+      ]
+    },
+    {
+      "id": "bank-muamalat",
+      "name": "Bank Muamalat",
+      "kind": "bank",
+      "inventory": "docs/coverage/bank-muamalat.md",
+      "catalogIssuerIds": [
+        "bmmb-my"
+      ]
+    },
+    {
+      "id": "bank-of-america",
+      "name": "Bank of America Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/bank-coverage-matrix.md",
+      "sources": [
+        "https://www.abm.org.my/about-us/abm-members/"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "bank-of-china",
+      "name": "Bank of China Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/bank-of-china.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "bank-pembangunan",
+      "name": "Bank Pembangunan Malaysia",
+      "kind": "dfi",
+      "inventory": "docs/coverage/bank-coverage-matrix.md",
+      "sources": [
+        "https://www.bnm.gov.my/directories/financial-service-providers-fsp-directory/?institution=developmentfinancialinstitutions"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "bank-rakyat",
+      "name": "Bank Rakyat",
+      "kind": "dfi",
+      "inventory": "docs/coverage/bank-rakyat.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "bigpay",
+      "name": "BigPay",
+      "kind": "non-bank",
+      "inventory": "docs/coverage/non-bank-card-coverage.md",
+      "sources": [
+        "https://bigpayme.com/my/"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "bnp-paribas",
+      "name": "BNP Paribas Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/bank-coverage-matrix.md",
+      "sources": [
+        "https://www.abm.org.my/about-us/abm-members/"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "boost-bank",
+      "name": "Boost Bank",
+      "kind": "bank",
+      "inventory": "docs/coverage/boost-bank.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "bsn",
+      "name": "BSN",
+      "kind": "dfi",
+      "inventory": "docs/coverage/bsn.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "china-construction-bank",
+      "name": "China Construction Bank Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/bank-coverage-matrix.md",
+      "sources": [
+        "https://www.abm.org.my/about-us/abm-members/"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "cimb",
+      "name": "CIMB / CIMB Islamic",
+      "kind": "bank",
+      "inventory": "docs/coverage/cimb.md",
+      "catalogIssuerIds": [
+        "cimb-my"
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citi Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/citi.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "deutsche-bank",
+      "name": "Deutsche Bank Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/bank-coverage-matrix.md",
+      "sources": [
+        "https://www.bnm.gov.my/directories/financial-service-providers-fsp-directory/deutsche-bank-malaysia-berhad/"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "exim-bank",
+      "name": "EXIM Bank Malaysia",
+      "kind": "dfi",
+      "inventory": "docs/coverage/bank-coverage-matrix.md",
+      "sources": [
+        "https://www.bnm.gov.my/directories/financial-service-providers-fsp-directory/?institution=developmentfinancialinstitutions"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "gxbank",
+      "name": "GXBank",
+      "kind": "bank",
+      "inventory": "docs/coverage/gxbank.md",
+      "catalogIssuerIds": [
+        "gxbank-my"
+      ]
+    },
+    {
+      "id": "hong-leong-bank",
+      "name": "Hong Leong / Hong Leong Islamic",
+      "kind": "bank",
+      "inventory": "docs/coverage/hong-leong-bank.md",
+      "catalogIssuerIds": [
+        "hlb-my"
+      ]
+    },
+    {
+      "id": "hsbc",
+      "name": "HSBC / HSBC Amanah",
+      "kind": "bank",
+      "inventory": "docs/coverage/hsbc.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "icbc",
+      "name": "ICBC Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/icbc.md",
+      "catalogIssuerIds": [
+        "icbc-my"
+      ]
+    },
+    {
+      "id": "jpmorgan",
+      "name": "J.P. Morgan Chase Bank Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/bank-coverage-matrix.md",
+      "sources": [
+        "https://www.abm.org.my/about-us/abm-members/"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "kaf-digital-bank",
+      "name": "KAF Digital Bank",
+      "kind": "bank",
+      "inventory": "docs/coverage/kaf-digital-bank.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "kiple",
+      "name": "Kiplepay",
+      "kind": "non-bank",
+      "inventory": "docs/coverage/non-bank-card-coverage.md",
+      "sources": [
+        "https://kiple.com/support/"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "kuwait-finance-house",
+      "name": "Kuwait Finance House Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/bank-coverage-matrix.md",
+      "sources": [
+        "https://www.kfh.com.my/malaysia/personal/announcements/Discontinuation-of-Banking-Services---MyDebit--KFH-Cash-Recycler-Machines-Services---KFH-Debit-Card-i.html"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "maybank",
+      "name": "Maybank / Maybank Islamic",
+      "kind": "bank",
+      "inventory": "docs/coverage/maybank.md",
+      "catalogIssuerIds": [
+        "maybank-my"
+      ]
+    },
+    {
+      "id": "mbsb",
+      "name": "MBSB Bank",
+      "kind": "bank",
+      "inventory": "docs/coverage/mbsb.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "merchantrade",
+      "name": "Merchantrade / co-brands",
+      "kind": "non-bank",
+      "inventory": "docs/coverage/merchantrade.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "mizuho",
+      "name": "Mizuho Bank Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/bank-coverage-matrix.md",
+      "sources": [
+        "https://www.mizuhogroup.com/asia-pacific/malaysia"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "mpay",
+      "name": "ManagePay / MPay",
+      "kind": "non-bank",
+      "inventory": "docs/coverage/non-bank-card-coverage.md",
+      "sources": [
+        "https://info.mpay.my/mastercard-prepaid-card/"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "mufg",
+      "name": "MUFG Bank Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/bank-coverage-matrix.md",
+      "sources": [
+        "https://www.bk.mufg.jp/malaysia/index.html"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "ocbc",
+      "name": "OCBC / OCBC Al-Amin",
+      "kind": "bank",
+      "inventory": "docs/coverage/ocbc.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "public-bank",
+      "name": "Public Bank / Public Islamic",
+      "kind": "bank",
+      "inventory": "docs/coverage/public-bank.md",
+      "catalogIssuerIds": [
+        "pbb-my",
+        "pibb-my"
+      ]
+    },
+    {
+      "id": "rhb",
+      "name": "RHB / RHB Islamic",
+      "kind": "bank",
+      "inventory": "docs/coverage/rhb.md",
+      "catalogIssuerIds": [
+        "rhb-my",
+        "rhbi-my"
+      ]
+    },
+    {
+      "id": "ryt-bank",
+      "name": "Ryt Bank",
+      "kind": "bank",
+      "inventory": "docs/coverage/ryt-bank.md",
+      "catalogIssuerIds": [
+        "ryt-my"
+      ]
+    },
+    {
+      "id": "smbc",
+      "name": "SMBC Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/bank-coverage-matrix.md",
+      "sources": [
+        "https://www.smbc.co.jp/asia/malaysia/"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "sme-bank",
+      "name": "SME Bank Malaysia",
+      "kind": "dfi",
+      "inventory": "docs/coverage/bank-coverage-matrix.md",
+      "sources": [
+        "https://www.bnm.gov.my/directories/financial-service-providers-fsp-directory/?institution=developmentfinancialinstitutions"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "standard-chartered",
+      "name": "Standard Chartered / Saadiq",
+      "kind": "bank",
+      "inventory": "docs/coverage/standard-chartered.md",
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "tng-digital",
+      "name": "Touch ’n Go eWallet",
+      "kind": "non-bank",
+      "inventory": "docs/coverage/non-bank-card-coverage.md",
+      "sources": [
+        "https://www.touchngo.com.my/tng-visa-card/"
+      ],
+      "catalogIssuerIds": [
+        "tngd-my"
+      ]
+    },
+    {
+      "id": "uob",
+      "name": "UOB Malaysia",
+      "kind": "bank",
+      "inventory": "docs/coverage/uob.md",
+      "catalogIssuerIds": [
+        "uob-my"
+      ]
+    },
+    {
+      "id": "wise",
+      "name": "Wise Malaysia",
+      "kind": "non-bank",
+      "inventory": "docs/coverage/non-bank-card-coverage.md",
+      "sources": [
+        "https://wise.com/my/card/"
+      ],
+      "catalogIssuerIds": []
+    },
+    {
+      "id": "youtrip",
+      "name": "YouTrip Malaysia",
+      "kind": "non-bank",
+      "inventory": "docs/coverage/non-bank-card-coverage.md",
+      "sources": [
+        "https://www.you.co/my/"
+      ],
+      "catalogIssuerIds": [
+        "youtrip-my"
+      ]
+    }
+  ]
+}
