@@ -34,6 +34,6 @@ A status of `complete` refers to source review, not calculator completeness. The
 
 ## Automation boundary
 
-The existing Weekly T&C Watcher detects content changes for already-known source URLs. It does not find new products or interpret changes. The **Coverage Review Queue** GitHub Action runs on demand and prints the local queue; existing PR CI validates the evidence records. Neither runs a model or updates the registry/catalog automatically.
+The existing Weekly T&C Watcher detects content changes only for already-known source URLs with a stored hash. Its job summary reports baseline coverage, failed fetches and cataloged expiries within 30 days; it does not turn those into change issues. Use a human-reviewed, bounded baseline batch before relying on alerts. Do not use a newly fetched hash alone to update a source's `lastVerified` date. It does not find new products or interpret changes. The **Coverage Review Queue** GitHub Action runs on demand and prints the local queue; existing PR CI validates the evidence records. Neither runs a model or updates the registry/catalog automatically.
 
 Start with interactive LLM batches. If you later schedule an LLM run, have it produce an evidence report or draft PR, with no automatic merges, no changes on uncertain evidence, and a bounded issuer batch and budget. Reuse the existing T&C watcher for change signals rather than setting up a second web scraper.

@@ -23,11 +23,17 @@ jobs:
 
       - name: Check issuer T&C URLs
         id: check
-        continue-on-error: true
         run: |
           set +e
           python3 scripts/check_tnc_updates.py --report tnc-report.md
           code=$?
+          set -e
+          if [ -f tnc-report.md ]; then
+            cat tnc-report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then
+            exit "$code"
+          fi
           echo "exit_code=$code" >> "$GITHUB_OUTPUT"
           if [ "$code" -eq 2 ]; then
             echo "changes_detected=true" >> "$GITHUB_OUTPUT"
