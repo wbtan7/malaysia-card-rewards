@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-04T03:01:11Z",
-  "cardCount": 52,
+  "generatedAt": "2026-12-04T03:07:17Z",
+  "cardCount": 53,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -1113,6 +1113,110 @@
           "notes": "RM1,500-3,999 statement balance: 6% Petronas/Setel, 3% dining/groceries/parking. RM4,000+: 12% / 6%. Caps RM60 petrol + RM60 shared.",
           "lastVerified": "2026-11-07",
           "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "cimb-petronas-visa-platinum-i",
+      "cardName": "CIMB PETRONAS Visa Platinum-i Credit Card",
+      "issuer": "CIMB",
+      "issuerId": "cimb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "tierBasis": "STATEMENT_BALANCE",
+      "minMonthlySpend": 500,
+      "searchAliases": [
+        "petronas",
+        "setel",
+        "octo"
+      ],
+      "notes": "Partial eligibility estimate. No rebate below RM500 statement balance. Balance includes eligible account amounts carried forward and billed transactions net of pre-statement payments. Fuel estimates require a PETRONAS or Setel merchant descriptor and fuel MCC 5541 or 5542. MCC 6540 is intentionally not estimated: issuer-eligible Setel payments and ineligible reloads cannot be distinguished in v1. Other valid merchant aliases may also be missed. Generic recurring transactions, FPX, JomPAY, DuitNow QR, and instalments are excluded, subject to the PETRONAS/Setel exception in the issuer terms for recurring payments. The issuer rounds the aggregate rebate down to whole MYR and posts it on the next statement, subject to making the minimum payment on time; this JSON does not enforce these conditions. No EV estimate where merchant coding is unverified.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "PETRONAS fuel and Setel (fuel MCCs only)",
+          "ratePercent": 8,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 50,
+          "matchAllRetail": false,
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "minCycleSpend": 2000,
+          "lowerTierRate": 4,
+          "merchantsInclude": [
+            "Petronas",
+            "Setel"
+          ],
+          "mccExclude": [
+            "0000-5540",
+            "5543-9999"
+          ]
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining",
+          "ratePercent": 2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 50,
+          "matchAllRetail": false,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814",
+            "5921"
+          ],
+          "minCycleSpend": 2000,
+          "lowerTierRate": 1,
+          "sharedCapGroup": "dining-groceries-parking"
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries",
+          "ratePercent": 2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 50,
+          "matchAllRetail": false,
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5451"
+          ],
+          "minCycleSpend": 2000,
+          "lowerTierRate": 1,
+          "sharedCapGroup": "dining-groceries-parking"
+        },
+        {
+          "categoryKey": "PARKING",
+          "categoryName": "Cashless parking",
+          "ratePercent": 2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 50,
+          "matchAllRetail": false,
+          "mccInclude": [
+            "7523"
+          ],
+          "minCycleSpend": 2000,
+          "lowerTierRate": 1,
+          "sharedCapGroup": "dining-groceries-parking"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cimb.com.my/content/dam/cimb/personal/documents/tnc/cards/credit-card/islamic/cimb-petronas-visa-platinum-i-tnc-eng.pdf",
+          "notes": "Sections 3 and 10–12: statement-balance tiers, separate rebate caps, eligible MCCs and exclusions.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/cards/credit-card/cimb-petronas-visa-platinum-i-credit-card.html",
+          "notes": "Issuer product and application page",
+          "lastVerified": "2026-12-03"
         }
       ]
     },
