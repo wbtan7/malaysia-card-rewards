@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-04T03:11:08Z",
-  "cardCount": 83,
+  "generatedAt": "2026-12-04T03:11:37Z",
+  "cardCount": 87,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -1368,6 +1368,210 @@
           "url": "https://www.muamalat.com.my/downloads/documents/Credit-Card-Cardholde-Agreement-Tawarruq.pdf",
           "notes": "General Credit Card-i cardholder agreement.",
           "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bank-rakyat-gold-credit-card-i",
+      "cardName": "Bank Rakyat Gold Mastercard Credit Card-i",
+      "issuer": "Bank Rakyat",
+      "issuerId": "bankrakyat-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Points estimate for eligible Shariah-compliant retail. Bank awards one Rakyat Rewards point per RM10 and conversion is RM0.10 per ten points. Model assumes continuous accrual; it does not emulate whole-point award/redemption increments or non-retail transaction exclusions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible Shariah-compliant retail",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Rakyat Rewards Points",
+            "pointsPerMyr": 0.1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankrakyat.com.my/portal-main/article/gold-card",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer product features and one-point-per-RM10 valuation."
+        },
+        {
+          "url": "https://www.bankrakyat.com.my/assets/documents/pds/PDS%20Credit%20Card-i%20ENG.PDF#page=3",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer Credit Card-i PDS (v17, 30 April 2026)."
+        },
+        {
+          "url": "https://www.bankrakyat.com.my/portal-main/article/customer-loyalty-programme",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer retail point cash redemption rate: RM0.10 per ten points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bank-rakyat-pdrm-gold-credit-card-i",
+      "cardName": "Bank Rakyat PDRM Gold Mastercard Credit Card-i",
+      "issuer": "Bank Rakyat",
+      "issuerId": "bankrakyat-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Royal Malaysia Police affinity product. Points estimate for eligible Shariah-compliant retail. Bank awards one Rakyat Rewards point per RM10 and conversion is RM0.10 per ten points. Model assumes continuous accrual; it does not emulate whole-point award/redemption increments or non-retail transaction exclusions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible Shariah-compliant retail",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Rakyat Rewards Points",
+            "pointsPerMyr": 0.1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankrakyat.com.my/portal-main/article/pdrm-credit-card-i",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer product features and one-point-per-RM10 valuation."
+        },
+        {
+          "url": "https://www.bankrakyat.com.my/assets/documents/pds/PDS%20Credit%20Card-i%20ENG.PDF#page=3",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer Credit Card-i PDS (v17, 30 April 2026)."
+        },
+        {
+          "url": "https://www.bankrakyat.com.my/portal-main/article/customer-loyalty-programme",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer retail point cash redemption rate: RM0.10 per ten points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bank-rakyat-pdrm-platinum-credit-card-i",
+      "cardName": "Bank Rakyat PDRM Platinum Mastercard Credit Card-i",
+      "issuer": "Bank Rakyat",
+      "issuerId": "bankrakyat-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Royal Malaysia Police affinity product. Points estimate for eligible Shariah-compliant retail. Bank awards one Rakyat Rewards point per RM10 and conversion is RM0.10 per ten points. Model assumes continuous accrual; it does not emulate whole-point award/redemption increments or non-retail transaction exclusions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible Shariah-compliant retail",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Rakyat Rewards Points",
+            "pointsPerMyr": 0.1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankrakyat.com.my/portal-main/article/pdrm-credit-card-i",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer product features and one-point-per-RM10 valuation."
+        },
+        {
+          "url": "https://www.bankrakyat.com.my/assets/documents/pds/PDS%20Credit%20Card-i%20ENG.PDF#page=3",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer Credit Card-i PDS (v17, 30 April 2026)."
+        },
+        {
+          "url": "https://www.bankrakyat.com.my/portal-main/article/customer-loyalty-programme",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer retail point cash redemption rate: RM0.10 per ten points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bank-rakyat-platinum-credit-card-i",
+      "cardName": "Bank Rakyat Platinum Mastercard Credit Card-i",
+      "issuer": "Bank Rakyat",
+      "issuerId": "bankrakyat-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Points estimate for eligible Shariah-compliant retail. Bank awards one Rakyat Rewards point per RM10 and conversion is RM0.10 per ten points. Model assumes continuous accrual; it does not emulate whole-point award/redemption increments or non-retail transaction exclusions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible Shariah-compliant retail",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Rakyat Rewards Points",
+            "pointsPerMyr": 0.1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankrakyat.com.my/portal-main/article/platinum-card",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer product features and one-point-per-RM10 valuation."
+        },
+        {
+          "url": "https://www.bankrakyat.com.my/assets/documents/pds/PDS%20Credit%20Card-i%20ENG.PDF#page=3",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer Credit Card-i PDS (v17, 30 April 2026)."
+        },
+        {
+          "url": "https://www.bankrakyat.com.my/portal-main/article/customer-loyalty-programme",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer retail point cash redemption rate: RM0.10 per ten points."
         }
       ]
     },
