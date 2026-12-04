@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "bigpay-visa-prepaid",
+  "cardName": "BigPay Visa Prepaid Card",
+  "issuer": "BigPay Malaysia",
+  "issuerId": "bigpay-my",
+  "cardType": "PREPAID",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "CALENDAR",
+  "notes": "Card purchase estimate for an account linked to AirAsia rewards. BigPay's detailed earn FAQ gives one full AirAsia point per RM100 locally and RM30 internationally, with the corresponding minimum on each purchase. The engine's fractional estimate does not implement whole-point block rounding. AirAsia flight redemption reference is RM1 for 100 points, not cash. The separate QR, bill payment, transfer, and AirAsia MOVE checkout programmes are not card-purchase rewards and are not modelled. BigPay Mastercard was discontinued. Physical and virtual Visa use the same product record.",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Eligible card purchases (local baseline)",
+      "ratePercent": 0.01,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AirAsia Points",
+        "pointsPerMyr": 0.01,
+        "assumedMyrPerPoint": 0.01
+      },
+      "matchAllRetail": true,
+      "minTxAmount": 100,
+      "channels": {},
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051"
+      ]
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Eligible international card purchases",
+      "ratePercent": 0.03333333333333333,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AirAsia Points",
+        "pointsPerMyr": 0.03333333333333333,
+        "assumedMyrPerPoint": 0.01
+      },
+      "matchAllRetail": true,
+      "minTxAmount": 30,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bigpaysupport.zendesk.com/hc/en-us/articles/6714087297549--Feature-How-to-redeem-my-airasia-points",
+      "notes": "Issuer FAQ with separate earn thresholds for international and local card purchases.",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "url": "https://bigpaysupport.zendesk.com/hc/en-us/articles/14508555242253--Card-Things-you-should-know-about-using-your-BigPay-card-overseas",
+      "notes": "Issuer Visa prepaid product help.",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "url": "https://support.airasia.com/s/article/Rewards-Malaysia-Redeem-with-airasia-points",
+      "notes": "AirAsia flight points checkout reference value.",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "url": "https://bigpaysupport.zendesk.com/hc/en-us/articles/11278158748941--Card-About-BigPay-Mastercard",
+      "notes": "Issuer notice ending Mastercard issuance.",
+      "lastVerified": "2026-12-03"
+    }
+  ]
+}
