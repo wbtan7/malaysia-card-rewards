@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-04T03:09:36Z",
+  "generatedAt": "2026-12-04T03:10:05Z",
   "cardCount": 82,
   "cards": [
     {
@@ -7482,23 +7482,23 @@
       "currency": "MYR",
       "colorHex": "#6C3CE9",
       "cycle": "CALENDAR",
-      "minMonthlySpend": 0.0,
-      "maxMonthlyCashbackCap": 25.0,
-      "fxFeePercent": 0.0,
+      "minMonthlySpend": 0,
+      "maxMonthlyCashbackCap": 25,
+      "fxFeePercent": 0,
       "searchAliases": [
         "youtrip",
         "travel",
         "prepaid",
         "multi-currency"
       ],
-      "notes": "Early Access launched Dec 2026: 3% cashback on overseas in-store foreign-currency spend for first 6 months, capped RM25/calendar month, 0% FX across 150+ currencies.",
+      "notes": "Conditional welcome offer, not ongoing cashback. Count 3% only for eligible overseas physical-store purchases in non-MYR currency within six months from account approval, including eligible linked Alipay payments, capped at RM25 per calendar month. New accounts must register and be approved by 23:59 MYT on 14 July 2027. Authorization date controls eligibility and cap month; cashback uses the final settled amount. Schema v1 does not enforce transaction currency or the per-account window: consumers must check both before ranking this offer.",
       "rules": [
         {
           "categoryKey": "OVERSEAS",
-          "categoryName": "Overseas In-Store (3% Promo)",
-          "ratePercent": 3.0,
+          "categoryName": "Overseas In-Store (Conditional Welcome Offer)",
+          "ratePercent": 3,
           "rewardUnit": "CASHBACK",
-          "monthlyCap": 25.0,
+          "monthlyCap": 25,
           "matchAllRetail": true,
           "channels": {
             "contactlessOnly": false,
@@ -7508,10 +7508,14 @@
           },
           "mccInclude": [],
           "mccExclude": [
+            "3429",
+            "5960",
             "6010",
             "6011",
             "6050",
             "6051",
+            "6300",
+            "6381",
             "7995",
             "9211",
             "9222",
@@ -7521,10 +7525,17 @@
             "9402",
             "9405"
           ],
-          "validFrom": "2026-12-02"
+          "validFrom": "2026-12-02",
+          "minTxAmount": 1
         }
       ],
       "sources": [
+        {
+          "url": "https://www.you.co/my/beta-promo",
+          "notes": "Welcome Offer Terms §§2–5: approval deadline and six-month eligibility; non-MYR, overseas in-store payment; RM1 minimum; RM25 calendar-month cap; insurance and other exclusions.",
+          "lastVerified": "2026-12-03",
+          "contentHash": null
+        },
         {
           "url": "https://www.you.co/my/",
           "notes": "3% overseas in-store foreign-currency cashback capped RM25/calendar month for first 6 months; 0% FX fee.",
