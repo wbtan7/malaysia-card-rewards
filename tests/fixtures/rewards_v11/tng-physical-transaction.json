@@ -1,0 +1,9 @@
+{
+  "amountSen": 32000,
+  "merchantCountry": "VN",
+  "originalCurrency": "MYR",
+  "channel": "IN_STORE",
+  "paymentRoute": "PHYSICAL_CARD",
+  "transactionDate": "2027-01-02",
+  "mcc": 5812
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.1.0",
+  "kind": "REWARD_PROGRAM",
+  "cardId": "example-uob-preferred",
+  "availability": "PUBLIC",
+  "rewardGroups": [
+    {
+      "id": "retail",
+      "unit": "POINT",
+      "evaluation": "FIRST_MATCH",
+      "rules": [
+        {
+          "id": "streaming",
+          "match": {
+            "merchantKeyIn": [
+              "netflix"
+            ],
+            "mccIn": [
+              4899
+            ],
+            "isRecurring": true
+          },
+          "award": {
+            "units": 10,
+            "perSpendSen": 100
+          }
+        },
+        {
+          "id": "dining",
+          "match": {
+            "mccIn": [
+              5812
+            ]
+          },
+          "award": {
+            "units": 5,
+            "perSpendSen": 100
+          },
+          "cap": {
+            "key": "dining",
+            "basis": "ELIGIBLE_SPEND",
+            "limit": 50000,
+            "unit": "MYR_SEN",
+            "period": "CALENDAR_MONTH",
+            "dateBasis": "POSTING",
+            "scope": "ACCOUNT"
+          }
+        },
+        {
+          "id": "other",
+          "match": {},
+          "award": {
+            "units": 1,
+            "perSpendSen": 100
+          }
+        }
+      ]
+    }
+  ]
+}

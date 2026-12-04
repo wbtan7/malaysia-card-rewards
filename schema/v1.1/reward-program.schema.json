@@ -1,0 +1,426 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "1.1.0"
+    },
+    "kind": {
+      "const": "REWARD_PROGRAM"
+    },
+    "cardId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "availability": {
+      "enum": [
+        "PUBLIC",
+        "INVITATION_ONLY",
+        "UNKNOWN"
+      ]
+    },
+    "qualifyingSpend": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/qualifyingSpend"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "rewardGroups": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/group"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "deferredBenefits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "reason": {
+            "enum": [
+              "MEMBERSHIP_ACCRUAL",
+              "UNMODELED_ISSUER_TERMS"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "reason"
+        ]
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "kind",
+    "cardId",
+    "availability",
+    "rewardGroups"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "match": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mccIn": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9999
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "mccNotIn": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9999
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "merchantKeyIn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "merchantKeyNotIn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "originalCurrencyIn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "originalCurrencyNotIn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "merchantCountryIn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "merchantCountryNotIn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "channelIn": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "IN_STORE",
+              "ONLINE",
+              "IN_APP"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "channelNotIn": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "IN_STORE",
+              "ONLINE",
+              "IN_APP"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "paymentRouteIn": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "PHYSICAL_CARD",
+              "DEVICE_WALLET",
+              "QR",
+              "DIRECT_CARD",
+              "STANDING_INSTRUCTION",
+              "OTHER"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "paymentRouteNotIn": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "PHYSICAL_CARD",
+              "DEVICE_WALLET",
+              "QR",
+              "DIRECT_CARD",
+              "STANDING_INSTRUCTION",
+              "OTHER"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "isRecurring": {
+          "type": "boolean"
+        }
+      },
+      "required": []
+    },
+    "cap": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "basis": {
+          "enum": [
+            "ELIGIBLE_SPEND",
+            "REWARD"
+          ]
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "unit": {
+          "enum": [
+            "MYR_SEN",
+            "POINT",
+            "MILE"
+          ]
+        },
+        "period": {
+          "enum": [
+            "CALENDAR_MONTH",
+            "STATEMENT_CYCLE"
+          ]
+        },
+        "dateBasis": {
+          "enum": [
+            "TRANSACTION",
+            "POSTING"
+          ]
+        },
+        "scope": {
+          "enum": [
+            "ACCOUNT",
+            "CARD"
+          ]
+        }
+      },
+      "required": [
+        "key",
+        "basis",
+        "limit",
+        "unit",
+        "period",
+        "dateBasis",
+        "scope"
+      ]
+    },
+    "qualifyingSpend": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "minimumSen": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "match": {
+          "$ref": "#/$defs/match"
+        },
+        "period": {
+          "enum": [
+            "CALENDAR_MONTH",
+            "STATEMENT_CYCLE"
+          ]
+        },
+        "dateBasis": {
+          "enum": [
+            "TRANSACTION",
+            "POSTING"
+          ]
+        },
+        "scope": {
+          "enum": [
+            "ACCOUNT",
+            "CARD"
+          ]
+        }
+      },
+      "required": [
+        "key",
+        "minimumSen",
+        "match",
+        "period",
+        "dateBasis",
+        "scope"
+      ]
+    },
+    "group": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "unit": {
+          "enum": [
+            "MYR_SEN",
+            "POINT",
+            "MILE"
+          ]
+        },
+        "evaluation": {
+          "enum": [
+            "FIRST_MATCH",
+            "ADD_MATCHES"
+          ]
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rule"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "unit",
+        "evaluation",
+        "rules"
+      ]
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "match": {
+          "$ref": "#/$defs/match"
+        },
+        "award": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "units": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "perSpendSen": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "spendIncrementSen": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "rewardIncrement": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "units",
+            "perSpendSen"
+          ]
+        },
+        "minPurchaseSen": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cap": {
+          "$ref": "#/$defs/cap"
+        },
+        "qualifyingSpendKey": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "effective": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "dateBasis": {
+              "enum": [
+                "TRANSACTION",
+                "POSTING"
+              ]
+            },
+            "from": {
+              "type": "string",
+              "format": "date"
+            },
+            "through": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          "required": [
+            "dateBasis",
+            "from",
+            "through"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "match",
+        "award"
+      ]
+    }
+  }
+}

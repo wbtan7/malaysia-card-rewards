@@ -15,6 +15,8 @@
 
 ---
 
+**Reward programs v1.1 (preview):** [schema and reference calculator](docs/reward-program-v1.1.md). This is opt-in and does not change the v1.0 feed above.
+
 ## 💡 Why This Exists
 
 ### 1. Built for Malaysian Finance App Developers 🛠️

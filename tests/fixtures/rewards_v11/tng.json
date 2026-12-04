@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.1.0",
+  "kind": "REWARD_PROGRAM",
+  "cardId": "example-tng-visa-travel",
+  "availability": "PUBLIC",
+  "rewardGroups": [
+    {
+      "id": "campaign",
+      "unit": "MYR_SEN",
+      "evaluation": "FIRST_MATCH",
+      "rules": [
+        {
+          "id": "tier-30000",
+          "match": {
+            "paymentRouteIn": [
+              "PHYSICAL_CARD"
+            ],
+            "channelIn": [
+              "IN_STORE"
+            ],
+            "merchantCountryNotIn": [
+              "MY"
+            ],
+            "mccNotIn": [
+              5999
+            ]
+          },
+          "award": {
+            "units": 3,
+            "perSpendSen": 100
+          },
+          "minPurchaseSen": 30000,
+          "effective": {
+            "dateBasis": "TRANSACTION",
+            "from": "2026-05-01",
+            "through": "2027-12-31"
+          }
+        },
+        {
+          "id": "tier-15000",
+          "match": {
+            "paymentRouteIn": [
+              "PHYSICAL_CARD"
+            ],
+            "channelIn": [
+              "IN_STORE"
+            ],
+            "merchantCountryNotIn": [
+              "MY"
+            ],
+            "mccNotIn": [
+              5999
+            ]
+          },
+          "award": {
+            "units": 15,
+            "perSpendSen": 1000
+          },
+          "minPurchaseSen": 15000,
+          "effective": {
+            "dateBasis": "TRANSACTION",
+            "from": "2026-05-01",
+            "through": "2027-12-31"
+          }
+        },
+        {
+          "id": "tier-200",
+          "match": {
+            "paymentRouteIn": [
+              "PHYSICAL_CARD"
+            ],
+            "channelIn": [
+              "IN_STORE"
+            ],
+            "merchantCountryNotIn": [
+              "MY"
+            ],
+            "mccNotIn": [
+              5999
+            ]
+          },
+          "award": {
+            "units": 5,
+            "perSpendSen": 1000
+          },
+          "minPurchaseSen": 200,
+          "effective": {
+            "dateBasis": "TRANSACTION",
+            "from": "2026-05-01",
+            "through": "2027-12-31"
+          }
+        }
+      ]
+    }
+  ]
+}
