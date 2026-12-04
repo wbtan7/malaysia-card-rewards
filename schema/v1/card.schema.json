@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/wbtan7/malaysia-card-rewards/main/schema/v1/card.schema.json",
-  "title": "Malaysia Payment Card Reward Specification (v1.0.0)",
+  "title": "Malaysia Payment Card Reward Specification (v1.1.0)",
   "description": "Open data specification for Malaysian credit, debit, and prepaid card cashback, points, miles, and campaign voucher rules.",
   "type": "object",
   "required": [
@@ -58,6 +58,12 @@
     "currency": {
       "type": "string",
       "const": "MYR"
+    },
+    "availability": {
+      "type": "string",
+      "enum": ["PUBLIC", "INVITATION_ONLY", "UNKNOWN"],
+      "default": "PUBLIC",
+      "description": "Whether the card is generally open for new public applications."
     },
     "colorHex": {
       "type": "string",
@@ -283,6 +289,78 @@
           "appPackageName": {
             "type": ["string", "null"],
             "default": null
+          },
+          "paymentRoutes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "PHYSICAL_CARD",
+                "DEVICE_WALLET",
+                "QR",
+                "DIRECT_CARD",
+                "STANDING_INSTRUCTION",
+                "OTHER"
+              ]
+            },
+            "uniqueItems": true,
+            "default": [],
+            "description": "If non-empty, rule only applies when paid via one of these payment routes."
+          },
+          "paymentRoutesExclude": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "PHYSICAL_CARD",
+                "DEVICE_WALLET",
+                "QR",
+                "DIRECT_CARD",
+                "STANDING_INSTRUCTION",
+                "OTHER"
+              ]
+            },
+            "uniqueItems": true,
+            "default": [],
+            "description": "Payment routes explicitly excluded from this rule (e.g., [\"DEVICE_WALLET\", \"QR\"])."
+          },
+          "currencyExclude": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$"
+            },
+            "uniqueItems": true,
+            "default": [],
+            "description": "ISO 4217 currencies excluded from this rule (e.g., [\"MYR\"] for foreign-currency-only travel promos)."
+          },
+          "countryExclude": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$"
+            },
+            "uniqueItems": true,
+            "default": [],
+            "description": "ISO 3166-1 alpha-2 merchant countries excluded from this rule (e.g., [\"MY\"])."
+          },
+          "capBasis": {
+            "type": "string",
+            "enum": ["REWARD", "ELIGIBLE_SPEND"],
+            "default": "REWARD",
+            "description": "Whether monthlyCap limits the reward earned (MYR, default) or eligible spend (MYR)."
+          },
+          "spendIncrementMyr": {
+            "type": ["number", "null"],
+            "exclusiveMinimum": 0,
+            "default": null,
+            "description": "Optional spend block size in MYR to floor-round eligible spend before computing rewards."
+          },
+          "rewardIncrementMyr": {
+            "type": ["number", "null"],
+            "exclusiveMinimum": 0,
+            "default": null,
+            "description": "Optional reward rounding increment in MYR (e.g., 1 for whole-RM rebate flooring)."
           }
         }
       }

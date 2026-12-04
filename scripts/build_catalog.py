@@ -15,7 +15,7 @@ CARD_SCHEMA_PATH = ROOT / "schema" / "v1" / "card.schema.json"
 CATALOG_SCHEMA_PATH = ROOT / "schema" / "v1" / "catalog.schema.json"
 DIST_PATH = ROOT / "dist" / "catalog.json"
 
-SCHEMA_VERSION = "1.0.0"
+SCHEMA_VERSION = "1.1.0"
 VALID_CARD_TYPES = {"CREDIT", "DEBIT", "PREPAID"}
 VALID_NETWORKS = {"VISA", "MASTERCARD", "AMEX", "UNIONPAY", "MYDEBIT"}
 VALID_CYCLES = {"STATEMENT", "CALENDAR", "CAMPAIGN"}

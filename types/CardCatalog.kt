@@ -1,5 +1,5 @@
 /**
- * Malaysia Card Rewards — Kotlin Data Models (Schema v1.0.0)
+ * Malaysia Card Rewards — Kotlin Data Models (Schema v1.1.0)
  * Source: https://github.com/wbtan7/malaysia-card-rewards
  *
  * Compatible with Gson, Moshi, Jackson, or kotlinx.serialization (add @Serializable if using kotlinx).
@@ -12,6 +12,16 @@ enum class CycleType { STATEMENT, CALENDAR, CAMPAIGN }
 enum class TierBasis { CYCLE_SPEND, STATEMENT_BALANCE }
 enum class RewardUnit { CASHBACK, POINTS, MILES }
 enum class DayOfWeek { MON, TUE, WED, THU, FRI, SAT, SUN }
+enum class Availability { PUBLIC, INVITATION_ONLY, UNKNOWN }
+enum class CapBasis { REWARD, ELIGIBLE_SPEND }
+enum class PaymentRoute {
+    PHYSICAL_CARD,
+    DEVICE_WALLET,
+    QR,
+    DIRECT_CARD,
+    STANDING_INSTRUCTION,
+    OTHER
+}
 
 enum class CategoryKey {
     DINING,
@@ -52,6 +62,7 @@ data class RewardRule(
     val rewardUnit: RewardUnit = RewardUnit.CASHBACK,
     val pointsSpec: PointsSpec? = null,
     val monthlyCap: Double = 0.0,
+    val capBasis: CapBasis = CapBasis.REWARD,
     val sharedCapGroup: String? = null,
     val matchAllRetail: Boolean = false,
     val minTxAmount: Double = 0.0,
@@ -70,7 +81,13 @@ data class RewardRule(
     val merchantsInclude: List<String> = emptyList(),
     val merchantsExclude: List<String> = emptyList(),
     val requiresApp: Boolean = false,
-    val appPackageName: String? = null
+    val appPackageName: String? = null,
+    val paymentRoutes: List<PaymentRoute> = emptyList(),
+    val paymentRoutesExclude: List<PaymentRoute> = emptyList(),
+    val currencyExclude: List<String> = emptyList(),
+    val countryExclude: List<String> = emptyList(),
+    val spendIncrementMyr: Double? = null,
+    val rewardIncrementMyr: Double? = null
 )
 
 data class CardSource(
@@ -89,6 +106,7 @@ data class CardSpec(
     val cardType: CardType,
     val network: CardNetwork,
     val currency: String = "MYR",
+    val availability: Availability = Availability.PUBLIC,
     val colorHex: String? = null,
     val cycle: CycleType,
     val tierBasis: TierBasis = TierBasis.CYCLE_SPEND,

@@ -27,9 +27,6 @@ jobs:
           python3 scripts/audit_coverage.py --check
           python3 -m unittest discover -s tests
 
-      - name: Validate v1.1 reward programs and catalog
-        run: python3 scripts/build_v11_catalog.py --check
-
       - name: Validate cards and build catalog
         run: python3 scripts/build_catalog.py
 

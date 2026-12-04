@@ -1,6 +1,8 @@
-# Malaysia Card Rewards — Open Data Specification (`v1.0.0`)
+# Malaysia Card Rewards — Open Data Specification (`v1.1.0`)
 
 This document defines the canonical data model, evaluation semantics, and versioning guarantees for the **Malaysia Card Rewards** JSON schema (`schema/v1/`).
+
+> **v1.1.0 (backwards-compatible additive release)**: Added optional `availability` on cards, plus optional `paymentRoutes`, `paymentRoutesExclude`, `currencyExclude`, `countryExclude`, `capBasis`, `spendIncrementMyr`, and `rewardIncrementMyr` on rules. All `v1.0.0` card files and parsers remain 100% compatible.
 
 ---
 

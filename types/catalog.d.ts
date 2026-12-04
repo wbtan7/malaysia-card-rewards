@@ -1,5 +1,5 @@
 /**
- * Malaysia Card Rewards — TypeScript Definitions (Schema v1.0.0)
+ * Malaysia Card Rewards — TypeScript Definitions (Schema v1.1.0)
  * Source: https://github.com/wbtan7/malaysia-card-rewards
  */
 
@@ -9,6 +9,15 @@ export type CycleType = "STATEMENT" | "CALENDAR" | "CAMPAIGN";
 export type TierBasis = "CYCLE_SPEND" | "STATEMENT_BALANCE";
 export type RewardUnit = "CASHBACK" | "POINTS" | "MILES";
 export type DayOfWeek = "MON" | "TUE" | "WED" | "THU" | "FRI" | "SAT" | "SUN";
+export type Availability = "PUBLIC" | "INVITATION_ONLY" | "UNKNOWN";
+export type CapBasis = "REWARD" | "ELIGIBLE_SPEND";
+export type PaymentRoute =
+  | "PHYSICAL_CARD"
+  | "DEVICE_WALLET"
+  | "QR"
+  | "DIRECT_CARD"
+  | "STANDING_INSTRUCTION"
+  | "OTHER";
 
 export type CategoryKey =
   | "DINING"
@@ -48,6 +57,7 @@ export interface RewardRule {
   rewardUnit?: RewardUnit;
   pointsSpec?: PointsSpec;
   monthlyCap?: number;
+  capBasis?: CapBasis;
   sharedCapGroup?: string | null;
   matchAllRetail?: boolean;
   minTxAmount?: number;
@@ -67,6 +77,12 @@ export interface RewardRule {
   merchantsExclude?: string[];
   requiresApp?: boolean;
   appPackageName?: string | null;
+  paymentRoutes?: PaymentRoute[];
+  paymentRoutesExclude?: PaymentRoute[];
+  currencyExclude?: string[];
+  countryExclude?: string[];
+  spendIncrementMyr?: number | null;
+  rewardIncrementMyr?: number | null;
 }
 
 export interface CardSource {
@@ -86,6 +102,7 @@ export interface CardSpec {
   cardType: CardType;
   network: CardNetwork;
   currency: "MYR";
+  availability?: Availability;
   colorHex?: string;
   cycle: CycleType;
   tierBasis?: TierBasis;
