@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T17:16:50Z",
-  "cardCount": 49,
+  "generatedAt": "2026-12-04T02:41:19Z",
+  "cardCount": 50,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -2876,6 +2876,66 @@
           "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
           "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
           "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "mutual-gold-pb-visa-platinum",
+      "cardName": "Mutual Gold-PB Visa Platinum Credit Card",
+      "issuer": "Public Bank",
+      "issuerId": "pbb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible local and overseas retail",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 0.2,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "5172",
+            "5960",
+            "6300",
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9399",
+            "9311",
+            "9402",
+            "9405",
+            "8398",
+            "7995",
+            "6540",
+            "6010",
+            "6011"
+          ]
+        }
+      ],
+      "notes": "Base Cash MegaBonus only: 0.2% uncapped on eligible local and overseas retail; Public Mutual invitation only. The separate 0.3% bonus is credited around the cardholder’s birth month and has membership-dependent caps; v1 does not model it. Use only qualifying posted retail, excluding e-wallet reloads, recurring/direct debit, bank payments, UTAR/TARC campus, and other issuer exclusions. Some exclusions require transaction information beyond v1.",
+      "sources": [
+        {
+          "url": "https://pbebank.com/en/cards/our-cards/mutual-gold-pb-visa-platinum-credit-card/",
+          "lastVerified": "2026-12-04",
+          "notes": "Invitation-only card; 0.2% uncapped base Cash MegaBonus and separate 0.3% birthday bonus with membership-dependent caps."
+        },
+        {
+          "url": "https://www.pbebank.com/media/rdvptenz/exclusion-list-for-card-rewards.pdf",
+          "lastVerified": "2026-12-04",
+          "notes": "Public Bank credit-card reward exclusions."
+        },
+        {
+          "url": "https://www.pbebank.com/media/rczb0ouh/pds-credit-card-en.pdf",
+          "lastVerified": "2026-12-04",
+          "notes": "Current Public Bank credit-card product disclosure."
         }
       ]
     },
