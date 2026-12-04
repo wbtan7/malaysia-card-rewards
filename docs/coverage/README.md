@@ -35,6 +35,8 @@ Reviewed 2026-12-03. The rows below link to issuer-sourced inventory pull reques
 
 ## Coverage boundary
 
+For repeated checks, use the [audit runbook](audit-runbook.md). See also [Merchantrade](merchantrade.md) and [additional non-bank cards](non-bank-card-coverage.md).
+
 See the [bank coverage reconciliation](bank-coverage-matrix.md) for every PIDM member bank and the separate development-bank check.
 
 - Scope is Malaysian-issued credit, debit and prepaid cards. Conventional and Islamic entities within one group are usually in the same inventory. Legacy, invitation-only and business cards are identified where the issuer states those restrictions.
