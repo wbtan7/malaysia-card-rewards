@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "bank-muamalat-pos-malaysia-visa-infinite-i",
+  "cardName": "Bank Muamalat Pos Malaysia Visa Infinite-i",
+  "issuer": "Bank Muamalat",
+  "issuerId": "bmmb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Issuer product-page rates for eligible retail only. POS Malaysia bonus requires payment at a Pos Malaysia terminal counter. Merchant name plus in-person channel is a proxy; do not treat online or third-party agents as eligible.",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Eligible overseas face-to-face retail",
+      "ratePercent": 1,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true,
+        "physicalPosOnly": true
+      }
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Pos Malaysia terminal counters",
+      "ratePercent": 8,
+      "rewardUnit": "CASHBACK",
+      "merchantsInclude": [
+        "Pos Malaysia"
+      ],
+      "channels": {
+        "physicalPosOnly": true
+      },
+      "monthlyCap": 100
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.muamalat.com.my/card/personal/credit-card-i/pos-malaysia-visa-infinite-i/",
+      "notes": "Issuer card-specific reward rates and caps.",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "url": "https://www.muamalat.com.my/downloads/documents/PDS_Credit_Card_ENG.pdf",
+      "notes": "General Credit Card-i product disclosure sheet.",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "url": "https://www.muamalat.com.my/downloads/documents/Credit-Card-Cardholde-Agreement-Tawarruq.pdf",
+      "notes": "General Credit Card-i cardholder agreement.",
+      "lastVerified": "2026-12-03"
+    }
+  ]
+}
