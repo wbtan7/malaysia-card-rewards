@@ -35,6 +35,8 @@ Reviewed 2026-12-03. The rows below link to issuer-sourced inventory pull reques
 
 ## Coverage boundary
 
+See the [bank coverage reconciliation](bank-coverage-matrix.md) for every PIDM member bank and the separate development-bank check.
+
 - Scope is Malaysian-issued credit, debit and prepaid cards. Conventional and Islamic entities within one group are usually in the same inventory. Legacy, invitation-only and business cards are identified where the issuer states those restrictions.
 - Use the [Bank Negara Financial Service Providers Directory](https://www.bnm.gov.my/directories/financial-service-providers-fsp-directory/) and [ABM member list](https://www.abm.org.my/about-us/abm-members/) to cross-check the issuer universe. [PayNet’s MyDebit participant list](https://paynet.my/business-solutions/mydebit.html) is an additional check; participation is not evidence of a currently available personal card. A bank licence alone does not establish a retail card programme. This is a coverage snapshot, not a claim to cover every available card or non-bank prepaid programme.
 - [Citi transferred its Malaysia consumer banking and credit card business](https://www.citigroup.com/global/news/press-release/2022/citi-completes-sale-of-malaysia-and-thailand-consumer-banking-to-uob-group) to UOB. This is not a claim about Citi's institutional charge-card products.
