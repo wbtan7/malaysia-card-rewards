@@ -1,9 +1,389 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-03T16:53:17Z",
-  "cardCount": 16,
+  "generatedAt": "2026-12-04T03:01:12Z",
+  "cardCount": 50,
   "cards": [
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "affin-duo-mastercard-rewards",
+      "cardName": "AFFIN DUO Mastercard Rewards",
+      "issuer": "AFFIN Bank",
+      "issuerId": "affin-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Points valuation uses AFFIN's 600-point RM1 redemption reference, not cash. Only the issuer's three qualifying MCC groups earn on this Mastercard; the companion Visa cashback is separate. Apply to qualifying posted retail only; the issuer excludes non-personal/business transactions, refunds, financing instalments, cash advances, fees and card account payments. Those exclusions cannot all be identified by MCC.",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining (3 points/RM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AFFIN Rewards Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries (3 points/RM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AFFIN Rewards Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "mccInclude": [
+            "5411"
+          ]
+        },
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol (3 points/RM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AFFIN Rewards Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "mccInclude": [
+            "5541",
+            "5542"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.affinalways.com/en/affin-duo",
+          "notes": "Official card page and earn rates.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.affinalways.com/storage/AffinAlways%20Collaterals/Personal%20Collaterals/Cards%20Conventional/TnC/AFFIN-CreditCard-Generic-TnC-ENG.pdf",
+          "notes": "Effective 23 November 2026; section 5 specifies earning terms and exceptions.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.affinalways.com/storage/AffinAlways%20Collaterals/Personal%20Collaterals/Cards%20Conventional/FAQ/AFFINDUO-FAQ-ENG.pdf",
+          "notes": "Issuer FAQ identifies Mastercard Rewards dining, groceries and petrol MCCs.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.affinalways.com/storage/FAQs/FAQ-Revision-of-AFFIN-Rewards-Points-Redemption-Value-ENG.pdf",
+          "notes": "Redemption reference of 600 AFFIN Rewards Points per RM1, effective 1 June 2025.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "affin-uitm-mastercard",
+      "cardName": "AFFIN UiTM Mastercard",
+      "issuer": "AFFIN Bank",
+      "issuerId": "affin-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Points valuation uses AFFIN's 600-point RM1 redemption reference, not cash. Eligibility is limited to the issuer’s UiTM affinity groups. Apply to qualifying posted retail only; the issuer excludes non-personal/business transactions, refunds, financing instalments, cash advances, fees and card account payments. Those exclusions cannot all be identified by MCC.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Weekend retail (5 points/RM)",
+          "ratePercent": 0.8333333333333334,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AFFIN Rewards Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "daysOfWeek": [
+            "SAT",
+            "SUN"
+          ],
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4821",
+            "4899",
+            "4900",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Weekday retail (1 point/RM)",
+          "ratePercent": 0.16666666666666666,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AFFIN Rewards Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "daysOfWeek": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI"
+          ],
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4821",
+            "4899",
+            "4900",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.affinalways.com/en/affin-uitm",
+          "notes": "Official card page and earn rates.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.affinalways.com/storage/AffinAlways%20Collaterals/Personal%20Collaterals/Cards%20Conventional/TnC/AFFIN-CreditCard-Generic-TnC-ENG.pdf",
+          "notes": "Effective 23 November 2026; section 5 specifies earning terms and exceptions.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.affinalways.com/storage/FAQs/FAQ-Revision-of-AFFIN-Rewards-Points-Redemption-Value-ENG.pdf",
+          "notes": "Redemption reference of 600 AFFIN Rewards Points per RM1, effective 1 June 2025.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "affin-duo-mastercard-rewards-i",
+      "cardName": "AFFIN DUO-i Mastercard Rewards",
+      "issuer": "AFFIN Islamic",
+      "issuerId": "affin-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Points valuation uses AFFIN's 600-point RM1 redemption reference, not cash. Only the issuer's three qualifying MCC groups earn on this Mastercard; the companion Visa cashback is separate. Apply to qualifying posted retail only; the issuer excludes non-personal/business transactions, refunds, financing instalments, cash advances, fees and card account payments. Those exclusions cannot all be identified by MCC.",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining (3 points/RM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AFFIN Rewards Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries (3 points/RM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AFFIN Rewards Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "mccInclude": [
+            "5411"
+          ]
+        },
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol (3 points/RM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AFFIN Rewards Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "mccInclude": [
+            "5541",
+            "5542"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.affinalways.com/en/affin-duo-i",
+          "notes": "Official card page and earn rates.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.affinalways.com/storage/AffinAlways%20Collaterals/PersonalCollaterals2/Islamic%20Cards/CreditCard-i-GenericTnC-ENG.pdf",
+          "notes": "Effective 23 November 2026; section 8 specifies earning terms and exceptions.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.affinalways.com/storage/AffinAlways%20Collaterals/Personal%20Collaterals/Cards%20Conventional/FAQ/AFFINDUO-FAQ-ENG.pdf",
+          "notes": "Issuer FAQ identifies Mastercard Rewards dining, groceries and petrol MCCs.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.affinalways.com/storage/FAQs/FAQ-Revision-of-AFFIN-Rewards-Points-Redemption-Value-ENG.pdf",
+          "notes": "Redemption reference of 600 AFFIN Rewards Points per RM1, effective 1 June 2025.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "affin-uitm-mastercard-i",
+      "cardName": "AFFIN UiTM Mastercard-i",
+      "issuer": "AFFIN Islamic",
+      "issuerId": "affin-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Points valuation uses AFFIN's 600-point RM1 redemption reference, not cash. Eligibility is limited to the issuer’s UiTM affinity groups. Apply to qualifying posted retail only; the issuer excludes non-personal/business transactions, refunds, financing instalments, cash advances, fees and card account payments. Those exclusions cannot all be identified by MCC.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Weekend retail (5 points/RM)",
+          "ratePercent": 0.8333333333333334,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AFFIN Rewards Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "daysOfWeek": [
+            "SAT",
+            "SUN"
+          ],
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4821",
+            "4899",
+            "4900",
+            "5542",
+            "6010",
+            "6011",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Weekday retail (1 point/RM)",
+          "ratePercent": 0.16666666666666666,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AFFIN Rewards Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016666666666666668
+          },
+          "daysOfWeek": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI"
+          ],
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4821",
+            "4899",
+            "4900",
+            "5542",
+            "6010",
+            "6011",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.affinalways.com/en/affin-uitm",
+          "notes": "Official card page and earn rates.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.affinalways.com/storage/AffinAlways%20Collaterals/PersonalCollaterals2/Islamic%20Cards/CreditCard-i-GenericTnC-ENG.pdf",
+          "notes": "Effective 23 November 2026; section 8 specifies earning terms and exceptions.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.affinalways.com/storage/FAQs/FAQ-Revision-of-AFFIN-Rewards-Points-Redemption-Value-ENG.pdf",
+          "notes": "Redemption reference of 600 AFFIN Rewards Points per RM1, effective 1 June 2025.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
     {
       "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
@@ -228,6 +608,204 @@
           "notes": "8x TBP on e-wallet top-ups and e-commerce up to RM3,000/cycle each (~RM40 value), 1x thereafter. 3x dining & overseas.",
           "lastVerified": "2026-11-07",
           "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "ambank-visa-platinum",
+      "cardName": "AmBank Visa Platinum Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "AmBonus points, not automatic cashback. Reference value uses the November 2026 issuer catalogue's RM50 credit for 32,000 points. Rate is estimated for eligible personal retail spend posted to the statement. No points on petrol or e-wallet reloads; minimum-payment status, business use, prepayments, reversals, instalments and JomPAY/FPX/DuitNow QR exclusions must be determined outside this JSON. Issuer classifies card-present overseas spend; no overseas uplift is modelled for purchases marked online.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend",
+          "ratePercent": 0.15625,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "channels": {}
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail in person",
+          "ratePercent": 0.3125,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-visa-platinum-card",
+          "notes": "Conventional and Islamic Visa Platinum product page; overseas in-person multiplier.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "Section II: base earn, statement posting and exclusions.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "November 2026 redemption catalogue, MNY50: RM50 credit for 32,000 points.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "ambank-islamic-visa-platinum",
+      "cardName": "AmBank Islamic Visa Platinum Card",
+      "issuer": "AmBank Islamic",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "AmBonus points, not automatic cashback. Reference value uses the November 2026 issuer catalogue's RM50 credit for 32,000 points. Rate is estimated for eligible personal retail spend posted to the statement. No points on petrol or e-wallet reloads; minimum-payment status, business use, prepayments, reversals, instalments and JomPAY/FPX/DuitNow QR exclusions must be determined outside this JSON. Issuer classifies card-present overseas spend; no overseas uplift is modelled for purchases marked online.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend",
+          "ratePercent": 0.15625,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "channels": {}
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail in person",
+          "ratePercent": 0.3125,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-visa-platinum-card",
+          "notes": "Conventional and Islamic Visa Platinum product page; overseas in-person multiplier.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "Section II: base earn, statement posting and exclusions.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "November 2026 redemption catalogue, MNY50: RM50 credit for 32,000 points.",
+          "lastVerified": "2026-12-03"
         }
       ]
     },
@@ -1071,6 +1649,820 @@
     {
       "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
+      "id": "hlb-infinite",
+      "cardName": "Hong Leong Visa Infinite Credit Card",
+      "issuer": "Hong Leong Bank",
+      "issuerId": "hlb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Enrich voucher-value estimate, not cash back: MYR 50 for 5,000 Enrich Points, subject to airline terms. Actual points accrue on eligible posted transactions, rounded down to whole points for each transaction; v1 estimates omit that rounding. Requires eligible Enrich membership and a qualifying card account. Exclude government and JomPAY, FPX, HLB Connect QR Pay, DuitNow AutoDebit, cash and quasi-cash, credits/reversals, card protection, financing products and fees; transaction-type exclusions are not fully machine-enforceable. No promotions modeled.",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining",
+          "rewardUnit": "POINTS",
+          "ratePercent": 1,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Travel",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.25,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.25,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 4,
+          "mccInclude": [
+            "3000-3299",
+            "3501-3999",
+            "4511",
+            "4722-4723",
+            "7011"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Retail shopping",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.25,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.25,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 4,
+          "mccInclude": [
+            "5309",
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5699",
+            "5977"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other eligible retail",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.16666666666666666,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.16666666666666666,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 6,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/Infinite/infinite-card-tnc-en.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer reward terms, eligible posted transaction MCCs and rates."
+        },
+        {
+          "url": "https://www.hlb.com.my/en/personal-banking/credit-cards/travel/infinite.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer product and availability conditions."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Reference value: RM50 Enrich e-gift voucher for 5,000 points; not cash redemption."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "hlb-infinite-doctors",
+      "cardName": "Hong Leong Visa Infinite Doctor’s Edition Credit Card",
+      "issuer": "Hong Leong Bank",
+      "issuerId": "hlb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Enrich voucher-value estimate, not cash back: MYR 50 for 5,000 Enrich Points, subject to airline terms. Actual points accrue on eligible posted transactions, rounded down to whole points for each transaction; v1 estimates omit that rounding. Requires eligible Enrich membership and a qualifying card account. Exclude government and JomPAY, FPX, HLB Connect QR Pay, DuitNow AutoDebit, cash and quasi-cash, credits/reversals, card protection, financing products and fees; transaction-type exclusions are not fully machine-enforceable. No promotions modeled. Offered to registered doctors and dentists.",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining",
+          "rewardUnit": "POINTS",
+          "ratePercent": 1,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Travel",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.25,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.25,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 4,
+          "mccInclude": [
+            "3000-3299",
+            "3501-3999",
+            "4511",
+            "4722-4723",
+            "7011"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Retail shopping",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.25,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.25,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 4,
+          "mccInclude": [
+            "5309",
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5699",
+            "5977"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other eligible retail",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.16666666666666666,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.16666666666666666,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 6,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/infinite-doctor/visa-infinite-doctor-edition-credit-card-terms-conditions-en.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer reward terms, eligible posted transaction MCCs and rates."
+        },
+        {
+          "url": "https://www.hlb.com.my/en/personal-banking/credit-cards/travel/infinite-doctors.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer product and availability conditions."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Reference value: RM50 Enrich e-gift voucher for 5,000 points; not cash redemption."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "hlb-infinite-p",
+      "cardName": "Hong Leong Visa Infinite P Credit Card",
+      "issuer": "Hong Leong Bank",
+      "issuerId": "hlb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Enrich voucher-value estimate, not cash back: MYR 50 for 5,000 Enrich Points, subject to airline terms. Actual points accrue on eligible posted transactions, rounded down to whole points for each transaction; v1 estimates omit that rounding. Requires eligible Enrich membership and a qualifying card account. Exclude government and JomPAY, FPX, HLB Connect QR Pay, DuitNow AutoDebit, cash and quasi-cash, credits/reversals, card protection, financing products and fees; transaction-type exclusions are not fully machine-enforceable. No promotions modeled. Invitation only.",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining",
+          "rewardUnit": "POINTS",
+          "ratePercent": 1,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Travel",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.3333333333333333,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.3333333333333333,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 3,
+          "mccInclude": [
+            "3000-3299",
+            "3501-3999",
+            "4511",
+            "4722-4723",
+            "7011"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Retail shopping",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.3333333333333333,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.3333333333333333,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 3,
+          "mccInclude": [
+            "5309",
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5699",
+            "5977"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other eligible retail",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.2,
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.2,
+            "assumedMyrPerPoint": 0.01
+          },
+          "minTxAmount": 5,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/InfiniteP/Infinite%20P%20card%20Terms%20and%20Conditions%20-%20EN.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer reward terms, eligible posted transaction MCCs and rates."
+        },
+        {
+          "url": "https://www.hlb.com.my/en/personal-banking/credit-cards/travel/infinite-p.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer product and availability conditions."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/about-enrich/terms-conditions.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Reference value: RM50 Enrich e-gift voucher for 5,000 points; not cash redemption."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "icbc-visa-classic",
+      "cardName": "ICBC Visa Classic Credit Card",
+      "issuer": "ICBC Malaysia",
+      "issuerId": "icbc-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "MYR eligible retail points estimate, not cashback. Reference value uses the bank’s published annual-fee redemption ratio of 150 Bonus Points for RM1 of fee; voucher ratios may differ. The card issuer lists qualifying card spend in MYR and RMB separately. This record does not model the RMB earn rate, FX, non-retail transactions, or card-term exceptions. Verify new issuance with the bank.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR retail",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.6666666666666666,
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.006666666666666667
+          },
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://malaysia.icbc.com.cn/en/column/1438058793715253368.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer lists all three Visa variants and the Bonus Point earning basis."
+        },
+        {
+          "url": "https://malaysia.icbc.com.cn/en/column/1438058793912385632.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer mobile guide confirms eligible MYR retail earning and merged principal/supplementary points."
+        },
+        {
+          "url": "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Malaysia/photo/2023/ICBC_CC_Bonus_Points_Rewards.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer published redemption table: 11,250 points offset RM75 annual fee, equivalent to 150 points per RM1."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "icbc-visa-gold",
+      "cardName": "ICBC Visa Gold Credit Card",
+      "issuer": "ICBC Malaysia",
+      "issuerId": "icbc-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "MYR eligible retail points estimate, not cashback. Reference value uses the bank’s published annual-fee redemption ratio of 150 Bonus Points for RM1 of fee; voucher ratios may differ. The card issuer lists qualifying card spend in MYR and RMB separately. This record does not model the RMB earn rate, FX, non-retail transactions, or card-term exceptions. Verify new issuance with the bank.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR retail",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.6666666666666666,
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.006666666666666667
+          },
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://malaysia.icbc.com.cn/en/column/1438058793715253368.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer lists all three Visa variants and the Bonus Point earning basis."
+        },
+        {
+          "url": "https://malaysia.icbc.com.cn/en/column/1438058793912385632.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer mobile guide confirms eligible MYR retail earning and merged principal/supplementary points."
+        },
+        {
+          "url": "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Malaysia/photo/2023/ICBC_CC_Bonus_Points_Rewards.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer published redemption table: 11,250 points offset RM75 annual fee, equivalent to 150 points per RM1."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "icbc-visa-platinum",
+      "cardName": "ICBC Visa Platinum Credit Card",
+      "issuer": "ICBC Malaysia",
+      "issuerId": "icbc-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "MYR eligible retail points estimate, not cashback. Reference value uses the bank’s published annual-fee redemption ratio of 150 Bonus Points for RM1 of fee; voucher ratios may differ. The card issuer lists qualifying card spend in MYR and RMB separately. This record does not model the RMB earn rate, FX, non-retail transactions, or card-term exceptions. Verify new issuance with the bank.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible MYR retail",
+          "rewardUnit": "POINTS",
+          "ratePercent": 0.6666666666666666,
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.006666666666666667
+          },
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://malaysia.icbc.com.cn/en/column/1438058793715253368.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer lists all three Visa variants and the Bonus Point earning basis."
+        },
+        {
+          "url": "https://malaysia.icbc.com.cn/en/column/1438058793912385632.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer mobile guide confirms eligible MYR retail earning and merged principal/supplementary points."
+        },
+        {
+          "url": "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Malaysia/photo/2023/ICBC_CC_Bonus_Points_Rewards.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer published redemption table: 11,250 points offset RM75 annual fee, equivalent to 150 points per RM1."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "maybank-2-gold-mastercard",
+      "cardName": "Maybank 2 Gold Mastercard (Companion Card)",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. This is the companion card only; American Express rewards do not apply. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_2_gold_card.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/M2C-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "maybank-2-gold-visa",
+      "cardName": "Maybank 2 Gold Visa (Companion Card)",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. This is the companion card only; American Express rewards do not apply. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_2_gold_card.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/M2C-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "maybank-2-platinum-mastercard",
+      "cardName": "Maybank 2 Platinum Mastercard (Companion Card)",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. This is the companion card only; American Express rewards do not apply. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_2_platinum_card.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/M2C-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "maybank-2-platinum-visa",
+      "cardName": "Maybank 2 Platinum Visa (Companion Card)",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. This is the companion card only; American Express rewards do not apply. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_2_platinum_card.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/M2C-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "maybank-krisflyer-amex-platinum",
       "cardName": "Maybank Krisflyer Amex",
       "issuer": "Maybank",
@@ -1250,6 +2642,509 @@
     {
       "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
+      "id": "maybank-mastercard-classic",
+      "cardName": "Maybank Mastercard Classic",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_mastercard_classic.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/MasterVisa-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "maybank-mastercard-gold",
+      "cardName": "Maybank Mastercard Gold",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_mastercard_gold.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/MasterVisa-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "maybank-visa-classic",
+      "cardName": "Maybank Visa Classic",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_visa_classic.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/MasterVisa-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "maybank-visa-gold",
+      "cardName": "Maybank Visa Gold",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_visa_gold.page",
+          "notes": "Issuer page confirming the specific card and earn rate.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/MasterVisa-TP_tnc.pdf",
+          "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "pb-gold-mastercard",
+      "cardName": "PB Gold Mastercard Credit Card",
+      "issuer": "Public Bank",
+      "issuerId": "pbb-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible local and overseas retail",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 0.1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "5172",
+            "5960",
+            "6300",
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9399",
+            "9311",
+            "9402",
+            "9405",
+            "8398",
+            "7995"
+          ]
+        }
+      ],
+      "notes": "Applies only to qualifying posted retail purchases. Exclude recurring and direct debit, cash advances, balance transfers, Flexipay instalments, PB Easy Cash, UTAR and TARC-campus transactions, Public Bank internet/mobile banking payments, and ATM payments. Some exclusions require transaction information outside v1. E-wallet reloads and casino transactions are excluded.",
+      "sources": [
+        {
+          "url": "https://www.pbebank.com/en/cards/our-cards/pb-gold-mastercard-credit-card/",
+          "lastVerified": "2026-12-03",
+          "notes": "Current issuer product cashback rates."
+        },
+        {
+          "url": "https://www.pbebank.com/media/rdvptenz/exclusion-list-for-card-rewards.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Public Bank credit-card reward exclusions."
+        },
+        {
+          "url": "https://www.pbebank.com/media/rczb0ouh/pds-credit-card-en.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Current Public Bank credit-card product disclosure."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "pb-visa-gold",
+      "cardName": "PB Visa Gold Credit Card",
+      "issuer": "Public Bank",
+      "issuerId": "pbb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible local and overseas retail",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 0.1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "5172",
+            "5960",
+            "6300",
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9399",
+            "9311",
+            "9402",
+            "9405",
+            "8398",
+            "7995"
+          ]
+        }
+      ],
+      "notes": "Applies only to qualifying posted retail purchases. Exclude recurring and direct debit, cash advances, balance transfers, Flexipay instalments, PB Easy Cash, UTAR and TARC-campus transactions, Public Bank internet/mobile banking payments, and ATM payments. Some exclusions require transaction information outside v1. E-wallet reloads and casino transactions are excluded.",
+      "sources": [
+        {
+          "url": "https://www.pbebank.com/en/cards/our-cards/pb-visa-gold-credit-card/",
+          "lastVerified": "2026-12-03",
+          "notes": "Current issuer product cashback rates."
+        },
+        {
+          "url": "https://www.pbebank.com/media/rdvptenz/exclusion-list-for-card-rewards.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Public Bank credit-card reward exclusions."
+        },
+        {
+          "url": "https://www.pbebank.com/media/rczb0ouh/pds-credit-card-en.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Current Public Bank credit-card product disclosure."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "pb-visa-infinite",
+      "cardName": "PB Visa Infinite Credit Card",
+      "issuer": "Public Bank",
+      "issuerId": "pbb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible overseas retail",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "5172",
+            "5960",
+            "6300",
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9399",
+            "9311",
+            "9402",
+            "9405",
+            "8398",
+            "7995"
+          ],
+          "channels": {
+            "overseasOnly": true
+          },
+          "validFrom": "2026-05-01"
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail base rate",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 0.3,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "5172",
+            "5960",
+            "6300",
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9399",
+            "9311",
+            "9402",
+            "9405",
+            "8398",
+            "7995"
+          ],
+          "validFrom": "2026-05-01"
+        }
+      ],
+      "notes": "Applies only to qualifying posted retail purchases. Exclude recurring and direct debit, cash advances, balance transfers, Flexipay instalments, PB Easy Cash, UTAR and TARC-campus transactions, Public Bank internet/mobile banking payments, and ATM payments. Some exclusions require transaction information outside v1. E-wallet reloads and casino transactions are excluded. Rates reflect the uncapped programme effective 1 May 2026.",
+      "sources": [
+        {
+          "url": "https://www.pbebank.com/en/cards/our-cards/pb-visa-infinite-credit-card/",
+          "lastVerified": "2026-12-03",
+          "notes": "Current issuer product cashback rates."
+        },
+        {
+          "url": "https://www.pbebank.com/media/rdvptenz/exclusion-list-for-card-rewards.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Public Bank credit-card reward exclusions."
+        },
+        {
+          "url": "https://www.pbebank.com/media/rczb0ouh/pds-credit-card-en.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Current Public Bank credit-card product disclosure."
+        },
+        {
+          "url": "https://www.pbebank.com/en/announcements/revision-of-pb-visa-infinite-pb-world-mastercard-credit-card-benefits/",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer effective-date notice: 1% overseas / 0.3% local uncapped from 1 May 2026."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "pb-visa-platinum",
+      "cardName": "PB Visa Platinum Credit Card",
+      "issuer": "Public Bank",
+      "issuerId": "pbb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible local and overseas retail",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 0.2,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "5172",
+            "5960",
+            "6300",
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9399",
+            "9311",
+            "9402",
+            "9405",
+            "8398",
+            "7995"
+          ]
+        }
+      ],
+      "notes": "Applies only to qualifying posted retail purchases. Exclude recurring and direct debit, cash advances, balance transfers, Flexipay instalments, PB Easy Cash, UTAR and TARC-campus transactions, Public Bank internet/mobile banking payments, and ATM payments. Some exclusions require transaction information outside v1. E-wallet reloads and casino transactions are excluded.",
+      "sources": [
+        {
+          "url": "https://www.pbebank.com/en/cards/our-cards/pb-visa-platinum-credit-card/",
+          "lastVerified": "2026-12-03",
+          "notes": "Current issuer product cashback rates."
+        },
+        {
+          "url": "https://www.pbebank.com/media/rdvptenz/exclusion-list-for-card-rewards.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Public Bank credit-card reward exclusions."
+        },
+        {
+          "url": "https://www.pbebank.com/media/rczb0ouh/pds-credit-card-en.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Current Public Bank credit-card product disclosure."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "public-bank-quantum-mastercard",
       "cardName": "Public Bank Quantum Master",
       "issuer": "Public Bank",
@@ -1366,6 +3261,353 @@
           "notes": "1% contactless cashback, minimum RM100 per transaction, capped RM20 per statement cycle.",
           "lastVerified": "2026-11-07",
           "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "pib-gold-mastercard-i",
+      "cardName": "Public Islamic Bank Gold Mastercard Credit Card-i",
+      "issuer": "Public Islamic Bank",
+      "issuerId": "pibb-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "rules": [
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 1,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "5172",
+            "5960",
+            "6300",
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9399",
+            "9311",
+            "9402",
+            "9405",
+            "8398",
+            "7995",
+            "9754",
+            "7273",
+            "5921",
+            "5813",
+            "7800",
+            "7801",
+            "7802"
+          ],
+          "mccInclude": [
+            "5411"
+          ]
+        }
+      ],
+      "maxMonthlyCashbackCap": 10,
+      "notes": "Applies only to qualifying posted retail purchases. Exclude recurring and direct debit, cash advances, balance transfers, Flexipay instalments, PB Easy Cash, UTAR and TARC-campus transactions, Public Bank internet/mobile banking payments, and ATM payments. Some exclusions require transaction information outside v1. Cashback cap combines principal and supplementary accounts each statement cycle. The dining donation is not a cardholder reward.",
+      "sources": [
+        {
+          "url": "https://www.pbebank.com/en/cards/our-cards/public-islamic-bank-gold-mastercard-credit-card-i/",
+          "lastVerified": "2026-12-03",
+          "notes": "Current issuer cashback rate, eligible spend categories and shared cap."
+        },
+        {
+          "url": "https://www.pbebank.com/media/dp1jw3xj/exclusion-list-for-card-rewards-pibb.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Public Islamic Bank card reward exclusions."
+        },
+        {
+          "url": "https://www.pbebank.com/media/gmkfrx0f/pds-pib-credit-card-en.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Current Public Islamic Bank product disclosure."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "pib-platinum-mastercard-i",
+      "cardName": "Public Islamic Bank Platinum Mastercard Credit Card-i",
+      "issuer": "Public Islamic Bank",
+      "issuerId": "pibb-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "rules": [
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 2,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "5172",
+            "5960",
+            "6300",
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9399",
+            "9311",
+            "9402",
+            "9405",
+            "8398",
+            "7995",
+            "9754",
+            "7273",
+            "5921",
+            "5813",
+            "7800",
+            "7801",
+            "7802"
+          ],
+          "mccInclude": [
+            "5411"
+          ],
+          "monthlyCap": 15,
+          "sharedCapGroup": "groceries-department"
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Department stores",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 2,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "5172",
+            "5960",
+            "6300",
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9399",
+            "9311",
+            "9402",
+            "9405",
+            "8398",
+            "7995",
+            "9754",
+            "7273",
+            "5921",
+            "5813",
+            "7800",
+            "7801",
+            "7802"
+          ],
+          "mccInclude": [
+            "5311"
+          ],
+          "monthlyCap": 15,
+          "sharedCapGroup": "groceries-department"
+        }
+      ],
+      "maxMonthlyCashbackCap": 15,
+      "notes": "Applies only to qualifying posted retail purchases. Exclude recurring and direct debit, cash advances, balance transfers, Flexipay instalments, PB Easy Cash, UTAR and TARC-campus transactions, Public Bank internet/mobile banking payments, and ATM payments. Some exclusions require transaction information outside v1. Cashback cap combines principal and supplementary accounts each statement cycle. The dining donation is not a cardholder reward.",
+      "sources": [
+        {
+          "url": "https://www.pbebank.com/en/cards/our-cards/public-islamic-bank-platinum-mastercard-credit-card-i/",
+          "lastVerified": "2026-12-03",
+          "notes": "Current issuer cashback rate, eligible spend categories and shared cap."
+        },
+        {
+          "url": "https://www.pbebank.com/media/dp1jw3xj/exclusion-list-for-card-rewards-pibb.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Public Islamic Bank card reward exclusions."
+        },
+        {
+          "url": "https://www.pbebank.com/media/gmkfrx0f/pds-pib-credit-card-en.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Current Public Islamic Bank product disclosure."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "pib-visa-gold-i",
+      "cardName": "Public Islamic Bank Visa Gold Credit Card-i",
+      "issuer": "Public Islamic Bank",
+      "issuerId": "pibb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "rules": [
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Eligible online",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 1,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "5172",
+            "5960",
+            "6300",
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9399",
+            "9311",
+            "9402",
+            "9405",
+            "8398",
+            "7995",
+            "9754",
+            "7273",
+            "5921",
+            "5813",
+            "7800",
+            "7801",
+            "7802"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          }
+        }
+      ],
+      "maxMonthlyCashbackCap": 10,
+      "notes": "Applies only to qualifying posted retail purchases. Exclude recurring and direct debit, cash advances, balance transfers, Flexipay instalments, PB Easy Cash, UTAR and TARC-campus transactions, Public Bank internet/mobile banking payments, and ATM payments. Some exclusions require transaction information outside v1. Cashback cap combines principal and supplementary accounts each statement cycle. The dining donation is not a cardholder reward.",
+      "sources": [
+        {
+          "url": "https://www.pbebank.com/en/cards/our-cards/public-islamic-bank-visa-gold-credit-card-i/",
+          "lastVerified": "2026-12-03",
+          "notes": "Current issuer cashback rate, eligible spend categories and shared cap."
+        },
+        {
+          "url": "https://www.pbebank.com/media/dp1jw3xj/exclusion-list-for-card-rewards-pibb.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Public Islamic Bank card reward exclusions."
+        },
+        {
+          "url": "https://www.pbebank.com/media/gmkfrx0f/pds-pib-credit-card-en.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Current Public Islamic Bank product disclosure."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "pib-visa-platinum-i",
+      "cardName": "Public Islamic Bank Visa Platinum Credit Card-i",
+      "issuer": "Public Islamic Bank",
+      "issuerId": "pibb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "rules": [
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Eligible online",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 2,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "5172",
+            "5960",
+            "6300",
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9399",
+            "9311",
+            "9402",
+            "9405",
+            "8398",
+            "7995",
+            "9754",
+            "7273",
+            "5921",
+            "5813",
+            "7800",
+            "7801",
+            "7802"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "monthlyCap": 15,
+          "sharedCapGroup": "online-overseas"
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible overseas",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 2,
+          "mccExclude": [
+            "5541",
+            "5542",
+            "5172",
+            "5960",
+            "6300",
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9399",
+            "9311",
+            "9402",
+            "9405",
+            "8398",
+            "7995",
+            "9754",
+            "7273",
+            "5921",
+            "5813",
+            "7800",
+            "7801",
+            "7802"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "monthlyCap": 15,
+          "sharedCapGroup": "online-overseas"
+        }
+      ],
+      "maxMonthlyCashbackCap": 15,
+      "notes": "Applies only to qualifying posted retail purchases. Exclude recurring and direct debit, cash advances, balance transfers, Flexipay instalments, PB Easy Cash, UTAR and TARC-campus transactions, Public Bank internet/mobile banking payments, and ATM payments. Some exclusions require transaction information outside v1. Cashback cap combines principal and supplementary accounts each statement cycle. The dining donation is not a cardholder reward.",
+      "sources": [
+        {
+          "url": "https://www.pbebank.com/en/cards/our-cards/public-islamic-bank-visa-platinum-credit-card-i/",
+          "lastVerified": "2026-12-03",
+          "notes": "Current issuer cashback rate, eligible spend categories and shared cap."
+        },
+        {
+          "url": "https://www.pbebank.com/media/dp1jw3xj/exclusion-list-for-card-rewards-pibb.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Public Islamic Bank card reward exclusions."
+        },
+        {
+          "url": "https://www.pbebank.com/media/gmkfrx0f/pds-pib-credit-card-en.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Current Public Islamic Bank product disclosure."
         }
       ]
     },
@@ -1940,6 +4182,62 @@
     {
       "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
+      "id": "bank-islam-visa-ptptn-debit-i",
+      "cardName": "Bank Islam Visa PTPTN Debit Card-i",
+      "issuer": "Bank Islam",
+      "issuerId": "bankislam-my",
+      "cardType": "DEBIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "notes": "Earn on eligible local and foreign retail purchases. This is a 0.5% PTPTN e-voucher comparison value, not cash. The bank automatically redeems in blocks of 2,000 TruPoints for RM10 vouchers credited to Simpan SSPN Prime or the PTPTN loan account where applicable. Redemption is monthly, not per purchase; blocks, expiry, and account eligibility are not simulated. Exclude cash withdrawals, fees, service tax, FPX, JomPAY, transfers, e-wallet transactions, and SSPN deposits or loan repayments. MCC and merchant hints cannot identify all excluded payments.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (1 TruPoint/RM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.005
+          },
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4829",
+            "6010",
+            "6011",
+            "6540"
+          ],
+          "merchantsExclude": [
+            "PTPTN",
+            "SSPN",
+            "JomPAY",
+            "FPX"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankislam.com/wp-content/uploads/PDS-Debit-BI-Effective-16-July-2025.pdf#page=6",
+          "lastVerified": "2026-12-03",
+          "notes": "Debit product disclosure confirms earn rate and PTPTN-only redemption value."
+        },
+        {
+          "url": "https://www.bankislam.com/wp-content/uploads/TC-BANK-ISLAM-VISA-PTPTN-DEBIT-CARD-i.pdf#page=2",
+          "lastVerified": "2026-12-03",
+          "notes": "Clauses 2.2 and 2.3 confirm eligible spending, exclusions, and automatic PTPTN redemption blocks."
+        },
+        {
+          "url": "https://www.bankislam.com/wp-content/uploads/FREQUENTLY-ASKED-QUESTIONS-FOR-BANK-ISLAM-VISA-PTPTN-DEBIT-CARD-i-.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Issuer FAQ confirms the debit variant, reward and non-cash restrictions."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "gx-card",
       "cardName": "GX Card",
       "issuer": "GXBank",
@@ -1949,9 +4247,9 @@
       "currency": "MYR",
       "colorHex": "#4B22F4",
       "cycle": "CALENDAR",
-      "minMonthlySpend": 0.0,
-      "maxMonthlyCashbackCap": 0.0,
-      "fxFeePercent": 0.0,
+      "minMonthlySpend": 0,
+      "maxMonthlyCashbackCap": 0,
+      "fxFeePercent": 0,
       "searchAliases": [
         "gx",
         "gxbank",
@@ -1963,9 +4261,9 @@
         {
           "categoryKey": "OVERSEAS",
           "categoryName": "Overseas In-Store (1%)",
-          "ratePercent": 1.0,
+          "ratePercent": 1,
           "rewardUnit": "CASHBACK",
-          "monthlyCap": 0.0,
+          "monthlyCap": 0,
           "matchAllRetail": true,
           "channels": {
             "contactlessOnly": false,
@@ -1975,11 +4273,28 @@
           },
           "mccInclude": [],
           "mccExclude": [
+            "1520",
+            "1711",
+            "1731",
+            "1740",
+            "1750",
+            "1761",
+            "1771",
+            "1799",
+            "2741",
+            "2842",
+            "4829",
             "6010",
             "6011",
+            "6012",
             "6050",
             "6051",
+            "6211",
+            "6300",
+            "6513",
+            "6540",
             "7995",
+            "8398",
             "9211",
             "9222",
             "9223",
@@ -1988,44 +4303,251 @@
             "9402",
             "9405"
           ],
-          "validUntil": "2026-12-31"
-        },
-        {
-          "categoryKey": "RETAIL",
-          "categoryName": "Other eligible retail",
-          "ratePercent": 0.1,
-          "rewardUnit": "CASHBACK",
-          "monthlyCap": 0.0,
-          "matchAllRetail": true,
-          "channels": {
-            "contactlessOnly": false,
-            "physicalPosOnly": false,
-            "onlineOnly": false,
-            "overseasOnly": false
-          },
-          "mccInclude": [],
-          "mccExclude": [
-            "6010",
-            "6011",
-            "6050",
-            "6051",
-            "7995",
-            "9211",
-            "9222",
-            "9223",
-            "9311",
-            "9399",
-            "9402",
-            "9405"
+          "validUntil": "2026-12-31",
+          "validFrom": "2025-08-26",
+          "minTxAmount": 1,
+          "merchantsExclude": [
+            "AirPay Malaysia",
+            "FassPay",
+            "Codashop",
+            "SSPN Prime",
+            "SSPN Plus"
           ]
         }
       ],
       "sources": [
         {
-          "url": "https://gxbank.my/debit-card",
-          "notes": "Unlimited 1% overseas in-store cashback with 0% FX markup (through 31 Dec 2026) + unlimited 0.1% local retail cashback.",
+          "url": "https://www.gxbank.my/debit-card",
+          "notes": "Issuer product page distinguishes local and overseas cashback and describes whole-sen rounding",
           "lastVerified": "2026-12-03",
           "contentHash": null
+        },
+        {
+          "url": "https://gxbank.my/docs/terms/GX%20Card%20Rewards%20Campaign%20TnC%20(ENG).pdf",
+          "notes": "27 October 2026 terms: campaign period, physical card eligibility, exclusions (MCC mappings in data are proxies) and rounding",
+          "lastVerified": "2026-12-03",
+          "contentHash": null
+        }
+      ],
+      "notes": "The 1% overseas cashback campaign requires the physical GX Card used for eligible in-store purchases. Cashback is rounded down to whole sen. The bank product page separately advertises 0.1% on eligible local spend; this is not modeled because v1 cannot restrict a retail rule to domestic transactions. The formal overseas campaign terms list further transaction exclusions (e.g. transfers, refunds and card fees) that v1 does not fully enforce."
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "rhb-mastercard-debit-rm12",
+      "cardName": "RHB Mastercard Debit Card (RM12)",
+      "issuer": "RHB Bank",
+      "issuerId": "rhb-my",
+      "cardType": "DEBIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "fxFeePercent": 1,
+      "notes": "Only the RM12 variant earns cashback; the RM8 variant does not. Cashback applies to eligible overseas purchases on active cards, not withdrawals, and is credited monthly. Cashback is gross; foreign-currency conversion fees are separate.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail purchases",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.rhbgroup.com/personal/cards/debit-cards/rhb-debit-card-mastercard/index.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Card identity and retail cashback"
+        },
+        {
+          "url": "https://www.rhbgroup.com/-/media/Files/personal/current-account/overview/TnC_Debit_Card_Conventional.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Clauses 7 and 9: conversion fee, cashback and withdrawal exclusions"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "rhb-premier-visa-infinite-debit",
+      "cardName": "RHB Premier Visa Infinite Debit Card",
+      "issuer": "RHB Bank",
+      "issuerId": "rhb-my",
+      "cardType": "DEBIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "fxFeePercent": 1,
+      "notes": "Cashback applies to eligible overseas purchases on active cards, not withdrawals, and is credited monthly. Cashback is gross; foreign-currency conversion fees are separate.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail purchases",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.rhbgroup.com/personal/cards/debit-cards/rhb-premier-visa-infinite-debit-card/index.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Card identity and retail cashback"
+        },
+        {
+          "url": "https://www.rhbgroup.com/-/media/Files/personal/current-account/overview/TnC_Debit_Card_Conventional.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Clauses 7 and 9: conversion fee, cashback and withdrawal exclusions"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "rhb-visa-debit-rm12",
+      "cardName": "RHB Visa Debit Card (RM12)",
+      "issuer": "RHB Bank",
+      "issuerId": "rhb-my",
+      "cardType": "DEBIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "fxFeePercent": 1,
+      "notes": "Only the RM12 variant earns cashback; the RM8 variant does not. Cashback applies to eligible overseas purchases on active cards, not withdrawals, and is credited monthly. Cashback is gross; foreign-currency conversion fees are separate.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail purchases",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.rhbgroup.com/personal/cards/debit-cards/rhb-debit-card-visa/index.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Card identity and retail cashback"
+        },
+        {
+          "url": "https://www.rhbgroup.com/-/media/Files/personal/current-account/overview/TnC_Debit_Card_Conventional.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Clauses 7 and 9: conversion fee, cashback and withdrawal exclusions"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "rhb-mastercard-debit-i-rm12",
+      "cardName": "RHB Mastercard Debit Card-i (RM12)",
+      "issuer": "RHB Islamic Bank",
+      "issuerId": "rhbi-my",
+      "cardType": "DEBIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "fxFeePercent": 1,
+      "notes": "Only the RM12 variant earns cashback; the RM8 variant does not. Cashback applies to eligible overseas purchases on active cards, not withdrawals, and is credited monthly. Cashback is gross; foreign-currency conversion fees are separate.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail purchases",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.rhbgroup.com/islamic/cards/debit-cards/rhb-debit-card-mastercard-i/index.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Card identity and retail cashback"
+        },
+        {
+          "url": "https://www.rhbgroup.com/-/media/Microsites/mcv/files/TnC_Debit_Character_Debit_Card_i.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Clauses 7 and 9: conversion fee, cashback and withdrawal exclusions"
+        },
+        {
+          "url": "https://www.rhbgroup.com/-/media/Microsites/overview_premier/files/TnC_Debit_Character_Debit_Card_i.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Terms effective 7 December 2026 retain the 0.5% RM12 cashback"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "rhb-visa-debit-i-rm12",
+      "cardName": "RHB Visa Debit Card-i (RM12)",
+      "issuer": "RHB Islamic Bank",
+      "issuerId": "rhbi-my",
+      "cardType": "DEBIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "fxFeePercent": 1,
+      "notes": "Only the RM12 variant earns cashback; the RM8 variant does not. Cashback applies to eligible overseas purchases on active cards, not withdrawals, and is credited monthly. Cashback is gross; foreign-currency conversion fees are separate.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail purchases",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.rhbgroup.com/islamic/cards/debit-cards/rhb-debit-card-visa-i/index.html",
+          "lastVerified": "2026-12-03",
+          "notes": "Card identity and retail cashback"
+        },
+        {
+          "url": "https://www.rhbgroup.com/-/media/Microsites/mcv/files/TnC_Debit_Character_Debit_Card_i.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Clauses 7 and 9: conversion fee, cashback and withdrawal exclusions"
+        },
+        {
+          "url": "https://www.rhbgroup.com/-/media/Microsites/overview_premier/files/TnC_Debit_Character_Debit_Card_i.pdf",
+          "lastVerified": "2026-12-03",
+          "notes": "Terms effective 7 December 2026 retain the 0.5% RM12 cashback"
         }
       ]
     },
@@ -2041,9 +4563,9 @@
       "currency": "MYR",
       "colorHex": "#1A3BFF",
       "cycle": "CALENDAR",
-      "minMonthlySpend": 0.0,
-      "maxMonthlyCashbackCap": 0.0,
-      "fxFeePercent": 0.0,
+      "minMonthlySpend": 0,
+      "maxMonthlyCashbackCap": 0,
+      "fxFeePercent": 0,
       "searchAliases": [
         "ryt",
         "rytbank",
@@ -2057,7 +4579,7 @@
           "categoryName": "Overseas In-Store (1.2%)",
           "ratePercent": 1.2,
           "rewardUnit": "CASHBACK",
-          "monthlyCap": 0.0,
+          "monthlyCap": 0,
           "matchAllRetail": true,
           "channels": {
             "contactlessOnly": false,
@@ -2067,19 +4589,30 @@
           },
           "mccInclude": [],
           "mccExclude": [
+            "4829",
             "6010",
             "6011",
-            "6050",
+            "6012",
             "6051",
+            "6211",
+            "6300",
+            "6540",
+            "7800",
+            "7801",
             "7995",
+            "8398",
             "9211",
             "9222",
             "9223",
             "9311",
             "9399",
             "9402",
-            "9405"
-          ]
+            "9405",
+            "9406"
+          ],
+          "minTxAmount": 0.84,
+          "validFrom": "2025-08-18",
+          "validUntil": "2026-12-31"
         }
       ],
       "sources": [
@@ -2088,8 +4621,21 @@
           "notes": "Unlimited 1.2% cashback on eligible overseas in-store spend.",
           "lastVerified": "2026-12-03",
           "contentHash": null
+        },
+        {
+          "url": "https://www.rytbank.my/foreign-cashback-campaign-terms-and-conditions",
+          "notes": "Official campaign dates, physical card eligibility and cashback crediting",
+          "lastVerified": "2026-12-03",
+          "contentHash": null
+        },
+        {
+          "url": "https://assets.rytbank.my/reward/document/reward-document-mcc-exclusion-list.pdf",
+          "notes": "Exact excluded merchant category codes linked by the foreign cashback campaign",
+          "lastVerified": "2026-12-03",
+          "contentHash": null
         }
-      ]
+      ],
+      "notes": "The 1.2% campaign requires the physical Ryt Card presented at an overseas merchant. Online or telephone orders, virtual-card payments, wallet top-ups, quasi-cash and other ineligible transactions do not qualify. Cashback is rounded down to whole sen upon settlement; rate calculations under v1 are estimates."
     },
     {
       "$schema": "../schema/v1/card.schema.json",
