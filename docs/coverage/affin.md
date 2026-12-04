@@ -51,3 +51,8 @@ The [issuer's enquiry form](https://www.affinalways.com/en/credit-card-enquiry-f
 | AFFIN Merchantrade Prepaid Card | [Product page](https://www.affinalways.com/en/affin-merchantrade-prepaid-card) |
 
 [Issuer Visa Debit terms, definition of Card and section 2](https://www.affinalways.com/storage/AffinAlways%20Collaterals/Personal%20Collaterals/Cards%20Conventional/TnC/Debit-Visa-Card-TnC-ENG.pdf) identify the named Visa variants. A named card in network terms may be serviced without active public applications.
+
+## Schema v1 data conversion: first batch
+
+- Added conventional and Islamic DUO Mastercard Rewards and UiTM Mastercard records. The [DUO issuer FAQ](https://www.affinalways.com/storage/AffinAlways%20Collaterals/Personal%20Collaterals/Cards%20Conventional/FAQ/AFFINDUO-FAQ-ENG.pdf) supplies the exact three qualifying MCC groups. The November 2026 credit agreements supply UiTM weekday/weekend rates and standard exclusions. AFFIN’s points redemption reference is not cash.
+- Deferred DUO Visa and DUO+ Visa because their previous-balance bands alter payout caps, and DUO+ Visa additionally has a RM250 contactless transaction maximum and anti-splitting terms. BHPetrol needs brand/previous-balance handling. For products whose “overseas” tier is defined by non-MYR transaction currency, the generic overseas flag alone is insufficient. BORNEO network identity and remaining product-specific rules need their own checks. No reward placeholders for AURA/Basic.

@@ -6,7 +6,6 @@
 
 [![Validate and Build Catalog](https://github.com/wbtan7/malaysia-card-rewards/actions/workflows/validate-and-build.yml/badge.svg)](https://github.com/wbtan7/malaysia-card-rewards/actions/workflows/validate-and-build.yml)
 [![Weekly T&C Watcher](https://github.com/wbtan7/malaysia-card-rewards/actions/workflows/tnc-watcher.yml/badge.svg)](https://github.com/wbtan7/malaysia-card-rewards/actions/workflows/tnc-watcher.yml)
-![Cards Tracked](https://img.shields.io/badge/cards-15%20verified-00A86B?style=flat)
 ![Schema](https://img.shields.io/badge/JSON%20Schema-v1.0.0%20(Draft%202020--12)-blue?style=flat)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -59,9 +58,11 @@ curl -s https://raw.githubusercontent.com/wbtan7/malaysia-card-rewards/main/dist
 
 ---
 
-## 🃏 Covered Cards (`15` Verified)
+## 🃏 Selected Card Examples
 
-### 💳 Credit Cards (`11`)
+This table is not the full catalog. For the current list and rule details, use [`dist/catalog.json`](dist/catalog.json).
+
+### 💳 Credit Cards
 | Issuer | Card | Network | Cycle | Highlight |
 | :--- | :--- | :---: | :---: | :--- |
 | **UOB** | [UOB One Platinum](cards/uob-one-platinum.json) | Visa | Statement | 10% Petrol / Dining / Groceries / Grab (RM15 cap each, RM1.5k min) |
@@ -76,7 +77,7 @@ curl -s https://raw.githubusercontent.com/wbtan7/malaysia-card-rewards/main/dist
 | **Alliance Bank** | [Alliance Bank Virtual Credit Card](cards/alliance-bank-virtual-credit-card.json) | Visa | Statement | 8x TBP E-Wallet & Online (up to RM3k/cycle each), 3x Dining/Overseas |
 | **Bank Muamalat** | [Bank Muamalat Eon Visa Infinite-i](cards/bank-muamalat-eon-visa-infinite-i.json) | Visa | Statement | 5% Contactless (RM50 cap) + 1% Uncapped Overseas POS |
 
-### ✈️ Travel Debit & Prepaid Cards (`4`)
+### ✈️ Travel Debit & Prepaid Cards
 | Issuer | Card | Type | FX Fee | Highlight |
 | :--- | :--- | :---: | :---: | :--- |
 | **Touch 'n Go** | [TNG eWallet Visa Travel Card](cards/tng-ewallet-visa-travel-card.json) | Prepaid | `0%` | Overseas POS 0.5% (RM2+) / 1.5% (RM150+) / 3% (RM300+) + Wed 1% Online |
@@ -97,6 +98,10 @@ python3 scripts/check_tnc_updates.py
 ```
 
 ---
+
+## 🔍 Issuer and Card Coverage
+
+Run `python3 scripts/audit_coverage.py --due --limit 6` to plan the next evidence review. Use the [coverage audit runbook](docs/coverage/audit-runbook.md) or the [`$malaysia-card-coverage` Codex skill](.agents/skills/malaysia-card-coverage/SKILL.md) to review official issuer listings and terms. The existing T&C watcher remains separate.
 
 ## 🤝 Contributing
 
