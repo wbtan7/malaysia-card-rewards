@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "pib-visa-gold-i",
+  "cardName": "Public Islamic Bank Visa Gold Credit Card-i",
+  "issuer": "Public Islamic Bank",
+  "issuerId": "pibb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "rules": [
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Eligible online",
+      "rewardUnit": "CASHBACK",
+      "ratePercent": 1,
+      "mccExclude": [
+        "5541",
+        "5542",
+        "5172",
+        "5960",
+        "6300",
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9399",
+        "9311",
+        "9402",
+        "9405",
+        "8398",
+        "7995",
+        "9754",
+        "7273",
+        "5921",
+        "5813",
+        "7800",
+        "7801",
+        "7802"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      }
+    }
+  ],
+  "maxMonthlyCashbackCap": 10,
+  "notes": "Applies only to qualifying posted retail purchases. Exclude recurring and direct debit, cash advances, balance transfers, Flexipay instalments, PB Easy Cash, UTAR and TARC-campus transactions, Public Bank internet/mobile banking payments, and ATM payments. Some exclusions require transaction information outside v1. Cashback cap combines principal and supplementary accounts each statement cycle. The dining donation is not a cardholder reward.",
+  "sources": [
+    {
+      "url": "https://www.pbebank.com/en/cards/our-cards/public-islamic-bank-visa-gold-credit-card-i/",
+      "lastVerified": "2026-12-03",
+      "notes": "Current issuer cashback rate, eligible spend categories and shared cap."
+    },
+    {
+      "url": "https://www.pbebank.com/media/dp1jw3xj/exclusion-list-for-card-rewards-pibb.pdf",
+      "lastVerified": "2026-12-03",
+      "notes": "Public Islamic Bank card reward exclusions."
+    },
+    {
+      "url": "https://www.pbebank.com/media/gmkfrx0f/pds-pib-credit-card-en.pdf",
+      "lastVerified": "2026-12-03",
+      "notes": "Current Public Islamic Bank product disclosure."
+    }
+  ]
+}

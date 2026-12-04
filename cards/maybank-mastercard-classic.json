@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.0.0",
+  "id": "maybank-mastercard-classic",
+  "cardName": "Maybank Mastercard Classic",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "TreatsPoints comparison value uses Maybank’s standard reference of 500 points = RM1; actual partner redemption may differ. This is not cashback. Apply only to eligible posted retail. MyCDD, JomPAY, FPX, e-wallet reloads, excluded Maybank financing transactions, fees, refunds and disputed transactions do not qualify; the category-code filters cannot identify all such transactions.",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Eligible retail (1 TreatsPoint/RM)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002
+      },
+      "matchAllRetail": true,
+      "mccExclude": [
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_mastercard_classic.page",
+      "notes": "Issuer page confirming the specific card and earn rate.",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/MasterVisa-TP_tnc.pdf",
+      "notes": "Issuer rewards terms governing eligible spend, exclusions and posting.",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+      "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
+      "lastVerified": "2026-12-03"
+    }
+  ]
+}
