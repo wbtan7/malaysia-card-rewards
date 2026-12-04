@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-04T03:07:46Z",
-  "cardCount": 55,
+  "generatedAt": "2026-12-04T03:08:09Z",
+  "cardCount": 60,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -1002,6 +1002,46 @@
     {
       "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
+      "id": "bank-muamalat-amanahraya-visa-platinum-i",
+      "cardName": "Bank Muamalat AmanahRaya Visa Platinum-i",
+      "issuer": "Bank Muamalat",
+      "issuerId": "bmmb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Issuer product-page rates for eligible retail only. Cashback limited to RM30 per month.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "monthlyCap": 30
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.muamalat.com.my/card/personal/credit-card-i/muamalat-amanahraya-visa-platinum-i/",
+          "notes": "Issuer card-specific reward rates and caps.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.muamalat.com.my/downloads/documents/PDS_Credit_Card_ENG.pdf",
+          "notes": "General Credit Card-i product disclosure sheet.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.muamalat.com.my/downloads/documents/Credit-Card-Cardholde-Agreement-Tawarruq.pdf",
+          "notes": "General Credit Card-i cardholder agreement.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
       "id": "bank-muamalat-eon-visa-infinite-i",
       "cardName": "Bank Muamalat Eon Visa Infinite-i",
       "issuer": "Bank Muamalat",
@@ -1084,6 +1124,250 @@
           "notes": "5% contactless cashback capped RM50/month, plus uncapped 1% overseas face-to-face retail.",
           "lastVerified": "2026-11-07",
           "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bank-muamalat-pos-malaysia-visa-infinite-i",
+      "cardName": "Bank Muamalat Pos Malaysia Visa Infinite-i",
+      "issuer": "Bank Muamalat",
+      "issuerId": "bmmb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Issuer product-page rates for eligible retail only. POS Malaysia bonus requires payment at a Pos Malaysia terminal counter. Merchant name plus in-person channel is a proxy; do not treat online or third-party agents as eligible.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible overseas face-to-face retail",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          }
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Pos Malaysia terminal counters",
+          "ratePercent": 8,
+          "rewardUnit": "CASHBACK",
+          "merchantsInclude": [
+            "Pos Malaysia"
+          ],
+          "channels": {
+            "physicalPosOnly": true
+          },
+          "monthlyCap": 100
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.muamalat.com.my/card/personal/credit-card-i/pos-malaysia-visa-infinite-i/",
+          "notes": "Issuer card-specific reward rates and caps.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.muamalat.com.my/downloads/documents/PDS_Credit_Card_ENG.pdf",
+          "notes": "General Credit Card-i product disclosure sheet.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.muamalat.com.my/downloads/documents/Credit-Card-Cardholde-Agreement-Tawarruq.pdf",
+          "notes": "General Credit Card-i cardholder agreement.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bank-muamalat-pos-malaysia-visa-platinum-i",
+      "cardName": "Bank Muamalat Pos Malaysia Visa Platinum-i",
+      "issuer": "Bank Muamalat",
+      "issuerId": "bmmb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Issuer product-page rates for eligible retail only. POS Malaysia bonus requires payment at a Pos Malaysia terminal counter. Merchant name plus in-person channel is a proxy; do not treat online or third-party agents as eligible.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible overseas face-to-face retail",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          }
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Pos Malaysia terminal counters",
+          "ratePercent": 8,
+          "rewardUnit": "CASHBACK",
+          "merchantsInclude": [
+            "Pos Malaysia"
+          ],
+          "channels": {
+            "physicalPosOnly": true
+          },
+          "monthlyCap": 100
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.muamalat.com.my/card/personal/credit-card-i/pos-malaysia-visa-platinum-i/",
+          "notes": "Issuer card-specific reward rates and caps.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.muamalat.com.my/downloads/documents/PDS_Credit_Card_ENG.pdf",
+          "notes": "General Credit Card-i product disclosure sheet.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.muamalat.com.my/downloads/documents/Credit-Card-Cardholde-Agreement-Tawarruq.pdf",
+          "notes": "General Credit Card-i cardholder agreement.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bank-muamalat-visa-infinite-i",
+      "cardName": "Bank Muamalat Visa Infinite-i",
+      "issuer": "Bank Muamalat",
+      "issuerId": "bmmb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Issuer product-page rates for eligible retail only. Online and contactless caps are listed separately; overseas benefit is face-to-face.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible overseas face-to-face retail",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          }
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Eligible e-commerce",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "monthlyCap": 100
+        },
+        {
+          "categoryKey": "CONTACTLESS",
+          "categoryName": "Eligible contactless retail",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": true,
+            "physicalPosOnly": true
+          },
+          "monthlyCap": 50
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.muamalat.com.my/card/personal/credit-card-i/bank-muamalat-visa-infinite-i/",
+          "notes": "Issuer card-specific reward rates and caps.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.muamalat.com.my/downloads/documents/PDS_Credit_Card_ENG.pdf",
+          "notes": "General Credit Card-i product disclosure sheet.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.muamalat.com.my/downloads/documents/Credit-Card-Cardholde-Agreement-Tawarruq.pdf",
+          "notes": "General Credit Card-i cardholder agreement.",
+          "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.0.0",
+      "id": "bank-muamalat-visa-platinum-i",
+      "cardName": "Bank Muamalat Visa Platinum-i",
+      "issuer": "Bank Muamalat",
+      "issuerId": "bmmb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Issuer product-page rates for eligible retail only. Online and contactless caps are listed separately; overseas benefit is face-to-face.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Eligible overseas face-to-face retail",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          }
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Eligible e-commerce",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "monthlyCap": 50
+        },
+        {
+          "categoryKey": "CONTACTLESS",
+          "categoryName": "Eligible contactless retail",
+          "ratePercent": 0.3,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": true,
+            "physicalPosOnly": true
+          },
+          "monthlyCap": 50
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.muamalat.com.my/card/personal/credit-card-i/bank-muamalat-visa-platinum-i/",
+          "notes": "Issuer card-specific reward rates and caps.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.muamalat.com.my/downloads/documents/PDS_Credit_Card_ENG.pdf",
+          "notes": "General Credit Card-i product disclosure sheet.",
+          "lastVerified": "2026-12-03"
+        },
+        {
+          "url": "https://www.muamalat.com.my/downloads/documents/Credit-Card-Cardholde-Agreement-Tawarruq.pdf",
+          "notes": "General Credit Card-i cardholder agreement.",
+          "lastVerified": "2026-12-03"
         }
       ]
     },
