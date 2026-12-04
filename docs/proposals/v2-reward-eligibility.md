@@ -1,6 +1,6 @@
 # Proposal: executable reward eligibility and caps (schema v2)
 
-Status: proposed, not supported by the v1 catalog. Scope: [roadmap #31](https://github.com/wbtan7/malaysia-card-rewards/issues/31) and drafts [UOB #40](https://github.com/wbtan7/malaysia-card-rewards/pull/40), [HSBC #46](https://github.com/wbtan7/malaysia-card-rewards/pull/46), [Al Rajhi #51](https://github.com/wbtan7/malaysia-card-rewards/pull/51), and [Mutual Gold #58](https://github.com/wbtan7/malaysia-card-rewards/pull/58). This proposal deliberately does not publish estimated rewards for those cards.
+Status: Phase 1 reference implementation is available as the [opt-in v1.1 preview](../reward-program-v1.1.md); the original proposal below calls it v2. It is not supported by the v1.0 catalog. Scope: [roadmap #31](https://github.com/wbtan7/malaysia-card-rewards/issues/31) and drafts [UOB #40](https://github.com/wbtan7/malaysia-card-rewards/pull/40), [HSBC #46](https://github.com/wbtan7/malaysia-card-rewards/pull/46), [Al Rajhi #51](https://github.com/wbtan7/malaysia-card-rewards/pull/51), and [Mutual Gold #58](https://github.com/wbtan7/malaysia-card-rewards/pull/58). This proposal deliberately does not publish estimated rewards for those cards.
 
 ## Decision
 

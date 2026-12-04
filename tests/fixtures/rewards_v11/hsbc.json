@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.1.0",
+  "kind": "REWARD_PROGRAM",
+  "cardId": "example-hsbc-travelone",
+  "availability": "PUBLIC",
+  "rewardGroups": [
+    {
+      "id": "base",
+      "unit": "POINT",
+      "evaluation": "FIRST_MATCH",
+      "rules": [
+        {
+          "id": "base",
+          "match": {},
+          "award": {
+            "units": 1,
+            "perSpendSen": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "bonus",
+      "unit": "POINT",
+      "evaluation": "FIRST_MATCH",
+      "rules": [
+        {
+          "id": "fx",
+          "match": {
+            "originalCurrencyNotIn": [
+              "MYR"
+            ]
+          },
+          "award": {
+            "units": 7,
+            "perSpendSen": 100
+          },
+          "cap": {
+            "key": "fx-bonus",
+            "basis": "REWARD",
+            "limit": 20000,
+            "unit": "POINT",
+            "period": "CALENDAR_MONTH",
+            "dateBasis": "POSTING",
+            "scope": "ACCOUNT"
+          }
+        },
+        {
+          "id": "local-dining",
+          "match": {
+            "originalCurrencyIn": [
+              "MYR"
+            ],
+            "merchantCountryIn": [
+              "MY"
+            ],
+            "mccIn": [
+              5812
+            ]
+          },
+          "award": {
+            "units": 4,
+            "perSpendSen": 100
+          },
+          "cap": {
+            "key": "local-dining",
+            "basis": "REWARD",
+            "limit": 10000,
+            "unit": "POINT",
+            "period": "CALENDAR_MONTH",
+            "dateBasis": "POSTING",
+            "scope": "ACCOUNT"
+          }
+        }
+      ]
+    }
+  ]
+}
