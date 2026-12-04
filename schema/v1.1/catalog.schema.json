@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/wbtan7/malaysia-card-rewards/main/schema/v1.1/catalog.schema.json",
+  "title": "Malaysia Card Rewards — Compiled Reward Program Catalog (v1.1.0)",
+  "description": "Compiled bundle of opt-in v1.1 REWARD_PROGRAM entries. Consumers MUST verify both schemaVersion === '1.1.0' and kind === 'REWARD_PROGRAM_CATALOG' before parsing.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "kind",
+    "generatedAt",
+    "programCount",
+    "programs"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "const": "1.1.0"
+    },
+    "kind": {
+      "const": "REWARD_PROGRAM_CATALOG"
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "programCount": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "programs": {
+      "type": "array",
+      "items": {
+        "$ref": "reward-program.schema.json"
+      }
+    }
+  }
+}
