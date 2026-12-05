@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "ocbc-world-mastercard",
+  "cardName": "OCBC World Mastercard",
+  "issuer": "OCBC Bank (Malaysia)",
+  "issuerId": "ocbc-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "colorHex": "#E30613",
+  "cycle": "STATEMENT",
+  "minMonthlySpend": 0,
+  "maxMonthlyCashbackCap": 0,
+  "searchAliases": [
+    "ocbc",
+    "ocbc world",
+    "world mastercard",
+    "cashback"
+  ],
+  "notes": "Unlimited 1.0% cashback on eligible overseas foreign-currency retail spend and 0.5% on eligible local MYR retail spend. Excludes transactions in the UK, EU, and EEA (including online/e-commerce tagged to those countries), JomPAY, FPX, DuitNow QR, charity, government payments, EPP, balance transfers, and cash advances. Schema v1 uses overseasOnly as a geographic proxy for non-MYR foreign-currency spend.",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas Retail (1.0% Unlimited)",
+      "ratePercent": 1,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": true
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local Retail (0.5% Unlimited)",
+      "ratePercent": 0.5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ocbc.com.my/personal-banking/cards/world-mastercard",
+      "notes": "Official product page and FAQ: 1.0% unlimited cashback on overseas foreign-currency spend, 0.5% unlimited cashback on local MYR spend, and non-retail / UK-EU-EEA exclusions.",
+      "lastVerified": "2026-12-05",
+      "contentHash": null
+    }
+  ]
+}
