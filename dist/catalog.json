@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-04T07:47:07Z",
-  "cardCount": 87,
+  "generatedAt": "2026-12-05T07:17:46Z",
+  "cardCount": 90,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -5674,6 +5674,303 @@
           "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
           "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
           "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ocbc-90n-visa",
+      "cardName": "OCBC 90°N Visa Card",
+      "issuer": "OCBC Bank (Malaysia)",
+      "issuerId": "ocbc-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "colorHex": "#1C2B4A",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 0,
+      "maxMonthlyCashbackCap": 0,
+      "searchAliases": [
+        "ocbc",
+        "ocbc 90n",
+        "90 degrees north",
+        "travel$",
+        "travel"
+      ],
+      "notes": "Earns unlimited 5 Travel$ per RM1 on eligible overseas or foreign-currency online retail spend and 1 Travel$ per RM1 on eligible local MYR retail spend (rounded down to nearest whole RM per transaction). Valued at OCBC's official cash credit benchmark of 500 Travel$ = RM1.00 (RM0.002/Travel$; minimum RM10 redemption); airline mile redemptions may yield different value. Excludes UK/EU/EEA transactions, JomPAY, FPX, DuitNow QR, charity, government payments, EPP, balance transfers, and cash advances. Travel$ earned from 8 Dec 2026 expire after 3 years.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas & Foreign-Currency Retail (5x Travel$)",
+          "ratePercent": 1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Travel$",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "monthlyCap": 0,
+          "minTxAmount": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local Retail (1x Travel$)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Travel$",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "monthlyCap": 0,
+          "minTxAmount": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ocbc.com.my/personal-banking/cards/ocbc-90-degrees-north-travel-card",
+          "notes": "Official product page and FAQ: 5 Travel$/RM1 overseas/foreign-currency retail, 1 Travel$/RM1 local retail, whole-RM rounding, and UK/EU/EEA & non-retail exclusions.",
+          "lastVerified": "2026-12-05",
+          "contentHash": null
+        },
+        {
+          "url": "https://www.ocbc.com.my/iwov-resources/my/ocbc/personal/pdf/notices/Important-notice-Revision-to-the-OCBC-90N-Visa-Card-Terms-and-Conditions.pdf",
+          "notes": "November 2026 official revision notice confirming 500 Travel$ = RM1.00 cash credit redemption benchmark and 3-year Travel$ validity from 8 Dec 2026.",
+          "lastVerified": "2026-12-05",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ocbc-premier-voyage-mastercard",
+      "cardName": "OCBC Premier Voyage Mastercard",
+      "issuer": "OCBC Bank (Malaysia)",
+      "issuerId": "ocbc-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "colorHex": "#222222",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 0,
+      "maxMonthlyCashbackCap": 0,
+      "fxFeePercent": 0,
+      "searchAliases": [
+        "ocbc",
+        "premier voyage",
+        "voyage miles",
+        "metal",
+        "travel"
+      ],
+      "notes": "OCBC Premier Banking / Premier Private Client card with 0% foreign currency markup. Earns unlimited 1 Voyage Mile per RM3 overseas spend and 1 Voyage Mile per RM5 local spend (miles do not expire). Reference valuation uses OCBC's published 3,000 Voyage Miles = 1,000 KrisFlyer miles conversion at the catalog's illustrative RM0.02/KrisFlyer mile benchmark (RM0.006667/Voyage Mile; not cashback). Consumers must screen non-retail transactions (cash advance, balance transfer, government, charity, JomPAY/FPX/DuitNow QR) and whole-block rounding.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas Spend (1 Voyage Mile / RM3)",
+          "ratePercent": 0.2222,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "Voyage Miles",
+            "pointsPerMyr": 0.3333333333333333,
+            "assumedMyrPerPoint": 0.006666666666666667
+          },
+          "monthlyCap": 0,
+          "minTxAmount": 3,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local Spend (1 Voyage Mile / RM5)",
+          "ratePercent": 0.1333,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "Voyage Miles",
+            "pointsPerMyr": 0.2,
+            "assumedMyrPerPoint": 0.006666666666666667
+          },
+          "monthlyCap": 0,
+          "minTxAmount": 5,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ocbc.com.my/personal-banking/premier-banking/grow-your-wealth/cards/premier-voyage-mastercard",
+          "notes": "Official product page: 1 Voyage Mile per RM3 overseas / RM5 local, 0% FX markup, and 3,000 Voyage Miles = 1,000 KrisFlyer miles conversion.",
+          "lastVerified": "2026-12-05",
+          "contentHash": null
+        },
+        {
+          "url": "https://www.ocbc.com.my/iwov-resources/my/ocbc/premier/pdf/premier-voyage-3/tnc_master_card.pdf",
+          "notes": "Official OCBC Premier Voyage Mastercard Terms and Conditions.",
+          "lastVerified": "2026-12-05",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ocbc-world-mastercard",
+      "cardName": "OCBC World Mastercard",
+      "issuer": "OCBC Bank (Malaysia)",
+      "issuerId": "ocbc-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "colorHex": "#E30613",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 0,
+      "maxMonthlyCashbackCap": 0,
+      "searchAliases": [
+        "ocbc",
+        "ocbc world",
+        "world mastercard",
+        "cashback"
+      ],
+      "notes": "Unlimited 1.0% cashback on eligible overseas foreign-currency retail spend and 0.5% on eligible local MYR retail spend. Excludes transactions in the UK, EU, and EEA (including online/e-commerce tagged to those countries), JomPAY, FPX, DuitNow QR, charity, government payments, EPP, balance transfers, and cash advances. Schema v1 uses overseasOnly as a geographic proxy for non-MYR foreign-currency spend.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas Retail (1.0% Unlimited)",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local Retail (0.5% Unlimited)",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ocbc.com.my/personal-banking/cards/world-mastercard",
+          "notes": "Official product page and FAQ: 1.0% unlimited cashback on overseas foreign-currency spend, 0.5% unlimited cashback on local MYR spend, and non-retail / UK-EU-EEA exclusions.",
+          "lastVerified": "2026-12-05",
+          "contentHash": null
         }
       ]
     },
