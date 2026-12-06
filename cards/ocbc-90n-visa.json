@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "ocbc-90n-visa",
+  "cardName": "OCBC 90°N Visa Card",
+  "issuer": "OCBC Bank (Malaysia)",
+  "issuerId": "ocbc-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "colorHex": "#1C2B4A",
+  "cycle": "STATEMENT",
+  "minMonthlySpend": 0,
+  "maxMonthlyCashbackCap": 0,
+  "searchAliases": [
+    "ocbc",
+    "ocbc 90n",
+    "90 degrees north",
+    "travel$",
+    "travel"
+  ],
+  "notes": "Earns unlimited 5 Travel$ per RM1 on eligible overseas or foreign-currency online retail spend and 1 Travel$ per RM1 on eligible local MYR retail spend (rounded down to nearest whole RM per transaction). Valued at OCBC's official cash credit benchmark of 500 Travel$ = RM1.00 (RM0.002/Travel$; minimum RM10 redemption); airline mile redemptions may yield different value. Excludes UK/EU/EEA transactions, JomPAY, FPX, DuitNow QR, charity, government payments, EPP, balance transfers, and cash advances. Travel$ earned from 8 Dec 2026 expire after 3 years.",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas & Foreign-Currency Retail (5x Travel$)",
+      "ratePercent": 1,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Travel$",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.002
+      },
+      "monthlyCap": 0,
+      "minTxAmount": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": true
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local Retail (1x Travel$)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Travel$",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002
+      },
+      "monthlyCap": 0,
+      "minTxAmount": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ocbc.com.my/personal-banking/cards/ocbc-90-degrees-north-travel-card",
+      "notes": "Official product page and FAQ: 5 Travel$/RM1 overseas/foreign-currency retail, 1 Travel$/RM1 local retail, whole-RM rounding, and UK/EU/EEA & non-retail exclusions.",
+      "lastVerified": "2026-12-05",
+      "contentHash": null
+    },
+    {
+      "url": "https://www.ocbc.com.my/iwov-resources/my/ocbc/personal/pdf/notices/Important-notice-Revision-to-the-OCBC-90N-Visa-Card-Terms-and-Conditions.pdf",
+      "notes": "November 2026 official revision notice confirming 500 Travel$ = RM1.00 cash credit redemption benchmark and 3-year Travel$ validity from 8 Dec 2026.",
+      "lastVerified": "2026-12-05",
+      "contentHash": null
+    }
+  ]
+}
