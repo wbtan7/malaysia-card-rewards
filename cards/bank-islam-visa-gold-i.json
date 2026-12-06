@@ -1,0 +1,202 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "bank-islam-visa-gold-i",
+  "cardName": "Bank Islam Visa Gold Credit Card-i",
+  "issuer": "Bank Islam",
+  "issuerId": "bankislam-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Tiered cashback based on total monthly retail spend: Online, Auto-Billing, Grocery & Dining earn 1% (RM500\u2013RM999.99) or 3% (RM1,000+) capped at RM30/month; Local retail earns unlimited 0.1% (RM500+ spend). Overseas card-present Type 2 cashback is not applicable to Visa Gold.",
+  "rules": [
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Online, Auto-Billing, Grocery & Dining (Tier 2: RM1,000+ spend)",
+      "ratePercent": 3,
+      "rewardUnit": "CASHBACK",
+      "mccInclude": [
+        "5411",
+        "5422",
+        "5441",
+        "5451",
+        "5462",
+        "5499",
+        "5811",
+        "5812",
+        "5814",
+        "4814",
+        "4899",
+        "4900"
+      ],
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ],
+      "monthlyCap": 30,
+      "sharedCapGroup": "type1-bonus",
+      "minCycleSpend": 1000
+    },
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Online retail spend (Tier 2: RM1,000+ spend)",
+      "ratePercent": 3,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      },
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ],
+      "monthlyCap": 30,
+      "sharedCapGroup": "type1-bonus",
+      "minCycleSpend": 1000
+    },
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Online, Auto-Billing, Grocery & Dining (Tier 1: RM500\u2013RM999.99)",
+      "ratePercent": 1,
+      "rewardUnit": "CASHBACK",
+      "mccInclude": [
+        "5411",
+        "5422",
+        "5441",
+        "5451",
+        "5462",
+        "5499",
+        "5811",
+        "5812",
+        "5814",
+        "4814",
+        "4899",
+        "4900"
+      ],
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ],
+      "monthlyCap": 30,
+      "sharedCapGroup": "type1-bonus",
+      "minCycleSpend": 500
+    },
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Online retail spend (Tier 1: RM500\u2013RM999.99)",
+      "ratePercent": 1,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      },
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ],
+      "monthlyCap": 30,
+      "sharedCapGroup": "type1-bonus",
+      "minCycleSpend": 500
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other local retail (RM500+ spend)",
+      "ratePercent": 0.1,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ],
+      "minCycleSpend": 500
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.bankislam.com/bank-islam-visa-gold-mastercard-gold-credit-card-i/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Visa Gold Credit Card-i product page."
+    },
+    {
+      "url": "https://www.bankislam.com/wp-content/uploads/1.TERMS-AND-CONDITIONS-BANK-ISLAM-VISA-CREDIT-CARD-i-CASH-BACK-PROGRAM.pdf",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Visa Credit Card-i Cash Back Program T&C."
+    }
+  ]
+}

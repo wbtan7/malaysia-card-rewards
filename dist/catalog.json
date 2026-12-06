@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-06T06:05:58Z",
-  "cardCount": 95,
+  "generatedAt": "2026-12-06T06:11:16Z",
+  "cardCount": 109,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -1270,6 +1270,1612 @@
           "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
           "notes": "November 2026 redemption catalogue, MNY50: RM50 credit for 32,000 points.",
           "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-islam-mastercard-gold-i",
+      "cardName": "Bank Islam Mastercard Gold Credit Card-i",
+      "issuer": "Bank Islam",
+      "issuerId": "bankislam-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns unlimited 1x TruPoint per RM1 on all eligible retail spend. Comparison value: 15,000 TruPoints = 1,000 Enrich Miles @ RM0.02/mile (RM0.001333/point).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "All eligible retail spend (1x TruPoint unlimited)",
+          "ratePercent": 0.1333,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankislam.com/bank-islam-visa-gold-mastercard-gold-credit-card-i/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Mastercard Gold Credit Card-i product page."
+        },
+        {
+          "url": "https://www.bankislam.com/wp-content/uploads/TCBITRUREWARDS.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official TruRewards T&C: 15,000 TruPoints = 1,000 Enrich Miles."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-islam-mastercard-inspire-i",
+      "cardName": "Bank Islam Mastercard Inspire Credit Card-i",
+      "issuer": "Bank Islam",
+      "issuerId": "bankislam-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Young-adult (age 21–35) lifetime annual-fee-waived card. Earns 2x TruPoints on airlines and online transactions, and unlimited 1x TruPoint per RM1 on all other retail spend. Comparison value: 15,000 TruPoints = 1,000 Enrich Miles @ RM0.02/mile (RM0.001333/point).",
+      "rules": [
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Airlines spend (2x TruPoints)",
+          "ratePercent": 0.2666,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "3000-3299",
+            "4511"
+          ],
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online transactions (2x TruPoints)",
+          "ratePercent": 0.2666,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other retail spend (1x TruPoint unlimited)",
+          "ratePercent": 0.1333,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankislam.com/bank-islam-mastercard-inspire-credit-card-i/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Mastercard Inspire Credit Card-i product page (2x airlines & online, 1x retail)."
+        },
+        {
+          "url": "https://www.bankislam.com/wp-content/uploads/TCBITRUREWARDS.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official TruRewards T&C: 15,000 TruPoints = 1,000 Enrich Miles."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-islam-mastercard-platinum-i",
+      "cardName": "Bank Islam Mastercard Platinum Credit Card-i",
+      "issuer": "Bank Islam",
+      "issuerId": "bankislam-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 2x TruPoints on contactless & petrol (min RM2,000 monthly spend, capped at 5,000 TruPoints/month), 1.5x TruPoints on overseas card-present spend (min RM2,000 monthly spend, capped at 5,000 TruPoints/month), and unlimited 1x TruPoint per RM1 on other retail. Comparison value: 15,000 TruPoints = 1,000 Enrich Miles @ RM0.02/mile (RM0.001333/point).",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Contactless & Petrol (2x TruPoints, RM2,000+ spend)",
+          "ratePercent": 0.2666,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 6.67,
+          "sharedCapGroup": "contactless-petrol",
+          "minCycleSpend": 2000
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Contactless retail (2x TruPoints, RM2,000+ spend)",
+          "ratePercent": 0.2666,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 6.67,
+          "sharedCapGroup": "contactless-petrol",
+          "minCycleSpend": 2000
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas card-present spend (1.5x TruPoints, RM2,000+ spend)",
+          "ratePercent": 0.1999,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 1.5,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 6.67,
+          "minCycleSpend": 2000
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other retail spend (1x TruPoint unlimited)",
+          "ratePercent": 0.1333,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankislam.com/bank-islam-visa-platinum-mastercard-platinum-credit-card-i/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Mastercard Platinum Credit Card-i product page."
+        },
+        {
+          "url": "https://www.bankislam.com/wp-content/uploads/TCBITRUREWARDS.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official TruRewards T&C: 15,000 TruPoints = 1,000 Enrich Miles."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-islam-mastercard-world-i",
+      "cardName": "Bank Islam Mastercard World Credit Card-i",
+      "issuer": "Bank Islam",
+      "issuerId": "bankislam-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 3x TruPoints on contactless & petrol (min RM4,000 monthly spend, capped at 8,000 TruPoints/month), 2x TruPoints on overseas offline spend (min RM4,000 monthly spend, capped at 8,000 TruPoints/month), and unlimited 1x TruPoint per RM1 on other retail spend. Comparison value uses official TruRewards T&C conversion of 15,000 TruPoints = 1,000 Enrich Miles at RM0.02/mile (RM0.001333/point).",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Contactless & Petrol (3x TruPoints, RM4,000+ spend)",
+          "ratePercent": 0.3999,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 10.67,
+          "sharedCapGroup": "contactless-petrol",
+          "minCycleSpend": 4000
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Contactless retail (3x TruPoints, RM4,000+ spend)",
+          "ratePercent": 0.3999,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 10.67,
+          "sharedCapGroup": "contactless-petrol",
+          "minCycleSpend": 4000
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas card-present spend (2x TruPoints, RM4,000+ spend)",
+          "ratePercent": 0.2666,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 10.67,
+          "minCycleSpend": 4000
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other retail spend (1x TruPoint unlimited)",
+          "ratePercent": 0.1333,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankislam.com/bank-islam-visa-infinite-mastercard-world-credit-card-i/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Mastercard World Credit Card-i product page."
+        },
+        {
+          "url": "https://www.bankislam.com/wp-content/uploads/TCBITRUREWARDS.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official TruRewards T&C: 15,000 TruPoints = 1,000 Enrich Miles."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-islam-mastercard-world-premier-wealth-i",
+      "cardName": "Bank Islam Mastercard World Premier Wealth Credit Card-i",
+      "issuer": "Bank Islam",
+      "issuerId": "bankislam-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "By invitation for qualified Premier Wealth members only (lifetime annual fee waiver). Earns 3x TruPoints on contactless & petrol (min RM4,000 monthly spend, capped at 8,000 TruPoints/month), 2x on overseas card-present spend (min RM4,000 monthly spend, capped at 8,000 TruPoints/month), and unlimited 1x TruPoint per RM1 on other retail. Comparison value: 15,000 TruPoints = 1,000 Enrich Miles @ RM0.02/mile (RM0.001333/point).",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Contactless & Petrol (3x TruPoints, RM4,000+ spend)",
+          "ratePercent": 0.3999,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 10.67,
+          "sharedCapGroup": "contactless-petrol",
+          "minCycleSpend": 4000
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Contactless retail (3x TruPoints, RM4,000+ spend)",
+          "ratePercent": 0.3999,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 10.67,
+          "sharedCapGroup": "contactless-petrol",
+          "minCycleSpend": 4000
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas card-present spend (2x TruPoints, RM4,000+ spend)",
+          "ratePercent": 0.2666,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 10.67,
+          "minCycleSpend": 4000
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other retail spend (1x TruPoint unlimited)",
+          "ratePercent": 0.1333,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TruPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001333
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankislam.com/bank-islam-mastercard-world-premier-wealth-credit-card-i/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Mastercard World Premier Wealth Credit Card-i product page."
+        },
+        {
+          "url": "https://www.bankislam.com/wp-content/uploads/TCBITRUREWARDS.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official TruRewards T&C: 15,000 TruPoints = 1,000 Enrich Miles."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-islam-visa-gold-i",
+      "cardName": "Bank Islam Visa Gold Credit Card-i",
+      "issuer": "Bank Islam",
+      "issuerId": "bankislam-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Tiered cashback based on total monthly retail spend: Online, Auto-Billing, Grocery & Dining earn 1% (RM500–RM999.99) or 3% (RM1,000+) capped at RM30/month; Local retail earns unlimited 0.1% (RM500+ spend). Overseas card-present Type 2 cashback is not applicable to Visa Gold.",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Online, Auto-Billing, Grocery & Dining (Tier 2: RM1,000+ spend)",
+          "ratePercent": 3,
+          "rewardUnit": "CASHBACK",
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499",
+            "5811",
+            "5812",
+            "5814",
+            "4814",
+            "4899",
+            "4900"
+          ],
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 1000
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online retail spend (Tier 2: RM1,000+ spend)",
+          "ratePercent": 3,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 1000
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Online, Auto-Billing, Grocery & Dining (Tier 1: RM500–RM999.99)",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499",
+            "5811",
+            "5812",
+            "5814",
+            "4814",
+            "4899",
+            "4900"
+          ],
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 500
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online retail spend (Tier 1: RM500–RM999.99)",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 500
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other local retail (RM500+ spend)",
+          "ratePercent": 0.1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "minCycleSpend": 500
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankislam.com/bank-islam-visa-gold-mastercard-gold-credit-card-i/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Visa Gold Credit Card-i product page."
+        },
+        {
+          "url": "https://www.bankislam.com/wp-content/uploads/1.TERMS-AND-CONDITIONS-BANK-ISLAM-VISA-CREDIT-CARD-i-CASH-BACK-PROGRAM.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Visa Credit Card-i Cash Back Program T&C."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-islam-visa-infinite-business-i",
+      "cardName": "Bank Islam Visa Infinite Business Credit Card-i",
+      "issuer": "Bank Islam",
+      "issuerId": "bankislam-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Business credit card-i with published cashback rates matching Visa Infinite-i: Online, Auto-Billing, Grocery & Dining earn 5% (RM1,000–RM1,999.99) or 8% (RM2,000+) capped at RM30/month; Overseas earns 1% (RM8,000+ spend) capped at RM100/month; Local retail earns unlimited 0.2% (RM500+ spend).",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Online, Auto-Billing, Grocery & Dining (Tier 2: RM2,000+ spend)",
+          "ratePercent": 8,
+          "rewardUnit": "CASHBACK",
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499",
+            "5811",
+            "5812",
+            "5814",
+            "4814",
+            "4899",
+            "4900"
+          ],
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 2000
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online retail spend (Tier 2: RM2,000+ spend)",
+          "ratePercent": 8,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 2000
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Online, Auto-Billing, Grocery & Dining (Tier 1: RM1,000–RM1,999.99)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499",
+            "5811",
+            "5812",
+            "5814",
+            "4814",
+            "4899",
+            "4900"
+          ],
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 1000
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online retail spend (Tier 1: RM1,000–RM1,999.99)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 1000
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (RM8,000+ spend)",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 100,
+          "minCycleSpend": 8000
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other local retail (RM500+ spend)",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "minCycleSpend": 500
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankislam.com/bank-islam-visa-infinite-business-credit-card-i/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Bank Islam Visa Infinite Business Credit Card-i product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-islam-visa-infinite-i",
+      "cardName": "Bank Islam Visa Infinite Credit Card-i",
+      "issuer": "Bank Islam",
+      "issuerId": "bankislam-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Tiered cashback based on total monthly retail spend: Online, Auto-Billing, Grocery & Dining earn 5% (RM1,000–RM1,999.99) or 8% (RM2,000+) capped at RM30/month; Overseas card-present earns 1% (RM8,000+ spend) capped at RM100/month; other local retail earns unlimited 0.2% (RM500+ spend). Shariah-prohibited MCCs excluded.",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Online, Auto-Billing, Grocery & Dining (Tier 2: RM2,000+ spend)",
+          "ratePercent": 8,
+          "rewardUnit": "CASHBACK",
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499",
+            "5811",
+            "5812",
+            "5814",
+            "4814",
+            "4899",
+            "4900"
+          ],
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 2000
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online retail spend (Tier 2: RM2,000+ spend)",
+          "ratePercent": 8,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 2000
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Online, Auto-Billing, Grocery & Dining (Tier 1: RM1,000–RM1,999.99)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499",
+            "5811",
+            "5812",
+            "5814",
+            "4814",
+            "4899",
+            "4900"
+          ],
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 1000
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online retail spend (Tier 1: RM1,000–RM1,999.99)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 1000
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas card-present retail (RM8,000+ spend)",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 100,
+          "minCycleSpend": 8000
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other local retail (RM500+ spend)",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "minCycleSpend": 500
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankislam.com/bank-islam-visa-infinite-mastercard-world-credit-card-i/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Visa Infinite Credit Card-i product page."
+        },
+        {
+          "url": "https://www.bankislam.com/wp-content/uploads/1.TERMS-AND-CONDITIONS-BANK-ISLAM-VISA-CREDIT-CARD-i-CASH-BACK-PROGRAM.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Visa Credit Card-i Cash Back Program T&C."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-islam-visa-platinum-i",
+      "cardName": "Bank Islam Visa Platinum Credit Card-i",
+      "issuer": "Bank Islam",
+      "issuerId": "bankislam-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Tiered cashback based on total monthly retail spend: Online, Auto-Billing, Grocery & Dining earn 3% (RM500–RM1,499.99) or 5% (RM1,500+) capped at RM30/month; Overseas card-present earns 1% (RM5,000+ spend) capped at RM100/month; Local retail earns unlimited 0.2% (RM500+ spend).",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Online, Auto-Billing, Grocery & Dining (Tier 2: RM1,500+ spend)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499",
+            "5811",
+            "5812",
+            "5814",
+            "4814",
+            "4899",
+            "4900"
+          ],
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 1500
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online retail spend (Tier 2: RM1,500+ spend)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 1500
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Online, Auto-Billing, Grocery & Dining (Tier 1: RM500–RM1,499.99)",
+          "ratePercent": 3,
+          "rewardUnit": "CASHBACK",
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499",
+            "5811",
+            "5812",
+            "5814",
+            "4814",
+            "4899",
+            "4900"
+          ],
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 500
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online retail spend (Tier 1: RM500–RM1,499.99)",
+          "ratePercent": 3,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 30,
+          "sharedCapGroup": "type1-bonus",
+          "minCycleSpend": 500
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas card-present retail (RM5,000+ spend)",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          },
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "monthlyCap": 100,
+          "minCycleSpend": 5000
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other local retail (RM500+ spend)",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "mccExclude": [
+            "5921",
+            "5973",
+            "7261",
+            "7273",
+            "7297",
+            "7995",
+            "9754",
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ],
+          "minCycleSpend": 500
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bankislam.com/bank-islam-visa-platinum-mastercard-platinum-credit-card-i/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Visa Platinum Credit Card-i product page."
+        },
+        {
+          "url": "https://www.bankislam.com/wp-content/uploads/1.TERMS-AND-CONDITIONS-BANK-ISLAM-VISA-CREDIT-CARD-i-CASH-BACK-PROGRAM.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Visa Credit Card-i Cash Back Program T&C."
         }
       ]
     },
@@ -7234,6 +8840,334 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "sc-beyond-priority-banking",
+      "cardName": "Standard Chartered Beyond Credit Card (Priority Banking)",
+      "issuer": "Standard Chartered Bank Malaysia",
+      "issuerId": "sc-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "Exclusively for Priority Banking clients with min AUM RM350,000. Earns 10x 360 Rewards Points per RM1 on overseas dining & shopping, 5x on other overseas spend, and 1x on local spend (no cap/expiry). Comparison value uses official Enrich partner conversion of 7,000 360 Rewards Points = 1,000 Enrich Points at RM0.02/mile (RM0.002857/point).",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Overseas dining & shopping (10x)",
+          "ratePercent": 2.857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "360° Rewards Points",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.002857
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814",
+            "5309",
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5699",
+            "5944",
+            "5948",
+            "5977"
+          ],
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4829",
+            "4899",
+            "4900",
+            "4784",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6051",
+            "6540",
+            "7995",
+            "8999",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ],
+          "channels": {
+            "overseasOnly": true
+          },
+          "currencyExclude": [
+            "MYR"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Other overseas foreign-currency retail (5x)",
+          "ratePercent": 1.4285,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "360° Rewards Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002857
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4829",
+            "4899",
+            "4900",
+            "4784",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6051",
+            "6540",
+            "7995",
+            "8999",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ],
+          "channels": {
+            "overseasOnly": true
+          },
+          "currencyExclude": [
+            "MYR"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local retail spend (1x)",
+          "ratePercent": 0.2857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "360° Rewards Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4829",
+            "4899",
+            "4900",
+            "4784",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6051",
+            "6540",
+            "7995",
+            "8999",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sc.com/my/credit-cards/beyond/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Beyond Priority Banking earn rates (10x/5x/1x) and AUM RM350,000 eligibility."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/standard-chartered-bank.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Enrich partner table: 7,000 SCB Rewards Points = 1,000 Enrich Points for Visa Infinite."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "sc-beyond-priority-private",
+      "cardName": "Standard Chartered Beyond Credit Card (Priority Private Metal)",
+      "issuer": "Standard Chartered Bank Malaysia",
+      "issuerId": "sc-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "Exclusively for Priority Private clients with min AUM RM3,000,000. Earns 15x 360 Rewards Points per RM1 on overseas dining & shopping, 10x on other overseas spend, and 1x on local spend (no cap/expiry). Comparison value uses official Enrich partner conversion of 7,000 360 Rewards Points = 1,000 Enrich Points at RM0.02/mile (RM0.002857/point).",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Overseas dining & shopping (15x)",
+          "ratePercent": 4.2855,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "360° Rewards Points",
+            "pointsPerMyr": 15,
+            "assumedMyrPerPoint": 0.002857
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814",
+            "5309",
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5699",
+            "5944",
+            "5948",
+            "5977"
+          ],
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4829",
+            "4899",
+            "4900",
+            "4784",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6051",
+            "6540",
+            "7995",
+            "8999",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ],
+          "channels": {
+            "overseasOnly": true
+          },
+          "currencyExclude": [
+            "MYR"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Other overseas foreign-currency retail (10x)",
+          "ratePercent": 2.857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "360° Rewards Points",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.002857
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4829",
+            "4899",
+            "4900",
+            "4784",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6051",
+            "6540",
+            "7995",
+            "8999",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ],
+          "channels": {
+            "overseasOnly": true
+          },
+          "currencyExclude": [
+            "MYR"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local retail spend (1x)",
+          "ratePercent": 0.2857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "360° Rewards Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4829",
+            "4899",
+            "4900",
+            "4784",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6051",
+            "6540",
+            "7995",
+            "8999",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sc.com/my/credit-cards/beyond/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Beyond Priority Private earn rates (15x/10x/1x) and AUM RM3,000,000 eligibility."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/standard-chartered-bank.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Enrich partner table: 7,000 SCB Rewards Points = 1,000 Enrich Points for Visa Infinite."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "sc-journey",
       "cardName": "Standard Chartered Journey Credit Card",
@@ -7388,6 +9322,172 @@
     {
       "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.1.0",
+      "id": "sc-platinum-mastercard-basic",
+      "cardName": "Standard Chartered Platinum Mastercard Basic",
+      "issuer": "Standard Chartered Bank Malaysia",
+      "issuerId": "sc-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Lifetime annual fee waived card earning 1x 360 Rewards Point per RM1 on all eligible retail spend. Comparison value uses official Enrich partner conversion for standard 360 Rewards cards (46,000 points = 1,000 Enrich Points at RM0.02/mile = RM0.000435/point).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "All eligible retail spend (1x)",
+          "ratePercent": 0.0435,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "360° Rewards Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.000435
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4829",
+            "4899",
+            "4900",
+            "4784",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6051",
+            "6540",
+            "7995",
+            "8999",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sc.com/my/credit-cards/platinum-basic-mastercard/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Platinum Mastercard Basic product page (1x 360 Rewards Point per RM1)."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/standard-chartered-bank.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Enrich partner table for other 360 Points cards."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "sc-priority-banking-visa-infinite",
+      "cardName": "Standard Chartered Priority Banking Visa Infinite",
+      "issuer": "Standard Chartered Bank Malaysia",
+      "issuerId": "sc-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "Legacy Priority Banking Visa Infinite (predecessor to Beyond Priority Banking). Earns 5x 360 Rewards Points per RM1 on overseas foreign-currency spend and 1x on local spend. Comparison value uses 7,000 360 Rewards Points = 1,000 Enrich Points at RM0.02/mile (RM0.002857/point).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas foreign-currency spend (5x)",
+          "ratePercent": 1.4285,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "360° Rewards Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002857
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4829",
+            "4899",
+            "4900",
+            "4784",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6051",
+            "6540",
+            "7995",
+            "8999",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ],
+          "channels": {
+            "overseasOnly": true
+          },
+          "currencyExclude": [
+            "MYR"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local retail spend (1x)",
+          "ratePercent": 0.2857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "360° Rewards Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4829",
+            "4899",
+            "4900",
+            "4784",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6051",
+            "6540",
+            "7995",
+            "8999",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sc.com/my/credit-cards/priority-banking-visa-infinite/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Priority Banking Visa Infinite product page (5x overseas, 1x local)."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/standard-chartered-bank.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Enrich partner table: 7,000 SCB Rewards Points = 1,000 Enrich Points for Visa Infinite."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
       "id": "sc-simply-cash",
       "cardName": "Standard Chartered Simply Cash Credit Card",
       "issuer": "Standard Chartered Bank Malaysia",
@@ -7496,6 +9596,191 @@
           "notes": "Official Standard Chartered Simply Cash product page: 15% cashback at RM2,500+ calendar month spend (RM20 Petrol cap + RM20 shared Selected Groceries & Dining cap; 0.5% capped at RM10 below RM2,500), eligible grocery merchant list, dining MCCs 5812/5814, and exclusions.",
           "lastVerified": "2026-12-05",
           "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "sc-visa-platinum",
+      "cardName": "Standard Chartered Visa Platinum Credit Card",
+      "issuer": "Standard Chartered Bank Malaysia",
+      "issuerId": "sc-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 8x 360 Rewards Points per RM1 on foreign-currency spend, 5x on dining and grocery spend, and 1x on other local spend. Additional 5,000 flat bonus points per billing cycle with RM1,500+ online spend (not modeled as a percentage rule). Comparison value uses official Enrich partner table (46,000 360 Rewards Points = 1,000 Enrich Points at RM0.02/mile = RM0.000435/point).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Foreign-currency spend (8x)",
+          "ratePercent": 0.348,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "360° Rewards Points",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.000435
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4829",
+            "4899",
+            "4900",
+            "4784",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6051",
+            "6540",
+            "7995",
+            "8999",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ],
+          "channels": {
+            "overseasOnly": true
+          },
+          "currencyExclude": [
+            "MYR"
+          ]
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining spend (5x)",
+          "ratePercent": 0.2175,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "360° Rewards Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.000435
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814"
+          ],
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4829",
+            "4899",
+            "4900",
+            "4784",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6051",
+            "6540",
+            "7995",
+            "8999",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Grocery spend (5x)",
+          "ratePercent": 0.2175,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "360° Rewards Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.000435
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499"
+          ],
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4829",
+            "4899",
+            "4900",
+            "4784",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6051",
+            "6540",
+            "7995",
+            "8999",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "All other local retail spend (1x)",
+          "ratePercent": 0.0435,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "360° Rewards Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.000435
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "4814",
+            "4816",
+            "4829",
+            "4899",
+            "4900",
+            "4784",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6051",
+            "6540",
+            "7995",
+            "8999",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sc.com/my/credit-cards/visa-platinum/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Visa Platinum product page: 8x FX, 5x dining & grocery, 1x local, exclusions."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/standard-chartered-bank.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Enrich partner table: 46,000 SCB Rewards Points = 1,000 Enrich Points for Visa Platinum."
         }
       ]
     },

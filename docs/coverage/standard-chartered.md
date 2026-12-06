@@ -22,3 +22,7 @@ The [issuer fee booklet](https://av.sc.com/my/content/docs/my-scbmb-fees-and-cha
 - Standard Chartered Saadiq Debit Card-i (issuer links the separate disclosure)
 
 The [issuer debit fee booklet](https://av.sc.com/my/content/docs/my-scbmb-fees-and-charges-booklet.pdf#page=19) describes Visa and Mastercard debit and distinguishes business account charges. No standalone prepaid card was identified in the cited lists.
+
+## 2026-12-06 Catalog Completion
+
+- All 7 credit cards (`sc-journey`, `sc-simply-cash`, `sc-beyond-priority-banking`, `sc-beyond-priority-private`, `sc-priority-banking-visa-infinite`, `sc-visa-platinum`, `sc-platinum-mastercard-basic`) are issuer-verified against `sc.com/my` and Malaysia Airlines Enrich official partner rates and merged into `cards/` (7/7 complete).

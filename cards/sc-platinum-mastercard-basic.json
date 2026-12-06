@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "sc-platinum-mastercard-basic",
+  "cardName": "Standard Chartered Platinum Mastercard Basic",
+  "issuer": "Standard Chartered Bank Malaysia",
+  "issuerId": "sc-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Lifetime annual fee waived card earning 1x 360 Rewards Point per RM1 on all eligible retail spend. Comparison value uses official Enrich partner conversion for standard 360 Rewards cards (46,000 points = 1,000 Enrich Points at RM0.02/mile = RM0.000435/point).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "All eligible retail spend (1x)",
+      "ratePercent": 0.0435,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "360\u00b0 Rewards Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.000435
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "4814",
+        "4816",
+        "4829",
+        "4899",
+        "4900",
+        "4784",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6051",
+        "6540",
+        "7995",
+        "8999",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.sc.com/my/credit-cards/platinum-basic-mastercard/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Platinum Mastercard Basic product page (1x 360 Rewards Point per RM1)."
+    },
+    {
+      "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/standard-chartered-bank.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Enrich partner table for other 360 Points cards."
+    }
+  ]
+}

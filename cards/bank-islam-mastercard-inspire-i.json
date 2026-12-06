@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "bank-islam-mastercard-inspire-i",
+  "cardName": "Bank Islam Mastercard Inspire Credit Card-i",
+  "issuer": "Bank Islam",
+  "issuerId": "bankislam-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Young-adult (age 21\u201335) lifetime annual-fee-waived card. Earns 2x TruPoints on airlines and online transactions, and unlimited 1x TruPoint per RM1 on all other retail spend. Comparison value: 15,000 TruPoints = 1,000 Enrich Miles @ RM0.02/mile (RM0.001333/point).",
+  "rules": [
+    {
+      "categoryKey": "TRAVEL",
+      "categoryName": "Airlines spend (2x TruPoints)",
+      "ratePercent": 0.2666,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TruPoints",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.001333
+      },
+      "spendIncrementMyr": 1,
+      "mccInclude": [
+        "3000-3299",
+        "4511"
+      ],
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Online transactions (2x TruPoints)",
+      "ratePercent": 0.2666,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TruPoints",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.001333
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      },
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other retail spend (1x TruPoint unlimited)",
+      "ratePercent": 0.1333,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TruPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.001333
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.bankislam.com/bank-islam-mastercard-inspire-credit-card-i/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Mastercard Inspire Credit Card-i product page (2x airlines & online, 1x retail)."
+    },
+    {
+      "url": "https://www.bankislam.com/wp-content/uploads/TCBITRUREWARDS.pdf",
+      "lastVerified": "2026-12-06",
+      "notes": "Official TruRewards T&C: 15,000 TruPoints = 1,000 Enrich Miles."
+    }
+  ]
+}

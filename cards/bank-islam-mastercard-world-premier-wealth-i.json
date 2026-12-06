@@ -1,0 +1,174 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "bank-islam-mastercard-world-premier-wealth-i",
+  "cardName": "Bank Islam Mastercard World Premier Wealth Credit Card-i",
+  "issuer": "Bank Islam",
+  "issuerId": "bankislam-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "availability": "INVITATION_ONLY",
+  "notes": "By invitation for qualified Premier Wealth members only (lifetime annual fee waiver). Earns 3x TruPoints on contactless & petrol (min RM4,000 monthly spend, capped at 8,000 TruPoints/month), 2x on overseas card-present spend (min RM4,000 monthly spend, capped at 8,000 TruPoints/month), and unlimited 1x TruPoint per RM1 on other retail. Comparison value: 15,000 TruPoints = 1,000 Enrich Miles @ RM0.02/mile (RM0.001333/point).",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Contactless & Petrol (3x TruPoints, RM4,000+ spend)",
+      "ratePercent": 0.3999,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TruPoints",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.001333
+      },
+      "spendIncrementMyr": 1,
+      "mccInclude": [
+        "5541",
+        "5542"
+      ],
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ],
+      "monthlyCap": 10.67,
+      "sharedCapGroup": "contactless-petrol",
+      "minCycleSpend": 4000
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Contactless retail (3x TruPoints, RM4,000+ spend)",
+      "ratePercent": 0.3999,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TruPoints",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.001333
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": true
+      },
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ],
+      "monthlyCap": 10.67,
+      "sharedCapGroup": "contactless-petrol",
+      "minCycleSpend": 4000
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas card-present spend (2x TruPoints, RM4,000+ spend)",
+      "ratePercent": 0.2666,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TruPoints",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.001333
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true,
+        "physicalPosOnly": true
+      },
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ],
+      "monthlyCap": 10.67,
+      "minCycleSpend": 4000
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other retail spend (1x TruPoint unlimited)",
+      "ratePercent": 0.1333,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TruPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.001333
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.bankislam.com/bank-islam-mastercard-world-premier-wealth-credit-card-i/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Mastercard World Premier Wealth Credit Card-i product page."
+    },
+    {
+      "url": "https://www.bankislam.com/wp-content/uploads/TCBITRUREWARDS.pdf",
+      "lastVerified": "2026-12-06",
+      "notes": "Official TruRewards T&C: 15,000 TruPoints = 1,000 Enrich Miles."
+    }
+  ]
+}

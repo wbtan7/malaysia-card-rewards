@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "bank-islam-mastercard-gold-i",
+  "cardName": "Bank Islam Mastercard Gold Credit Card-i",
+  "issuer": "Bank Islam",
+  "issuerId": "bankislam-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns unlimited 1x TruPoint per RM1 on all eligible retail spend. Comparison value: 15,000 TruPoints = 1,000 Enrich Miles @ RM0.02/mile (RM0.001333/point).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "All eligible retail spend (1x TruPoint unlimited)",
+      "ratePercent": 0.1333,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TruPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.001333
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.bankislam.com/bank-islam-visa-gold-mastercard-gold-credit-card-i/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Mastercard Gold Credit Card-i product page."
+    },
+    {
+      "url": "https://www.bankislam.com/wp-content/uploads/TCBITRUREWARDS.pdf",
+      "lastVerified": "2026-12-06",
+      "notes": "Official TruRewards T&C: 15,000 TruPoints = 1,000 Enrich Miles."
+    }
+  ]
+}

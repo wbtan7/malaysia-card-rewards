@@ -1,0 +1,164 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "sc-beyond-priority-banking",
+  "cardName": "Standard Chartered Beyond Credit Card (Priority Banking)",
+  "issuer": "Standard Chartered Bank Malaysia",
+  "issuerId": "sc-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "availability": "INVITATION_ONLY",
+  "notes": "Exclusively for Priority Banking clients with min AUM RM350,000. Earns 10x 360 Rewards Points per RM1 on overseas dining & shopping, 5x on other overseas spend, and 1x on local spend (no cap/expiry). Comparison value uses official Enrich partner conversion of 7,000 360 Rewards Points = 1,000 Enrich Points at RM0.02/mile (RM0.002857/point).",
+  "rules": [
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Overseas dining & shopping (10x)",
+      "ratePercent": 2.857,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "360\u00b0 Rewards Points",
+        "pointsPerMyr": 10,
+        "assumedMyrPerPoint": 0.002857
+      },
+      "spendIncrementMyr": 1,
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5813",
+        "5814",
+        "5309",
+        "5311",
+        "5611",
+        "5621",
+        "5631",
+        "5641",
+        "5651",
+        "5655",
+        "5661",
+        "5691",
+        "5699",
+        "5944",
+        "5948",
+        "5977"
+      ],
+      "mccExclude": [
+        "4814",
+        "4816",
+        "4829",
+        "4899",
+        "4900",
+        "4784",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6051",
+        "6540",
+        "7995",
+        "8999",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402"
+      ],
+      "channels": {
+        "overseasOnly": true
+      },
+      "currencyExclude": [
+        "MYR"
+      ]
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Other overseas foreign-currency retail (5x)",
+      "ratePercent": 1.4285,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "360\u00b0 Rewards Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.002857
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "4814",
+        "4816",
+        "4829",
+        "4899",
+        "4900",
+        "4784",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6051",
+        "6540",
+        "7995",
+        "8999",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402"
+      ],
+      "channels": {
+        "overseasOnly": true
+      },
+      "currencyExclude": [
+        "MYR"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local retail spend (1x)",
+      "ratePercent": 0.2857,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "360\u00b0 Rewards Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002857
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "4814",
+        "4816",
+        "4829",
+        "4899",
+        "4900",
+        "4784",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6051",
+        "6540",
+        "7995",
+        "8999",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.sc.com/my/credit-cards/beyond/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Beyond Priority Banking earn rates (10x/5x/1x) and AUM RM350,000 eligibility."
+    },
+    {
+      "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/standard-chartered-bank.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Enrich partner table: 7,000 SCB Rewards Points = 1,000 Enrich Points for Visa Infinite."
+    }
+  ]
+}

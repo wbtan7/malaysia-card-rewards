@@ -1,0 +1,173 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "bank-islam-mastercard-platinum-i",
+  "cardName": "Bank Islam Mastercard Platinum Credit Card-i",
+  "issuer": "Bank Islam",
+  "issuerId": "bankislam-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 2x TruPoints on contactless & petrol (min RM2,000 monthly spend, capped at 5,000 TruPoints/month), 1.5x TruPoints on overseas card-present spend (min RM2,000 monthly spend, capped at 5,000 TruPoints/month), and unlimited 1x TruPoint per RM1 on other retail. Comparison value: 15,000 TruPoints = 1,000 Enrich Miles @ RM0.02/mile (RM0.001333/point).",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Contactless & Petrol (2x TruPoints, RM2,000+ spend)",
+      "ratePercent": 0.2666,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TruPoints",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.001333
+      },
+      "spendIncrementMyr": 1,
+      "mccInclude": [
+        "5541",
+        "5542"
+      ],
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ],
+      "monthlyCap": 6.67,
+      "sharedCapGroup": "contactless-petrol",
+      "minCycleSpend": 2000
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Contactless retail (2x TruPoints, RM2,000+ spend)",
+      "ratePercent": 0.2666,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TruPoints",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.001333
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": true
+      },
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ],
+      "monthlyCap": 6.67,
+      "sharedCapGroup": "contactless-petrol",
+      "minCycleSpend": 2000
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas card-present spend (1.5x TruPoints, RM2,000+ spend)",
+      "ratePercent": 0.1999,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TruPoints",
+        "pointsPerMyr": 1.5,
+        "assumedMyrPerPoint": 0.001333
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true,
+        "physicalPosOnly": true
+      },
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ],
+      "monthlyCap": 6.67,
+      "minCycleSpend": 2000
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other retail spend (1x TruPoint unlimited)",
+      "ratePercent": 0.1333,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TruPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.001333
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "5921",
+        "5973",
+        "7261",
+        "7273",
+        "7297",
+        "7995",
+        "9754",
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.bankislam.com/bank-islam-visa-platinum-mastercard-platinum-credit-card-i/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Mastercard Platinum Credit Card-i product page."
+    },
+    {
+      "url": "https://www.bankislam.com/wp-content/uploads/TCBITRUREWARDS.pdf",
+      "lastVerified": "2026-12-06",
+      "notes": "Official TruRewards T&C: 15,000 TruPoints = 1,000 Enrich Miles."
+    }
+  ]
+}

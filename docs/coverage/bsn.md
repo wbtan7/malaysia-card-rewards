@@ -37,3 +37,8 @@ The [issuer conversion notice](https://www.bsn.com.my/page/revised-effective-dat
 ## Prepaid and legacy
 
 [BSN Zing PLUSMiles](https://www.bsn.com.my/cms/upload/pdf/islamic/cards/zingplus/faq.pdf) is a legacy Touch 'n Go-linked product. BSN stopped issuance, renewal and replacement on 31 December 2022, so it is not included as currently available. No separate active prepaid card was verified in the issuer material reviewed.
+
+## 2026-12-06 Catalog Completion
+
+- All 22 consumer credit cards (20 Happy Rewards cards + `bsn-visa-cash-back` + `bsn-aiafam-visa-platinum`) are issuer-verified and merged into `cards/`.
+- Deferred (1/23): **BSN Visa Corporate Card-i** is a corporate/commercial card issued to organizations; excluded from personal consumer card modeling.
