@@ -1,0 +1,148 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-cash-back-mastercard-platinum",
+  "cardName": "Maybank Cash Back Mastercard Platinum",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "With RM1,500 minimum posted retail spend per statement: 8% cashback on digital lifestyle (cap RM18), dining (cap RM18), and online entertainment (cap RM18), total up to RM54/month; 0.2% on other retail and below RM1,500. Statement cashback total is rounded down to whole ringgit.",
+  "rules": [
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Digital lifestyle cashback (8% with RM1,500 spend, cap RM18/mo)",
+      "ratePercent": 8.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "minCycleSpend": 1500.0,
+      "lowerTierRate": 0.2,
+      "monthlyCap": 18.0,
+      "mccInclude": [
+        "4814",
+        "5734",
+        "5815",
+        "5816",
+        "5817",
+        "5818"
+      ],
+      "channels": {
+        "onlineOnly": true
+      }
+    },
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining cashback (8% with RM1,500 spend, cap RM18/mo)",
+      "ratePercent": 8.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "minCycleSpend": 1500.0,
+      "lowerTierRate": 0.2,
+      "monthlyCap": 18.0,
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5813",
+        "5814"
+      ]
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Online entertainment cashback (8% with RM1,500 spend, cap RM18/mo)",
+      "ratePercent": 8.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "minCycleSpend": 1500.0,
+      "lowerTierRate": 0.2,
+      "monthlyCap": 18.0,
+      "mccInclude": [
+        "7832",
+        "7841",
+        "7922",
+        "7929",
+        "7996",
+        "7998",
+        "7999",
+        "4899"
+      ],
+      "channels": {
+        "onlineOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail cashback (0.2%)",
+      "ratePercent": 0.2,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/cashback-mastercard-platinum.page",
+      "notes": "Up to 8% cashback on digital lifestyle, dining & online entertainment (RM18 cap each) with RM1,500 monthly spend.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/cashback-mcard-platinum-tnc.pdf",
+      "notes": "Official Cash Back Terms & Conditions.",
+      "lastVerified": "2026-12-05"
+    }
+  ],
+  "minMonthlySpend": 1500.0
+}

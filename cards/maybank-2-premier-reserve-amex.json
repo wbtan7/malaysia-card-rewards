@@ -1,0 +1,175 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-2-premier-reserve-amex",
+  "cardName": "Maybank 2 Cards Premier Reserve American Express",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "AMEX",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Effective 1 June 2026: 10X TreatsPoints overseas, 5X local dining (MCC 5811-5814), 3X local retail, 1X utilities/education/EzyPay/insurance. Valued at 12,500 TP = 1,000 air miles (RM0.02/mile = RM0.0016/TP). Excludes government, JomPAY, FPX, MyCDD, e-wallet reloads, and overseas professional services/trading.",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail (10X TreatsPoints/RM)",
+      "ratePercent": 1.6,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 10,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      }
+    },
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Local dining (5X TreatsPoints/RM)",
+      "ratePercent": 0.8,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5813",
+        "5814"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local eligible retail (3X TreatsPoints/RM)",
+      "ratePercent": 0.48,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ],
+      "matchAllRetail": true
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Utilities, education, EzyPay & insurance (1X TreatsPoint/RM)",
+      "ratePercent": 0.16,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_2_cards_premier.page",
+      "notes": "Effective 1 June 2026: 10X overseas, 5X local dining, 3X local retail, 1X utilities/education/insurance.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2026/may/benefits-revision-for-maybank-2-cards-premier.page",
+      "notes": "Official May 2026 benefit revision notice.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2025/january/airmiles-revision.page",
+      "notes": "12,500 TreatsPoints = 1,000 Enrich/KrisFlyer/Asia Miles.",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

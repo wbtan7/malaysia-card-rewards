@@ -1,0 +1,112 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-krisflyer-amex-gold",
+  "cardName": "Singapore Airlines KrisFlyer American Express Gold Credit Card",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "AMEX",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Direct KrisFlyer miles earn: 1 mile per RM1 on Singapore Airlines, Scoot & KrisShop websites; 1 mile per RM3 online; 1 mile per RM4 local & overseas retail. Valued at RM0.02/mile for comparison.",
+  "rules": [
+    {
+      "categoryKey": "TRAVEL",
+      "categoryName": "Singapore Airlines, Scoot & KrisShop online (1 mile/RM)",
+      "ratePercent": 2.0,
+      "rewardUnit": "MILES",
+      "pointsSpec": {
+        "pointName": "KrisFlyer Miles",
+        "pointsPerMyr": 1.0,
+        "assumedMyrPerPoint": 0.02
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      },
+      "merchantsInclude": [
+        "Singapore Airlines",
+        "SIA",
+        "Scoot",
+        "KrisShop"
+      ]
+    },
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Online transactions (1 mile per RM3)",
+      "ratePercent": 0.6666,
+      "rewardUnit": "MILES",
+      "pointsSpec": {
+        "pointName": "KrisFlyer Miles",
+        "pointsPerMyr": 0.3333,
+        "assumedMyrPerPoint": 0.02
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local & overseas retail (1 mile per RM4)",
+      "ratePercent": 0.5,
+      "rewardUnit": "MILES",
+      "pointsSpec": {
+        "pointName": "KrisFlyer Miles",
+        "pointsPerMyr": 0.25,
+        "assumedMyrPerPoint": 0.02
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/singapore_airlines_krisflyer_amex_gold.page",
+      "notes": "1 KrisFlyer mile per RM1 SIA/Scoot/KrisShop, per RM3 online, per RM4 local/overseas retail.",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

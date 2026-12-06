@@ -1,0 +1,182 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-amex-gold-charge",
+  "cardName": "Maybank American Express Gold Card",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "AMEX",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "American Express Gold Charge Card (full balance due monthly; modeled as CREDIT in schema v1.1.0). Effective 14 August 2026: 10% cashback on streaming, Grab (excl. e-wallet top-up) and GSC/TGV movies capped at RM30/mo; 3X Membership Rewards overseas, 2X local, 1X utilities/education/EzyPay/insurance.",
+  "rules": [
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Selected streaming, Grab & movies cashback (10%, cap RM30/mo)",
+      "ratePercent": 10.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "4899",
+        "5815",
+        "5816",
+        "5817",
+        "5818",
+        "7832"
+      ],
+      "merchantsInclude": [
+        "Netflix",
+        "Spotify",
+        "Viu",
+        "Disney+",
+        "YouTube",
+        "Amazon Prime",
+        "iQIYI",
+        "WeTV",
+        "Grab",
+        "GSC",
+        "TGV"
+      ],
+      "monthlyCap": 30.0
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail (3X Membership Rewards/RM)",
+      "ratePercent": 0.48,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Membership Rewards Points",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local eligible retail (2X Membership Rewards/RM)",
+      "ratePercent": 0.32,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Membership Rewards Points",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ],
+      "matchAllRetail": true
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Utilities, education, EzyPay & insurance (1X MR/RM)",
+      "ratePercent": 0.16,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Membership Rewards Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/charge/american_express_gold_card.page",
+      "notes": "Effective 14 Aug 2026: 10% cashback on streaming/Grab/GSC/TGV (cap RM30/mo), 3X MR overseas, 2X MR local, 1X utilities/edu/insurance.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2026/july/amex-gold-chargecard-benefits.page",
+      "notes": "Official July 2026 enhancement notice.",
+      "lastVerified": "2026-12-05"
+    }
+  ],
+  "maxMonthlyCashbackCap": 30.0
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-visa-platinum",
+  "cardName": "Maybank Visa Platinum",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 2X TreatsPoints on overseas spend (and 2X during cardholder's birthday month), 1X on local retail and on utilities, petrol, education, EzyPay and insurance. Standard reference 500 TP = RM1 (20,000 TP = 1,000 air miles).",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail (2X TreatsPoints/RM)",
+      "ratePercent": 0.4,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299",
+        "5541",
+        "5542"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local eligible retail (1X TreatsPoint/RM)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_visa_platinum.page",
+      "notes": "2X TreatsPoints overseas & birthday month; 1X local retail and utilities/petrol/edu/insurance.",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

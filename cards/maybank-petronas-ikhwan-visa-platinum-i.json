@@ -1,0 +1,127 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-petronas-ikhwan-visa-platinum-i",
+  "cardName": "Maybank Islamic PETRONAS Ikhwan Visa Platinum Credit Card-i",
+  "issuer": "Maybank Islamic",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "8% cashback on Saturday & Sunday and 1% on weekdays at PETRONAS stations, shared cap RM50/month (RM600/year). 1X TreatsPoint on other eligible retail; no rewards at non-PETRONAS petrol stations. Shariah-compliant.",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "PETRONAS weekend cashback (8%, shared cap RM50/mo)",
+      "ratePercent": 8.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5541",
+        "5542"
+      ],
+      "merchantsInclude": [
+        "PETRONAS",
+        "Setel"
+      ],
+      "daysOfWeek": [
+        "SAT",
+        "SUN"
+      ],
+      "monthlyCap": 50.0,
+      "sharedCapGroup": "petronas_cb"
+    },
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "PETRONAS weekday cashback (1%, shared cap RM50/mo)",
+      "ratePercent": 1.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5541",
+        "5542"
+      ],
+      "merchantsInclude": [
+        "PETRONAS",
+        "Setel"
+      ],
+      "daysOfWeek": [
+        "MON",
+        "TUE",
+        "WED",
+        "THU",
+        "FRI"
+      ],
+      "monthlyCap": 50.0,
+      "sharedCapGroup": "petronas_cb"
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail (1X TreatsPoint/RM)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "5541",
+        "5542"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/islamic_petronas_ikhwan_visa_platinum_card_i.page",
+      "notes": "8% weekend / 1% weekday cashback at PETRONAS capped at RM50/month; 1X TreatsPoint other retail.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/PetronasIkhwanVisa_FAQ.pdf",
+      "notes": "FAQ confirming RM50/mo and RM600/yr cap.",
+      "lastVerified": "2026-12-05"
+    }
+  ],
+  "maxMonthlyCashbackCap": 50.0
+}

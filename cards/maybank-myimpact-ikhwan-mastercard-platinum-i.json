@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-myimpact-ikhwan-mastercard-platinum-i",
+  "cardName": "Maybank Islamic myimpact Ikhwan Mastercard Platinum Credit Card-i",
+  "issuer": "Maybank Islamic",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Effective 1 January 2026: earns 8% cashback on ESG-friendly categories (transport, EV charging, education, wellness, etc., capped at RM35/mo) and 0.5% cashback on contactless spend including Apple/Google/Samsung Pay (capped at RM35/mo), total RM70/mo. TreatsPoints discontinued. Excludes petrol, airlines, government, JomPAY, utilities and e-wallet reloads. Shariah-compliant.",
+  "rules": [
+    {
+      "categoryKey": "TRANSPORT",
+      "categoryName": "ESG-friendly categories cashback (8%, cap RM35/mo)",
+      "ratePercent": 8.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "5541",
+        "5542",
+        "4900"
+      ],
+      "mccInclude": [
+        "4111",
+        "4112",
+        "4121",
+        "4131",
+        "5552",
+        "5940",
+        "5941",
+        "7997",
+        "8211",
+        "8220",
+        "8299"
+      ],
+      "monthlyCap": 35.0
+    },
+    {
+      "categoryKey": "CONTACTLESS",
+      "categoryName": "Contactless / Apple Pay / Google Pay / Samsung Pay cashback (0.5%, cap RM35/mo)",
+      "ratePercent": 0.5,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "5541",
+        "5542",
+        "4900"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": true
+      },
+      "monthlyCap": 35.0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/impact-ikhwan-mastercard-platinum.page",
+      "notes": "8% cashback on ESG-friendly spend (cap RM35/mo) and 0.5% on contactless spend (cap RM35/mo).",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2025/december/myimpact-creditcards-feature-updates.page",
+      "notes": "Effective 1 January 2026: TreatsPoints discontinued on myimpact cards.",
+      "lastVerified": "2026-12-05"
+    }
+  ],
+  "maxMonthlyCashbackCap": 70.0
+}

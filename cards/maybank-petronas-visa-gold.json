@@ -1,0 +1,164 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-petronas-visa-gold",
+  "cardName": "Maybank PETRONAS Visa Gold",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 8X TreatsPoints on weekends and 5X on weekdays at PETRONAS service stations, 8X on groceries every weekend, and 1X on other eligible retail. No TreatsPoints at non-PETRONAS petrol stations.",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "PETRONAS weekend spend (8X TreatsPoints/RM)",
+      "ratePercent": 1.6,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 8,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5541",
+        "5542"
+      ],
+      "merchantsInclude": [
+        "PETRONAS",
+        "Setel"
+      ],
+      "daysOfWeek": [
+        "SAT",
+        "SUN"
+      ]
+    },
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "PETRONAS weekday spend (5X TreatsPoints/RM)",
+      "ratePercent": 1.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5541",
+        "5542"
+      ],
+      "merchantsInclude": [
+        "PETRONAS",
+        "Setel"
+      ],
+      "daysOfWeek": [
+        "MON",
+        "TUE",
+        "WED",
+        "THU",
+        "FRI"
+      ]
+    },
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Weekend groceries (8X TreatsPoints/RM)",
+      "ratePercent": 1.6,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 8,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5411",
+        "5422",
+        "5441",
+        "5451",
+        "5462",
+        "5499"
+      ],
+      "daysOfWeek": [
+        "SAT",
+        "SUN"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail (1X TreatsPoint/RM)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "5541",
+        "5542"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/petronas_maybank_visa.page",
+      "notes": "8X TreatsPoints weekend / 5X weekday at PETRONAS; 8X weekend groceries; 1X other retail.",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

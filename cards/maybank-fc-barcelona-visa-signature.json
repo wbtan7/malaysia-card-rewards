@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-fc-barcelona-visa-signature",
+  "cardName": "Maybank FC Barcelona Visa Signature",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "1% cashback on all eligible retail purchases all year long, capped at RM50 per month. Excludes government bodies, utilities and e-wallet reloads. Not eligible for TreatsPoints.",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "All eligible retail cashback (1%, cap RM50/mo)",
+      "ratePercent": 1.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4900"
+      ],
+      "matchAllRetail": true,
+      "monthlyCap": 50.0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_fc_barcelona_visa_signature.page",
+      "notes": "1% cashback for all purchases all year long, capped at RM50/month.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/barcelona-visa-pds.pdf",
+      "notes": "Product Disclosure Sheet (Sep 2026) confirming 1% cashback.",
+      "lastVerified": "2026-12-05"
+    }
+  ],
+  "maxMonthlyCashbackCap": 50.0
+}

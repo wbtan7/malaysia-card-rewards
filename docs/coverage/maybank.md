@@ -89,3 +89,13 @@ Charge cards are a separate issuer category; the existing calculator schema supp
 - Converted Visa Classic, Mastercard Classic, Visa Gold and Mastercard Gold, plus the Visa and Mastercard companion variants of both Maybank 2 Gold and Maybank 2 Platinum (eight distinct records). The KrisFlyer Platinum entry is unchanged.
 - These records model the fixed eligible retail rate of one TreatsPoint per RM1 at Maybank's standard redemption reference of 500 points per RM1. The percentage is for comparison, not cashback. Use the linked issuer terms to screen ineligible transactions when the merchant category alone cannot identify an excluded payment method. Payment method, posting status and refunds cannot be inferred from MCC.
 - Deferred: the standalone Visa/Mastercard Platinum birthday-month bonus; the Maybank 2 American Express weekend cashback (RM1 payout minimum, an account-level cap and merchant-time/posted-month differences) and weekday petrol per-transaction points limit; the PETRONAS Ikhwan products' per-account shared cap and other payout/eligibility restrictions; KrisFlyer Gold's anniversary bonus; cards whose current formal reward terms still need verification. Debit/MAE and other products with no verified qualifying base reward get no zero-rate placeholder.
+
+### Schema v1.1.0 full catalog completion (2026-12-05)
+
+- Added the remaining 33 Maybank & Maybank Islamic credit/charge cards (bringing Maybank to **42 catalog records**, 100% of the 40 Maybank DuitGain entries, with companion Visa/Mastercard cards split cleanly).
+- Includes 2026 official Maybank revisions verified on `maybank2u.com.my`:
+  - `Maybank 2 Cards Premier Reserve American Express` (effective 1 June 2026: 10X overseas, 5X local dining, 3X local retail, 1X utilities/education/EzyPay/insurance).
+  - `Maybank myimpact Visa Signature` & `Maybank Islamic myimpact Ikhwan Mastercard Platinum Credit Card-i` (effective 1 January 2026: 8% ESG-friendly cap RM35 + 0.5% contactless cap RM35; TreatsPoints discontinued).
+  - `American Express Gold Card` (effective 14 August 2026: 10% cashback on streaming/Grab/GSC/TGV cap RM30/mo + 3X MR overseas + 2X MR local).
+- `Maybank Grab Mastercard Platinum` remains excluded as discontinued effective 7 September 2026 per Maybank's official notice.
+

@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-2-gold-amex",
+  "cardName": "Maybank 2 Gold American Express",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "AMEX",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "5% weekend cashback on all eligible retail (capped at RM50/month per Principal Cardmember; excludes government, utilities, JomPAY, FPX, MyCDD, e-wallet reloads). 5X TreatsPoints on weekdays (1X on utilities, petrol, education, EzyPay, insurance). TreatsPoints valued at standard 500 TP = RM1 (air miles conversion: 20,000 TP = 1,000 miles).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Weekend retail cashback (5%, cap RM50/mo)",
+      "ratePercent": 5.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4900"
+      ],
+      "matchAllRetail": true,
+      "daysOfWeek": [
+        "SAT",
+        "SUN"
+      ],
+      "monthlyCap": 50.0
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Weekday eligible retail (5X TreatsPoints/RM)",
+      "ratePercent": 1.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299",
+        "5541",
+        "5542"
+      ],
+      "matchAllRetail": true,
+      "daysOfWeek": [
+        "MON",
+        "TUE",
+        "WED",
+        "THU",
+        "FRI"
+      ]
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Utilities, petrol, education, EzyPay & insurance (1X TreatsPoint/RM)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299",
+        "5541",
+        "5542"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_2_gold_card.page",
+      "notes": "5% weekend cashback capped at RM50/month; 5X TreatsPoints on weekdays; 1X utilities/petrol/education/EzyPay/insurance.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+      "notes": "Standard TreatsPoints reference of 500 TP = RM1 (20,000 TP = 1,000 air miles).",
+      "lastVerified": "2026-12-05"
+    }
+  ],
+  "maxMonthlyCashbackCap": 50.0
+}
