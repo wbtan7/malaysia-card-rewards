@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "hsbc-visa-signature",
+  "cardName": "HSBC Visa Signature Credit Card",
+  "issuer": "HSBC Bank Malaysia",
+  "issuerId": "hsbc-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 8x Reward Points on overseas foreign-currency spend (capped 15,000 additional RP/month), 5x on local online spend (capped 15,000 additional RP/month), 5x on local shopping spend (capped 15,000 additional RP/month), and unlimited 1x on other retail. Official valuation on product page: 67,000 Reward Points = RM100 Shopee gift code (RM0.001493/point).",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas foreign-currency spend (8x RP, capped 15k addl RP/mo)",
+      "ratePercent": 1.1944,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HSBC Reward Points",
+        "pointsPerMyr": 8,
+        "assumedMyrPerPoint": 0.001493
+      },
+      "spendIncrementMyr": 1,
+      "monthlyCap": 25.59,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "currencyExclude": [
+        "MYR"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Local online spend (5x RP, capped 15k addl RP/mo)",
+      "ratePercent": 0.7465,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HSBC Reward Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.001493
+      },
+      "spendIncrementMyr": 1,
+      "monthlyCap": 27.99,
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local shopping MCCs (5x RP, capped 15k addl RP/mo)",
+      "ratePercent": 0.7465,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HSBC Reward Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.001493
+      },
+      "spendIncrementMyr": 1,
+      "monthlyCap": 27.99,
+      "mccInclude": [
+        "5311",
+        "5611",
+        "5621",
+        "5631",
+        "5641",
+        "5651",
+        "5655",
+        "5661",
+        "5691",
+        "5699",
+        "5944",
+        "5948",
+        "5977"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Other eligible retail spend (1x RP unlimited)",
+      "ratePercent": 0.1493,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HSBC Reward Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.001493
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.hsbc.com.my/credit-cards/products/visa-signature/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official HSBC Visa Signature product page (8x overseas, 5x online & shopping, caps, 67,000 RP = RM100)."
+    }
+  ]
+}

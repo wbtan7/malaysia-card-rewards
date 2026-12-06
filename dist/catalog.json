@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-06T06:13:32Z",
-  "cardCount": 116,
+  "generatedAt": "2026-12-06T06:16:26Z",
+  "cardCount": 139,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -3391,6 +3391,69 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-rakyat-cikgu-sejati-i",
+      "cardName": "Bank Rakyat Cikgu Sejati Credit Card-i",
+      "issuer": "Bank Rakyat",
+      "issuerId": "bankrakyat-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Special edition Credit Card-i for teachers. Earns 5% cashback at petrol stations, bookstores, hotels, and stationery stores nationwide (capped RM50/month or RM600/year), plus 1 Rakyat Reward Point per RM10 (RM0.10 per 10 points = 0.1%) on other Shariah-compliant retail.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol, bookstores, hotels & stationery (5%, capped RM50/mo)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 50,
+          "mccInclude": [
+            "5541",
+            "5542",
+            "5942",
+            "5943",
+            "7011"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other Shariah-compliant retail (1 pt / RM10)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Rakyat Rewards Points",
+            "pointsPerMyr": 0.1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://brick.bankrakyat.com.my/assets/pdf/cc/PDS_CRE_CRD_%28ENG%29_V13.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Bank Rakyat Credit Card-i PDS (Cikgu Sejati 5% cashback cap RM50/month)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "bank-rakyat-gold-credit-card-i",
       "cardName": "Bank Rakyat Gold Mastercard Credit Card-i",
@@ -3437,6 +3500,147 @@
           "url": "https://www.bankrakyat.com.my/portal-main/article/customer-loyalty-programme",
           "lastVerified": "2026-12-03",
           "notes": "Issuer retail point cash redemption rate: RM0.10 per ten points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-rakyat-muslimah-i",
+      "cardName": "Bank Rakyat Muslimah Credit Card-i",
+      "issuer": "Bank Rakyat",
+      "issuerId": "bankrakyat-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 1 Rakyat Reward Point per RM10 on eligible Shariah-compliant retail spend (cash conversion RM0.10 per 10 points = 0.1%).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible Shariah-compliant retail (1 pt / RM10)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Rakyat Rewards Points",
+            "pointsPerMyr": 0.1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://brick.bankrakyat.com.my/assets/pdf/cc/PDS_CRE_CRD_%28ENG%29_V13.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Bank Rakyat Credit Card-i PDS."
+        },
+        {
+          "url": "https://www.bankrakyat.com.my/portal-main/article/customer-loyalty-programme",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Rakyat Rewards cash conversion rate (RM0.10 per 10 points)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-rakyat-my-first-i",
+      "cardName": "Bank Rakyat My First Credit Card-i",
+      "issuer": "Bank Rakyat",
+      "issuerId": "bankrakyat-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 1 Rakyat Reward Point per RM10 on eligible Shariah-compliant retail spend (cash conversion RM0.10 per 10 points = 0.1%).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible Shariah-compliant retail (1 pt / RM10)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Rakyat Rewards Points",
+            "pointsPerMyr": 0.1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://brick.bankrakyat.com.my/assets/pdf/cc/PDS_CRE_CRD_%28ENG%29_V13.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Bank Rakyat Credit Card-i PDS."
+        },
+        {
+          "url": "https://www.bankrakyat.com.my/portal-main/article/customer-loyalty-programme",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Rakyat Rewards cash conversion rate (RM0.10 per 10 points)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-rakyat-pautm-i",
+      "cardName": "Bank Rakyat PAUTM Credit Card-i",
+      "issuer": "Bank Rakyat",
+      "issuerId": "bankrakyat-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 1 Rakyat Reward Point per RM10 on eligible Shariah-compliant retail spend (cash conversion RM0.10 per 10 points = 0.1%).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible Shariah-compliant retail (1 pt / RM10)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Rakyat Rewards Points",
+            "pointsPerMyr": 0.1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://brick.bankrakyat.com.my/assets/pdf/cc/PDS_CRE_CRD_%28ENG%29_V13.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Bank Rakyat Credit Card-i PDS."
+        },
+        {
+          "url": "https://www.bankrakyat.com.my/portal-main/article/customer-loyalty-programme",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Rakyat Rewards cash conversion rate (RM0.10 per 10 points)."
         }
       ]
     },
@@ -3544,6 +3748,115 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-rakyat-perodua-i",
+      "cardName": "Bank Rakyat Perodua Credit Card-i",
+      "issuer": "Bank Rakyat",
+      "issuerId": "bankrakyat-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 1 Rakyat Reward Point per RM10 on eligible Shariah-compliant retail spend (cash conversion RM0.10 per 10 points = 0.1%).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible Shariah-compliant retail (1 pt / RM10)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Rakyat Rewards Points",
+            "pointsPerMyr": 0.1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://brick.bankrakyat.com.my/assets/pdf/cc/PDS_CRE_CRD_%28ENG%29_V13.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Bank Rakyat Credit Card-i PDS."
+        },
+        {
+          "url": "https://www.bankrakyat.com.my/portal-main/article/customer-loyalty-programme",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Rakyat Rewards cash conversion rate (RM0.10 per 10 points)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-rakyat-platinum-explorer-i",
+      "cardName": "Bank Rakyat Platinum Explorer Credit Card-i",
+      "issuer": "Bank Rakyat",
+      "issuerId": "bankrakyat-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5% cashback on Airline Tickets and Hotel Bookings with no minimum spend (capped at RM1,000 per annum; modeled at RM83.33 monthly equivalent), plus 1 Rakyat Reward Point per RM10 (0.1%) on other Shariah-compliant retail.",
+      "rules": [
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Airline tickets & hotel bookings (5%, RM1,000/yr cap)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 83.33,
+          "mccInclude": [
+            "3000-3299",
+            "3501-3999",
+            "4511",
+            "7011"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other Shariah-compliant retail (1 pt / RM10)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Rakyat Rewards Points",
+            "pointsPerMyr": 0.1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://brick.bankrakyat.com.my/assets/pdf/cc/TNC_5Percent_ENG.PDF",
+          "lastVerified": "2026-12-06",
+          "notes": "Official 5% Cashback T&C for Platinum Explorer & Platinum Xclusive Explorer (RM1,000/yr cap)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "bank-rakyat-platinum-credit-card-i",
       "cardName": "Bank Rakyat Platinum Mastercard Credit Card-i",
@@ -3590,6 +3903,155 @@
           "url": "https://www.bankrakyat.com.my/portal-main/article/customer-loyalty-programme",
           "lastVerified": "2026-12-03",
           "notes": "Issuer retail point cash redemption rate: RM0.10 per ten points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-rakyat-platinum-xclusive-explorer-i",
+      "cardName": "Bank Rakyat Platinum Xclusive Explorer Credit Card-i",
+      "issuer": "Bank Rakyat",
+      "issuerId": "bankrakyat-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5% cashback on Airline Tickets and Hotel Bookings with no minimum spend (capped at RM1,000 per annum; modeled at RM83.33 monthly equivalent) and 5x Plaza Premium Lounge visits/year, plus 1 Rakyat Reward Point per RM10 (0.1%) on other Shariah-compliant retail.",
+      "rules": [
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Airline tickets & hotel bookings (5%, RM1,000/yr cap)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 83.33,
+          "mccInclude": [
+            "3000-3299",
+            "3501-3999",
+            "4511",
+            "7011"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other Shariah-compliant retail (1 pt / RM10)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Rakyat Rewards Points",
+            "pointsPerMyr": 0.1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://brick.bankrakyat.com.my/assets/pdf/cc/TNC_5Percent_ENG.PDF",
+          "lastVerified": "2026-12-06",
+          "notes": "Official 5% Cashback T&C for Platinum Xclusive Explorer (RM1,000/yr cap)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-rakyat-world-mastercard-i",
+      "cardName": "Bank Rakyat World Mastercard Credit Card-i",
+      "issuer": "Bank Rakyat",
+      "issuerId": "bankrakyat-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5% cashback on Airline Tickets, Hotel Bookings, and Dining at Restaurants (no minimum spend, capped at RM1,500/year; modeled at RM125/month equivalent), plus 10 Rakyat Reward Points per RM10 (1.0%) on overseas Shariah-compliant retail and 2 Rakyat Reward Points per RM10 (0.2%) on local Shariah-compliant retail (RM0.10 per 10 points).",
+      "rules": [
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Airlines, hotels & dining (5%, RM1,500/yr cap)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 125,
+          "mccInclude": [
+            "3000-3299",
+            "3501-3999",
+            "4511",
+            "7011",
+            "5812",
+            "5814"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas Shariah-compliant retail (10 pts / RM10)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Rakyat Rewards Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local Shariah-compliant retail (2 pts / RM10)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Rakyat Rewards Points",
+            "pointsPerMyr": 0.2,
+            "assumedMyrPerPoint": 0.01
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://brick.bankrakyat.com.my/assets/documents/pds/cards/World/WorldTncEng.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Bank Rakyat World Mastercard Credit Card-i T&C."
         }
       ]
     },
@@ -7784,6 +8246,1266 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "hsbc-amanah-mpower-platinum-i",
+      "cardName": "HSBC Amanah MPower Platinum Credit Card-i",
+      "issuer": "HSBC Amanah Malaysia",
+      "issuerId": "hsbcamanah-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 8% bonus cashback (at RM2,000+ monthly spend; 1% below RM2,000) on Petrol, participating Groceries (Giant, Lotus's, AEON BiG, Mydin), and selected eWallets (Samsung Pay, GrabPay, Touch 'n Go, FavePay), capped at RM15 per category per month. Other eligible retail earns 0.2% cashback.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol (8% at RM2,000+ spend, 1% below, cap RM15/mo)",
+          "ratePercent": 8,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15,
+          "minCycleSpend": 2000,
+          "lowerTierRate": 1,
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Participating groceries — Giant, Lotus's, AEON BiG, Mydin (8% at RM2,000+, cap RM15/mo)",
+          "ratePercent": 8,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15,
+          "minCycleSpend": 2000,
+          "lowerTierRate": 1,
+          "merchantsInclude": [
+            "Giant",
+            "Lotus's",
+            "AEON BiG",
+            "Mydin"
+          ],
+          "mccInclude": [
+            "5411"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "EWALLET",
+          "categoryName": "Selected eWallets — TNG, GrabPay, FavePay, Samsung Pay (8% at RM2,000+, cap RM15/mo)",
+          "ratePercent": 8,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15,
+          "minCycleSpend": 2000,
+          "lowerTierRate": 1,
+          "merchantsInclude": [
+            "Touch 'n Go",
+            "GrabPay",
+            "FavePay",
+            "Samsung Pay"
+          ],
+          "mccInclude": [
+            "6540"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail spend (0.2%)",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hsbcamanah.com.my/credit-cards/products/mpower-platinum-i/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HSBC Amanah MPower Platinum Credit Card-i product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "hsbc-amanah-premier-world-i",
+      "cardName": "HSBC Amanah Premier World Mastercard Credit Card-i",
+      "issuer": "HSBC Amanah Malaysia",
+      "issuerId": "hsbcamanah-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "Exclusively for HSBC Amanah Premier customers. Earns unlimited 1% cashback on all overseas spend and unlimited 0.5% cashback on all local retail spend.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (1% unlimited)",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local retail spend (0.5% unlimited)",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hsbcamanah.com.my/credit-cards/products/premier-world-mastercard-i/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HSBC Amanah Premier World Mastercard Credit Card-i product page (1% overseas, 0.5% local unlimited)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "hsbc-live-plus",
+      "cardName": "HSBC Live+ Credit Card",
+      "issuer": "HSBC Bank Malaysia",
+      "issuerId": "hsbc-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Tiered lifestyle cashback on Dining, Shopping, and Entertainment: 5% at RM5,000+ monthly eligible spend (2% at RM2,500–RM4,999.99, 1% below RM2,500), capped at RM30 per category per month. Unlimited 0.5% cashback on other overseas spend and 0.2% on other domestic spend.",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining (5% at RM5,000+ spend, capped RM30/mo)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 30,
+          "minCycleSpend": 5000,
+          "lowerTierRate": 2,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Shopping — clothing, sporting goods & department stores (5% at RM5,000+, cap RM30)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 30,
+          "minCycleSpend": 5000,
+          "lowerTierRate": 2,
+          "mccInclude": [
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5699",
+            "5941",
+            "5948"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Entertainment — cinemas & streaming (5% at RM5,000+, cap RM30)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 30,
+          "minCycleSpend": 5000,
+          "lowerTierRate": 2,
+          "mccInclude": [
+            "4899",
+            "5815",
+            "7832"
+          ],
+          "merchantsInclude": [
+            "Netflix",
+            "Disney+",
+            "Spotify",
+            "GSC",
+            "TGV"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Other overseas spend (0.5% unlimited)",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other domestic retail (0.2% unlimited)",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hsbc.com.my/credit-cards/products/liveplus/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HSBC Live+ Credit Card product page (5%/2%/1% tiered RM30 cap per category, 0.5% overseas, 0.2% local)."
+        },
+        {
+          "url": "https://sp.hsbc.com.my/cc-apply-online/pdfs/linked/terms-and-conditions-for-hsbc-live-credit-card-programme.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HSBC Live+ Credit Card Programme T&C."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "hsbc-platinum-mastercard",
+      "cardName": "HSBC Platinum Mastercard Credit Card",
+      "issuer": "HSBC Bank Malaysia",
+      "issuerId": "hsbc-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 8x Reward Points on contactless spend (capped 3,000 additional RP/month), 5x on selected online merchants (Lazada, Shopee, Zalora, Grab, Fave — capped 3,000 additional RP/month), 5x on groceries (capped 3,000 additional RP/month), 5x on overseas spend (capped 6,000 additional RP/month), and unlimited 1x on other retail. Valuation: 67,000 RP = RM100 (RM0.001493/point).",
+      "rules": [
+        {
+          "categoryKey": "CONTACTLESS",
+          "categoryName": "Contactless spend (8x RP, capped 3k addl RP/mo)",
+          "ratePercent": 1.1944,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 5.12,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Selected online merchants — Lazada, Shopee, Zalora, Grab, Fave (5x RP, cap 3k addl RP/mo)",
+          "ratePercent": 0.7465,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 5.6,
+          "merchantsInclude": [
+            "Lazada",
+            "Shopee",
+            "Zalora",
+            "Grab",
+            "Fave"
+          ],
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries (5x RP, capped 3k addl RP/mo)",
+          "ratePercent": 0.7465,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 5.6,
+          "mccInclude": [
+            "5411"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (5x RP, capped 6k addl RP/mo)",
+          "ratePercent": 0.7465,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 11.2,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail spend (1x RP unlimited)",
+          "ratePercent": 0.1493,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hsbc.com.my/credit-cards/products/platinum/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HSBC Platinum Credit Cards product page (8x contactless, 5x online/groceries/overseas + caps)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "hsbc-premier-travel-mastercard",
+      "cardName": "HSBC Premier Travel Mastercard Credit Card",
+      "issuer": "HSBC Bank Malaysia",
+      "issuerId": "hsbc-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "By invitation only for HSBC Premier Elite customers (min TRB RM3,000,000). Earns 1.1 Air Miles per RM1 overseas spend and 1 Air Mile per RM4 local spend (min RM4). Official Premier Travel Rewards Catalogue converts 10,000 Air Miles = 10,000 Enrich Points (1:1); valued at RM0.02/mile.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (1.1 Air Miles / RM1)",
+          "ratePercent": 2.2,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "HSBC Air Miles",
+            "pointsPerMyr": 1.1,
+            "assumedMyrPerPoint": 0.02
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local spend (1 Air Mile / RM4)",
+          "ratePercent": 0.5,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "HSBC Air Miles",
+            "pointsPerMyr": 0.25,
+            "assumedMyrPerPoint": 0.02
+          },
+          "minTxAmount": 4,
+          "spendIncrementMyr": 4,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hsbc.com.my/credit-cards/products/premier-travel/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HSBC Premier Travel Mastercard product page."
+        },
+        {
+          "url": "https://sp.hsbc.com.my/rewardspremiertravel",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HSBC Premier Travel Rewards Catalogue (10,000 Air Miles = 10,000 Enrich Points)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "hsbc-premier-world-mastercard",
+      "cardName": "HSBC Premier World Mastercard Credit Card",
+      "issuer": "HSBC Bank Malaysia",
+      "issuerId": "hsbc-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "For HSBC Premier customers (min TRB RM300,000; no annual fee). Earns 10x Reward Points on overseas spend (+ 5x bonus if Premier criteria met, valid until 31 Dec 2026), 8x on contactless, 5x on selected online merchants (Lazada, Shopee, Grab, Zalora, Fave, Happy Fresh), 5x on groceries, and 1x on other retail. Valuation: 67,000 RP = RM100 (RM0.001493/point).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (10x RP base)",
+          "ratePercent": 1.493,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "CONTACTLESS",
+          "categoryName": "Contactless spend (8x RP)",
+          "ratePercent": 1.1944,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Selected online merchants (5x RP)",
+          "ratePercent": 0.7465,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "merchantsInclude": [
+            "Lazada",
+            "Shopee",
+            "Grab",
+            "Zalora",
+            "Fave",
+            "Happy Fresh"
+          ],
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries (5x RP)",
+          "ratePercent": 0.7465,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5411"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1x RP)",
+          "ratePercent": 0.1493,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hsbc.com.my/credit-cards/products/premier-world-mastercard/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HSBC Premier World Mastercard product page."
+        },
+        {
+          "url": "https://www.hsbc.com.my/credit-cards/compare/premier-world-mastercard/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HSBC Premier World Mastercard compare page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "hsbc-travelone",
+      "cardName": "HSBC TravelOne Credit Card",
+      "issuer": "HSBC Bank Malaysia",
+      "issuerId": "hsbc-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 8x Reward Points on foreign-currency spend (capped 20,000 additional RP/month), 5x on local travel (hotels, airlines, travel agencies — capped 10,000 additional RP/month), 5x on local dining (capped 10,000 additional RP/month), and unlimited 1x on other retail. Valuation uses official HSBC Reward Points reference of 67,000 RP = RM100 gift code (RM0.001493/point; instant airline transfers also available e.g. 21 pts = 1 Enrich mile).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Foreign-currency spend (8x RP, capped 20k addl RP/mo)",
+          "ratePercent": 1.1944,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 34.12,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "currencyExclude": [
+            "MYR"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Local travel — hotels, airlines & travel agencies (5x RP, capped 10k addl RP/mo)",
+          "ratePercent": 0.7465,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 18.66,
+          "mccInclude": [
+            "3000-3299",
+            "3501-3999",
+            "4511",
+            "4722",
+            "7011"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Local dining (5x RP, capped 10k addl RP/mo)",
+          "ratePercent": 0.7465,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 18.66,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail spend (1x RP unlimited)",
+          "ratePercent": 0.1493,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hsbc.com.my/credit-cards/products/travelone/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HSBC TravelOne Credit Card product page (8x FX, 5x local travel, 5x local dining, 1x other + caps)."
+        },
+        {
+          "url": "https://www.hsbc.com.my/credit-cards/products/travelone/rewards/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HSBC TravelOne instant airline/hotel partner redemption page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "hsbc-visa-platinum",
+      "cardName": "HSBC Visa Platinum Credit Card",
+      "issuer": "HSBC Bank Malaysia",
+      "issuerId": "hsbc-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Visa variant under the HSBC Platinum Credit Card Programme. Earns 8x Reward Points on contactless spend (cap 3,000 addl RP/mo), 5x on selected online merchants (Lazada, Shopee, Zalora, Grab, Fave — cap 3,000 addl RP/mo), 5x on groceries (cap 3,000 addl RP/mo), 5x on overseas spend (cap 6,000 addl RP/mo), and unlimited 1x on other retail. Valuation: 67,000 RP = RM100 (RM0.001493/point).",
+      "rules": [
+        {
+          "categoryKey": "CONTACTLESS",
+          "categoryName": "Contactless spend (8x RP, capped 3k addl RP/mo)",
+          "ratePercent": 1.1944,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 5.12,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Selected online merchants — Lazada, Shopee, Zalora, Grab, Fave (5x RP, cap 3k addl RP/mo)",
+          "ratePercent": 0.7465,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 5.6,
+          "merchantsInclude": [
+            "Lazada",
+            "Shopee",
+            "Zalora",
+            "Grab",
+            "Fave"
+          ],
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries (5x RP, capped 3k addl RP/mo)",
+          "ratePercent": 0.7465,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 5.6,
+          "mccInclude": [
+            "5411"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (5x RP, capped 6k addl RP/mo)",
+          "ratePercent": 0.7465,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 11.2,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail spend (1x RP unlimited)",
+          "ratePercent": 0.1493,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hsbc.com.my/credit-cards/products/platinum/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HSBC Platinum Credit Cards product page (covers Visa Platinum PDS and Platinum Mastercard)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "hsbc-visa-signature",
+      "cardName": "HSBC Visa Signature Credit Card",
+      "issuer": "HSBC Bank Malaysia",
+      "issuerId": "hsbc-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 8x Reward Points on overseas foreign-currency spend (capped 15,000 additional RP/month), 5x on local online spend (capped 15,000 additional RP/month), 5x on local shopping spend (capped 15,000 additional RP/month), and unlimited 1x on other retail. Official valuation on product page: 67,000 Reward Points = RM100 Shopee gift code (RM0.001493/point).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas foreign-currency spend (8x RP, capped 15k addl RP/mo)",
+          "ratePercent": 1.1944,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 25.59,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "currencyExclude": [
+            "MYR"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Local online spend (5x RP, capped 15k addl RP/mo)",
+          "ratePercent": 0.7465,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 27.99,
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local shopping MCCs (5x RP, capped 15k addl RP/mo)",
+          "ratePercent": 0.7465,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 27.99,
+          "mccInclude": [
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5699",
+            "5944",
+            "5948",
+            "5977"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other eligible retail spend (1x RP unlimited)",
+          "ratePercent": 0.1493,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HSBC Reward Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001493
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hsbc.com.my/credit-cards/products/visa-signature/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HSBC Visa Signature product page (8x overseas, 5x online & shopping, caps, 67,000 RP = RM100)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "icbc-visa-classic",
       "cardName": "ICBC Visa Classic Credit Card",
@@ -8864,6 +10586,36 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "pb-mutual-gold-visa-platinum",
+      "cardName": "Mutual Gold-PB Visa Platinum Credit Card",
+      "issuer": "Public Bank",
+      "issuerId": "pbb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "By invitation only for Public Mutual fundholders. Earns unlimited 0.2% Cash MegaBonus on local and overseas retail purchases, plus an additional 0.3% Mutual Gold Cash Bonus accumulated annually and credited on the cardmember's birthday (capped RM100 for Mutual Gold or RM300 for Mutual Elite/Signature/Platinum/Prestige; annual birthday bonus not modeled in monthly cycle).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "All eligible local and overseas retail (0.2% unlimited)",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.pbebank.com/en/cards/our-cards/mutual-gold-pb-visa-platinum-credit-card/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Mutual Gold-PB Visa Platinum product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "pb-gold-mastercard",
       "cardName": "PB Gold Mastercard Credit Card",
@@ -8916,6 +10668,46 @@
           "url": "https://www.pbebank.com/media/rczb0ouh/pds-credit-card-en.pdf",
           "lastVerified": "2026-12-03",
           "notes": "Current Public Bank credit-card product disclosure."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "pb-platinum-mastercard",
+      "cardName": "PB Platinum Mastercard Credit Card",
+      "issuer": "Public Bank",
+      "issuerId": "pbb-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 1x VIP Point per RM1 eligible retail spend (3-year expiry). Valuation uses official 1 May 2026 PB Preferred Redemption e-Catalogue rate of 12,500 Points = 1,000 Enrich Points at RM0.02/mile (RM0.0016/point).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "All eligible retail spend (1x VIP Point)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "VIP Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.pbebank.com/en/cards/our-cards/pb-platinum-mastercard-credit-card/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official PB Platinum Mastercard product page."
+        },
+        {
+          "url": "https://www.pbebank.com/en/announcements/revision-of-air-miles-redemption-points-in-pb-preferred-redemption-e-catalogue/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official 1 May 2026 air miles conversion: 12,500 Points = 1,000 Enrich Points."
         }
       ]
     },
@@ -9122,6 +10914,240 @@
           "url": "https://www.pbebank.com/media/rczb0ouh/pds-credit-card-en.pdf",
           "lastVerified": "2026-12-03",
           "notes": "Current Public Bank credit-card product disclosure."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "pb-visa-signature",
+      "cardName": "PB Visa Signature Credit Card",
+      "issuer": "Public Bank",
+      "issuerId": "pbb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 2% Cash Back on Dining (MCC 5812/5813/5814) and Online transactions (min RM100 per transaction, capped at RM30/month combined), 3x VIP Points per RM1 on other overseas retail, and 1x VIP Point per RM1 on other retail (plus 10x Green Points on selected Green Category MCCs). VIP Points valued at 12,500 Points = 1,000 Enrich Points @ RM0.02/mile (RM0.0016/point).",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining spend (2%, min RM100/tx, shared RM30 cap)",
+          "ratePercent": 2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 30,
+          "sharedCapGroup": "dining-online-cb",
+          "minTxAmount": 100,
+          "mccInclude": [
+            "5812",
+            "5813",
+            "5814"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online spend (2%, min RM100/tx, shared RM30 cap)",
+          "ratePercent": 2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 30,
+          "sharedCapGroup": "dining-online-cb",
+          "minTxAmount": 100,
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          }
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Other overseas retail spend (3x VIP Points)",
+          "ratePercent": 0.48,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "VIP Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other local retail spend (1x VIP Point)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "VIP Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.pbebank.com/en/cards/our-cards/pb-visa-signature-credit-card/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official PB Visa Signature product page."
+        },
+        {
+          "url": "https://www.pbebank.com/en/announcements/revision-of-air-miles-redemption-points-in-pb-preferred-redemption-e-catalogue/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official 1 May 2026 air miles conversion: 12,500 Points = 1,000 Enrich Points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "pb-world-mastercard",
+      "cardName": "PB World Mastercard Credit Card",
+      "issuer": "Public Bank",
+      "issuerId": "pbb-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Effective 1 May 2026: earns 5x Air Miles Points per RM1 on overseas retail transactions and 1x Air Miles Point per RM1 on local retail transactions (lifetime annual fee waived). Valuation uses official 1 May 2026 PB Preferred Redemption rate of 12,500 Points = 1,000 Enrich Points @ RM0.02/mile (RM0.0016/point).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail transactions (5x Air Miles Points)",
+          "ratePercent": 0.8,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Air Miles Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local retail transactions (1x Air Miles Point)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Air Miles Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.pbebank.com/en/cards/our-cards/pb-world-mastercard-credit-card/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official PB World Mastercard product page."
+        },
+        {
+          "url": "https://www.pbebank.com/en/announcements/revision-of-pb-visa-infinite-pb-world-mastercard-credit-card-benefits/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official 1 May 2026 revision to 5x overseas / 1x local Air Miles Points."
+        },
+        {
+          "url": "https://www.pbebank.com/en/announcements/revision-of-air-miles-redemption-points-in-pb-preferred-redemption-e-catalogue/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official 1 May 2026 conversion: 12,500 Points = 1,000 Enrich Points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "pb-aia-visa-gold",
+      "cardName": "PB-AIA Visa Gold Credit Card",
+      "issuer": "Public Bank",
+      "issuerId": "pbb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 0.2% cash rebate on AIA insurance premiums acquired by PBB at AIA branches (excludes internet/e-commerce and Direct Debit) and unlimited 0.1% Cash MegaBonus on other retail purchases.",
+      "rules": [
+        {
+          "categoryKey": "INSURANCE",
+          "categoryName": "AIA insurance premiums at AIA branches (0.2%)",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "merchantsInclude": [
+            "AIA"
+          ],
+          "mccInclude": [
+            "6300"
+          ],
+          "channels": {
+            "physicalPosOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other retail purchases (0.1% unlimited)",
+          "ratePercent": 0.1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.pbebank.com/media/3rjfqkys/credit-pbb-05122023en.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Public Bank Credit Card Product Disclosure Sheet (PB-AIA Visa Gold)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "pb-petron-visa-gold",
+      "cardName": "PB-Petron Visa Gold Credit Card",
+      "issuer": "Public Bank",
+      "issuerId": "pbb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Tiered cash rebate at Petron service stations (PBB-acquired terminals): <=RM100 0.5%, >RM100–200 1%, >RM200–500 2%, >RM500–800 3%, >RM800 5%, capped at RM50/month combined. Unlimited 0.1% Cash MegaBonus on other local and overseas retail purchases.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petron service stations (5% at >RM800/mo, capped RM50)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 50,
+          "minCycleSpend": 800.01,
+          "lowerTierRate": 3,
+          "tierSpendByCategory": true,
+          "merchantsInclude": [
+            "Petron"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other retail purchases (0.1% unlimited)",
+          "ratePercent": 0.1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.pbebank.com/en/cards/our-cards/pb-petron-visa-gold-credit-card/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official PB-Petron Visa Gold product page (tiered 0.5%–5% Petron cap RM50 + 0.1% other)."
         }
       ]
     },

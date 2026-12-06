@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "pb-world-mastercard",
+  "cardName": "PB World Mastercard Credit Card",
+  "issuer": "Public Bank",
+  "issuerId": "pbb-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Effective 1 May 2026: earns 5x Air Miles Points per RM1 on overseas retail transactions and 1x Air Miles Point per RM1 on local retail transactions (lifetime annual fee waived). Valuation uses official 1 May 2026 PB Preferred Redemption rate of 12,500 Points = 1,000 Enrich Points @ RM0.02/mile (RM0.0016/point).",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail transactions (5x Air Miles Points)",
+      "ratePercent": 0.8,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Air Miles Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local retail transactions (1x Air Miles Point)",
+      "ratePercent": 0.16,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Air Miles Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pbebank.com/en/cards/our-cards/pb-world-mastercard-credit-card/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official PB World Mastercard product page."
+    },
+    {
+      "url": "https://www.pbebank.com/en/announcements/revision-of-pb-visa-infinite-pb-world-mastercard-credit-card-benefits/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official 1 May 2026 revision to 5x overseas / 1x local Air Miles Points."
+    },
+    {
+      "url": "https://www.pbebank.com/en/announcements/revision-of-air-miles-redemption-points-in-pb-preferred-redemption-e-catalogue/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official 1 May 2026 conversion: 12,500 Points = 1,000 Enrich Points."
+    }
+  ]
+}

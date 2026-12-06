@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "pb-visa-signature",
+  "cardName": "PB Visa Signature Credit Card",
+  "issuer": "Public Bank",
+  "issuerId": "pbb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 2% Cash Back on Dining (MCC 5812/5813/5814) and Online transactions (min RM100 per transaction, capped at RM30/month combined), 3x VIP Points per RM1 on other overseas retail, and 1x VIP Point per RM1 on other retail (plus 10x Green Points on selected Green Category MCCs). VIP Points valued at 12,500 Points = 1,000 Enrich Points @ RM0.02/mile (RM0.0016/point).",
+  "rules": [
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining spend (2%, min RM100/tx, shared RM30 cap)",
+      "ratePercent": 2,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 30,
+      "sharedCapGroup": "dining-online-cb",
+      "minTxAmount": 100,
+      "mccInclude": [
+        "5812",
+        "5813",
+        "5814"
+      ]
+    },
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Online spend (2%, min RM100/tx, shared RM30 cap)",
+      "ratePercent": 2,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 30,
+      "sharedCapGroup": "dining-online-cb",
+      "minTxAmount": 100,
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      }
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Other overseas retail spend (3x VIP Points)",
+      "ratePercent": 0.48,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "VIP Points",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other local retail spend (1x VIP Point)",
+      "ratePercent": 0.16,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "VIP Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pbebank.com/en/cards/our-cards/pb-visa-signature-credit-card/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official PB Visa Signature product page."
+    },
+    {
+      "url": "https://www.pbebank.com/en/announcements/revision-of-air-miles-redemption-points-in-pb-preferred-redemption-e-catalogue/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official 1 May 2026 air miles conversion: 12,500 Points = 1,000 Enrich Points."
+    }
+  ]
+}

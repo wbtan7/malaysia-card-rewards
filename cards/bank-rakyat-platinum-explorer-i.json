@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "bank-rakyat-platinum-explorer-i",
+  "cardName": "Bank Rakyat Platinum Explorer Credit Card-i",
+  "issuer": "Bank Rakyat",
+  "issuerId": "bankrakyat-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 5% cashback on Airline Tickets and Hotel Bookings with no minimum spend (capped at RM1,000 per annum; modeled at RM83.33 monthly equivalent), plus 1 Rakyat Reward Point per RM10 (0.1%) on other Shariah-compliant retail.",
+  "rules": [
+    {
+      "categoryKey": "TRAVEL",
+      "categoryName": "Airline tickets & hotel bookings (5%, RM1,000/yr cap)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 83.33,
+      "mccInclude": [
+        "3000-3299",
+        "3501-3999",
+        "4511",
+        "7011"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other Shariah-compliant retail (1 pt / RM10)",
+      "ratePercent": 0.1,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Rakyat Rewards Points",
+        "pointsPerMyr": 0.1,
+        "assumedMyrPerPoint": 0.01
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://brick.bankrakyat.com.my/assets/pdf/cc/TNC_5Percent_ENG.PDF",
+      "lastVerified": "2026-12-06",
+      "notes": "Official 5% Cashback T&C for Platinum Explorer & Platinum Xclusive Explorer (RM1,000/yr cap)."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "bank-rakyat-world-mastercard-i",
+  "cardName": "Bank Rakyat World Mastercard Credit Card-i",
+  "issuer": "Bank Rakyat",
+  "issuerId": "bankrakyat-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 5% cashback on Airline Tickets, Hotel Bookings, and Dining at Restaurants (no minimum spend, capped at RM1,500/year; modeled at RM125/month equivalent), plus 10 Rakyat Reward Points per RM10 (1.0%) on overseas Shariah-compliant retail and 2 Rakyat Reward Points per RM10 (0.2%) on local Shariah-compliant retail (RM0.10 per 10 points).",
+  "rules": [
+    {
+      "categoryKey": "TRAVEL",
+      "categoryName": "Airlines, hotels & dining (5%, RM1,500/yr cap)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 125,
+      "mccInclude": [
+        "3000-3299",
+        "3501-3999",
+        "4511",
+        "7011",
+        "5812",
+        "5814"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995"
+      ]
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas Shariah-compliant retail (10 pts / RM10)",
+      "ratePercent": 1.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Rakyat Rewards Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.01
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local Shariah-compliant retail (2 pts / RM10)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Rakyat Rewards Points",
+        "pointsPerMyr": 0.2,
+        "assumedMyrPerPoint": 0.01
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://brick.bankrakyat.com.my/assets/documents/pds/cards/World/WorldTncEng.pdf",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Bank Rakyat World Mastercard Credit Card-i T&C."
+    }
+  ]
+}

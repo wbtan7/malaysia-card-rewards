@@ -36,3 +36,8 @@ Reviewed 2026-12-03. The lists below are based on the issuer sources cited for e
 - HSBC Amanah Premier Junior Savers Visa Debit Card-i (its disclosure is linked on the issuer page)
 
 No standalone prepaid card was identified in the cited listings.
+
+## 2026-12-06 Catalog Completion
+
+- All 9 reward-bearing HSBC Malaysia & HSBC Amanah consumer credit cards are issuer-verified and merged into `cards/` (`hsbc-live-plus`, `hsbc-travelone`, `hsbc-visa-signature`, `hsbc-platinum-mastercard`, `hsbc-visa-platinum`, `hsbc-premier-travel-mastercard`, `hsbc-premier-world-mastercard`, `hsbc-amanah-mpower-platinum-i`, `hsbc-amanah-premier-world-i`).
+- Deferred / excluded (1/10): **HSBC Amanah MPower Credit Card-i** (entry-level lifetime annual-fee-waived basic card without the MPower Platinum cashback tiers; no zero-rate placeholder added).

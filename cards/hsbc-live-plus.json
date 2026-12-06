@@ -1,0 +1,168 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "hsbc-live-plus",
+  "cardName": "HSBC Live+ Credit Card",
+  "issuer": "HSBC Bank Malaysia",
+  "issuerId": "hsbc-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Tiered lifestyle cashback on Dining, Shopping, and Entertainment: 5% at RM5,000+ monthly eligible spend (2% at RM2,500\u2013RM4,999.99, 1% below RM2,500), capped at RM30 per category per month. Unlimited 0.5% cashback on other overseas spend and 0.2% on other domestic spend.",
+  "rules": [
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining (5% at RM5,000+ spend, capped RM30/mo)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 30,
+      "minCycleSpend": 5000,
+      "lowerTierRate": 2,
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5813",
+        "5814"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Shopping \u2014 clothing, sporting goods & department stores (5% at RM5,000+, cap RM30)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 30,
+      "minCycleSpend": 5000,
+      "lowerTierRate": 2,
+      "mccInclude": [
+        "5311",
+        "5611",
+        "5621",
+        "5631",
+        "5641",
+        "5651",
+        "5655",
+        "5661",
+        "5691",
+        "5699",
+        "5941",
+        "5948"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Entertainment \u2014 cinemas & streaming (5% at RM5,000+, cap RM30)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 30,
+      "minCycleSpend": 5000,
+      "lowerTierRate": 2,
+      "mccInclude": [
+        "4899",
+        "5815",
+        "7832"
+      ],
+      "merchantsInclude": [
+        "Netflix",
+        "Disney+",
+        "Spotify",
+        "GSC",
+        "TGV"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Other overseas spend (0.5% unlimited)",
+      "ratePercent": 0.5,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Other domestic retail (0.2% unlimited)",
+      "ratePercent": 0.2,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.hsbc.com.my/credit-cards/products/liveplus/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official HSBC Live+ Credit Card product page (5%/2%/1% tiered RM30 cap per category, 0.5% overseas, 0.2% local)."
+    },
+    {
+      "url": "https://sp.hsbc.com.my/cc-apply-online/pdfs/linked/terms-and-conditions-for-hsbc-live-credit-card-programme.pdf",
+      "lastVerified": "2026-12-06",
+      "notes": "Official HSBC Live+ Credit Card Programme T&C."
+    }
+  ]
+}

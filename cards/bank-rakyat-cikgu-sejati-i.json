@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "bank-rakyat-cikgu-sejati-i",
+  "cardName": "Bank Rakyat Cikgu Sejati Credit Card-i",
+  "issuer": "Bank Rakyat",
+  "issuerId": "bankrakyat-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Special edition Credit Card-i for teachers. Earns 5% cashback at petrol stations, bookstores, hotels, and stationery stores nationwide (capped RM50/month or RM600/year), plus 1 Rakyat Reward Point per RM10 (RM0.10 per 10 points = 0.1%) on other Shariah-compliant retail.",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Petrol, bookstores, hotels & stationery (5%, capped RM50/mo)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 50,
+      "mccInclude": [
+        "5541",
+        "5542",
+        "5942",
+        "5943",
+        "7011"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other Shariah-compliant retail (1 pt / RM10)",
+      "ratePercent": 0.1,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Rakyat Rewards Points",
+        "pointsPerMyr": 0.1,
+        "assumedMyrPerPoint": 0.01
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://brick.bankrakyat.com.my/assets/pdf/cc/PDS_CRE_CRD_%28ENG%29_V13.pdf",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Bank Rakyat Credit Card-i PDS (Cikgu Sejati 5% cashback cap RM50/month)."
+    }
+  ]
+}
