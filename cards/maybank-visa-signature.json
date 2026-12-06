@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-visa-signature",
+  "cardName": "Maybank Visa Signature",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "5% cashback on domestic petrol and groceries everyday (capped at RM88/month; no TreatsPoints on petrol & groceries). Earns 5X TreatsPoints overseas and 1X TreatsPoint on other local retail. TreatsPoints convertible at 500 TP = RM1 (20,000 TP = 1,000 air miles).",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Domestic petrol & groceries cashback (5%, cap RM88/mo)",
+      "ratePercent": 5.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5541",
+        "5542",
+        "5411",
+        "5422",
+        "5441",
+        "5451",
+        "5462",
+        "5499"
+      ],
+      "monthlyCap": 88.0
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail (5X TreatsPoints/RM)",
+      "ratePercent": 1.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "5541",
+        "5542",
+        "5411",
+        "5422",
+        "5441",
+        "5451",
+        "5462",
+        "5499"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local non-petrol/grocery retail (1X TreatsPoint/RM)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "5541",
+        "5542",
+        "5411",
+        "5422",
+        "5441",
+        "5451",
+        "5462",
+        "5499"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_visa_signature.page",
+      "notes": "5% domestic petrol & groceries cashback (cap RM88/mo); 5X TreatsPoints overseas; 1X local retail.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/Maybank_Visa_Signature-CashRebate_TnC.pdf",
+      "notes": "Official Cash Rebate Terms & Conditions.",
+      "lastVerified": "2026-12-05"
+    }
+  ],
+  "maxMonthlyCashbackCap": 88.0
+}

@@ -1,0 +1,131 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-ikhwan-amex-platinum-i",
+  "cardName": "Maybank Islamic Ikhwan American Express Platinum Credit Card-i",
+  "issuer": "Maybank Islamic",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "AMEX",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "8% cashback on online retail spend capped at RM50/month in regular months and RM100/month during Ramadhan and Syawal. Also earns 2X TreatsPoints on selected retail (1X on petrol, utilities, education, takaful). Shariah-compliant.",
+  "rules": [
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Online retail cashback (8%, cap RM50/mo; RM100 Ramadhan/Syawal)",
+      "ratePercent": 8.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4900"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      },
+      "monthlyCap": 50.0
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail (2X TreatsPoints/RM)",
+      "ratePercent": 0.4,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299",
+        "5541",
+        "5542"
+      ],
+      "matchAllRetail": true
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Petrol, utilities, education & takaful (1X TreatsPoint/RM)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299",
+        "5541",
+        "5542"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/islamic_ikhwan_amex_platinum_card_i.page",
+      "notes": "8% cashback on online spend up to RM100 (Ramadhan/Syawal; RM50 regular months) + TreatsPoints.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/tc-amex-ikhwan-cashback.pdf",
+      "notes": "Official Cash Back Terms & Conditions.",
+      "lastVerified": "2026-12-05"
+    }
+  ],
+  "maxMonthlyCashbackCap": 50.0
+}

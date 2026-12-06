@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-the-platinum-card",
+  "cardName": "The Platinum Card (American Express Charge Card)",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "AMEX",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "American Express Platinum Charge Card (full balance due monthly; modeled as CREDIT in schema v1.1.0). Earns 5X Membership Rewards points per RM1 locally and overseas (1X on utilities, education, EzyPay, insurance). Points never expire. Valued at 7,000 MR = 1,000 air miles (RM0.02/mile = RM0.002857/pt).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local & overseas eligible retail (5X Membership Rewards/RM)",
+      "ratePercent": 1.4285,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Membership Rewards Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.002857
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ],
+      "matchAllRetail": true
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Utilities, education, EzyPay & insurance (1X MR/RM)",
+      "ratePercent": 0.2857,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Membership Rewards Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002857
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/charge/the_platinum_card.page",
+      "notes": "5X Membership Rewards points per RM1 spent; 7,000 MR = 1,000 Enrich/KrisFlyer/AirAsia miles.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/maybank.html",
+      "notes": "Official Enrich partner rate: 7,000 MR = 1,000 Enrich Points.",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-amex-platinum-credit",
+  "cardName": "Maybank American Express Platinum Credit Card",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "AMEX",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 5X Membership Rewards points on groceries, telecommunications, selected cineplexes and participating bookstores (capped at RM500 per transaction per Maybank terms), and 1X MR on other eligible retail. Valued at 12,500 MR = 1,000 air miles (RM0.0016/pt).",
+  "rules": [
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Groceries, telco, selected cinemas & bookstores (5X MR/RM)",
+      "ratePercent": 0.8,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Membership Rewards Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5411",
+        "5422",
+        "5441",
+        "5451",
+        "5462",
+        "5499",
+        "4812",
+        "4814",
+        "5942",
+        "5994",
+        "7832"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail (1X Membership Rewards/RM)",
+      "ratePercent": 0.16,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Membership Rewards Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/american_express_platinum_credit_card.page",
+      "notes": "5X Membership Rewards on groceries, telco, selected cineplexes & bookstores (capped at RM500/txn); 1X other retail.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/AMEXplat_FAQ.pdf",
+      "notes": "Product FAQ confirming 5X MR categories.",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

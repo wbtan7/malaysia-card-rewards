@@ -1,0 +1,159 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-shopee-visa-platinum",
+  "cardName": "Maybank Shopee Visa Platinum Credit Card",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns Shopee Coins (100 Shopee Coins = RM1, capped at 5,000 coins / RM50 per month): 4X on Shopee, 2X on dining, entertainment and contactless (boosted to 5X on Shopee PayDay 28th & special campaign days like 9.9, 11.11, 12.12, CNY, Raya), and 1X on other retail.",
+  "rules": [
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Shopee purchases (4X Shopee Coins/RM; 5X on special days)",
+      "ratePercent": 4.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Shopee Coins",
+        "pointsPerMyr": 4,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "merchantsInclude": [
+        "Shopee"
+      ],
+      "channels": {
+        "onlineOnly": true
+      },
+      "monthlyCap": 50.0,
+      "sharedCapGroup": "shopee_coins"
+    },
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining, entertainment & contactless (2X Shopee Coins/RM; 5X on special days)",
+      "ratePercent": 2.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Shopee Coins",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5813",
+        "5814",
+        "7832",
+        "7841",
+        "7922",
+        "7929",
+        "7996",
+        "7998",
+        "7999"
+      ],
+      "monthlyCap": 50.0,
+      "sharedCapGroup": "shopee_coins"
+    },
+    {
+      "categoryKey": "CONTACTLESS",
+      "categoryName": "Contactless retail (2X Shopee Coins/RM; 5X on special days)",
+      "ratePercent": 2.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Shopee Coins",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": true
+      },
+      "monthlyCap": 50.0,
+      "sharedCapGroup": "shopee_coins"
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail (1X Shopee Coin/RM)",
+      "ratePercent": 1.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Shopee Coins",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true,
+      "monthlyCap": 50.0,
+      "sharedCapGroup": "shopee_coins"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/mbb-shopee-card.page",
+      "notes": "Up to 5X Shopee Coins on Shopee, dining, entertainment & contactless (28th & special days); standard 4X/2X/1X.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/shopee-visa-pds.pdf",
+      "notes": "Product Disclosure Sheet (Sep 2026).",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

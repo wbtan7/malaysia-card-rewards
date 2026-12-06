@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-world-elite-mastercard-ikhwan",
+  "cardName": "Maybank Islamic World Elite Mastercard Ikhwan",
+  "issuer": "Maybank Islamic",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Shariah-compliant World Elite Mastercard earning 25 TreatsPoints per RM5 overseas (5X) and 10 TreatsPoints per RM5 local (2X); 1X on utilities, education, EzyPay and takaful. Valued at 12,500 TP = 1,000 air miles (RM0.0016/TP).",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail (25 TreatsPoints per RM5 / 5X per RM1)",
+      "ratePercent": 0.8,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "spendIncrementMyr": 5.0
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local eligible retail (10 TreatsPoints per RM5 / 2X per RM1)",
+      "ratePercent": 0.32,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ],
+      "matchAllRetail": true,
+      "spendIncrementMyr": 5.0
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Utilities, education, EzyPay & takaful (1X TreatsPoint/RM)",
+      "ratePercent": 0.16,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/world-elite-mastercard-ikhwan.page",
+      "notes": "25 TreatsPoints per RM5 overseas, 10 TreatsPoints per RM5 local, 1X utilities/education/takaful.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/announcement/2024/world-mc-upgrade-tnc.pdf",
+      "notes": "World Elite Mastercard upgrade FAQ confirming 10 TP/RM5 local and 25 TP/RM5 overseas.",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

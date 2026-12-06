@@ -1,0 +1,201 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-mercedes-benz-visa-infinite",
+  "cardName": "Maybank Mercedes-Benz Card",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "10X TreatsPoints at authorised Mercedes-Benz Autohaus in Malaysia, 3% domestic petrol cashback capped at RM50/month, 5X TreatsPoints overseas, 2X local retail, 1X utilities/petrol/education/EzyPay/insurance. Valued at 12,500 TP = 1,000 air miles (RM0.0016/TP).",
+  "rules": [
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Authorised Mercedes-Benz Autohaus Malaysia (10X TreatsPoints/RM)",
+      "ratePercent": 1.6,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 10,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "merchantsInclude": [
+        "Mercedes-Benz",
+        "Cycle & Carriage",
+        "Hap Seng Star"
+      ]
+    },
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Domestic petrol cashback (3%, cap RM50/mo)",
+      "ratePercent": 3.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5541",
+        "5542"
+      ],
+      "monthlyCap": 50.0
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail (5X TreatsPoints/RM)",
+      "ratePercent": 0.8,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299",
+        "5541",
+        "5542"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local eligible retail (2X TreatsPoints/RM)",
+      "ratePercent": 0.32,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299",
+        "5541",
+        "5542"
+      ],
+      "matchAllRetail": true
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Utilities, petrol, education, EzyPay & insurance (1X TreatsPoint/RM)",
+      "ratePercent": 0.16,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299",
+        "5541",
+        "5542"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/promotions/maybank_cards/mercedes-benz-card.page",
+      "notes": "10X TP at Mercedes-Benz Autohaus, 3% domestic petrol cashback (cap RM50/mo), 5X overseas, 2X local, 1X utilities/edu/insurance.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2025/january/airmiles-revision.page",
+      "notes": "12,500 TreatsPoints = 1,000 Enrich/KrisFlyer/Asia Miles.",
+      "lastVerified": "2026-12-05"
+    }
+  ],
+  "maxMonthlyCashbackCap": 50.0
+}

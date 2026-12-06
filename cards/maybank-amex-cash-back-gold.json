@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-amex-cash-back-gold",
+  "cardName": "Maybank American Express Cash Back Gold Credit Card",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "AMEX",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 1.5% cashback on eligible overseas spend and 1% cashback on eligible domestic spend, with no monthly cashback cap. Excludes government bodies, JomPAY, FPX, MyCDD and e-wallet reloads.",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail cashback (1.5%, uncapped)",
+      "ratePercent": 1.5,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Domestic retail cashback (1%, uncapped)",
+      "ratePercent": 1.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/amex_cash_back_gold.page",
+      "notes": "1.5% overseas cashback and 1% domestic cashback with no cap.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/WebBank/GRCC-CashBack-TnC.pdf",
+      "notes": "Official Cash Back Terms & Conditions.",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

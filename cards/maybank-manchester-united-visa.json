@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-manchester-united-visa",
+  "cardName": "Maybank Manchester United Visa Card",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 10X TreatsPoints at United Direct Online Megastore (manutd.com), 5X TreatsPoints on groceries, and 1X on other eligible retail (plus 5X bonus on UK match days when Manchester United wins a Premier League match).",
+  "rules": [
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "United Direct Online Megastore (10X TreatsPoints/RM)",
+      "ratePercent": 2.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 10,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "merchantsInclude": [
+        "United Direct",
+        "manutd.com"
+      ],
+      "channels": {
+        "onlineOnly": true
+      }
+    },
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Groceries (5X TreatsPoints/RM)",
+      "ratePercent": 1.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5411",
+        "5422",
+        "5441",
+        "5451",
+        "5462",
+        "5499"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail (1X TreatsPoint/RM)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_manchester_united_visa_card.page",
+      "notes": "10X TreatsPoints at United Direct Online Megastore, 5X on groceries, 5X on MU Premier League win days, 1X other retail.",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

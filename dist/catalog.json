@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-06T06:22:09Z",
-  "cardCount": 215,
+  "generatedAt": "2026-12-06T06:27:12Z",
+  "cardCount": 248,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -13254,6 +13254,459 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-2-premier-reserve-amex",
+      "cardName": "Maybank 2 Cards Premier Reserve American Express",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "AMEX",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Effective 1 June 2026: 10X TreatsPoints overseas, 5X local dining (MCC 5811-5814), 3X local retail, 1X utilities/education/EzyPay/insurance. Valued at 12,500 TP = 1,000 air miles (RM0.02/mile = RM0.0016/TP). Excludes government, JomPAY, FPX, MyCDD, e-wallet reloads, and overseas professional services/trading.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (10X TreatsPoints/RM)",
+          "ratePercent": 1.6,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Local dining (5X TreatsPoints/RM)",
+          "ratePercent": 0.8,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local eligible retail (3X TreatsPoints/RM)",
+          "ratePercent": 0.48,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities, education, EzyPay & insurance (1X TreatsPoint/RM)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_2_cards_premier.page",
+          "notes": "Effective 1 June 2026: 10X overseas, 5X local dining, 3X local retail, 1X utilities/education/insurance.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2026/may/benefits-revision-for-maybank-2-cards-premier.page",
+          "notes": "Official May 2026 benefit revision notice.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2025/january/airmiles-revision.page",
+          "notes": "12,500 TreatsPoints = 1,000 Enrich/KrisFlyer/Asia Miles.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-2-premier-visa-infinite",
+      "cardName": "Maybank 2 Cards Premier Visa Infinite",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Companion Visa Infinite card in the Maybank 2 Cards Premier bundle: 5X TreatsPoints overseas, 2X local retail, 1X utilities/education/EzyPay/insurance. Valued at 12,500 TP = 1,000 air miles (RM0.0016/TP).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X TreatsPoints/RM)",
+          "ratePercent": 0.8,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local eligible retail (2X TreatsPoints/RM)",
+          "ratePercent": 0.32,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities, education, EzyPay & insurance (1X TreatsPoint/RM)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_2_cards_premier.page",
+          "notes": "5X overseas, 2X local retail, 1X utilities/education/EzyPay/insurance.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2025/january/airmiles-revision.page",
+          "notes": "12,500 TreatsPoints = 1,000 Enrich/KrisFlyer/Asia Miles.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-2-gold-amex",
+      "cardName": "Maybank 2 Gold American Express",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "AMEX",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "5% weekend cashback on all eligible retail (capped at RM50/month per Principal Cardmember; excludes government, utilities, JomPAY, FPX, MyCDD, e-wallet reloads). 5X TreatsPoints on weekdays (1X on utilities, petrol, education, EzyPay, insurance). TreatsPoints valued at standard 500 TP = RM1 (air miles conversion: 20,000 TP = 1,000 miles).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Weekend retail cashback (5%, cap RM50/mo)",
+          "ratePercent": 5.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4900"
+          ],
+          "matchAllRetail": true,
+          "daysOfWeek": [
+            "SAT",
+            "SUN"
+          ],
+          "monthlyCap": 50.0
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Weekday eligible retail (5X TreatsPoints/RM)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299",
+            "5541",
+            "5542"
+          ],
+          "matchAllRetail": true,
+          "daysOfWeek": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities, petrol, education, EzyPay & insurance (1X TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299",
+            "5541",
+            "5542"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_2_gold_card.page",
+          "notes": "5% weekend cashback capped at RM50/month; 5X TreatsPoints on weekdays; 1X utilities/petrol/education/EzyPay/insurance.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard TreatsPoints reference of 500 TP = RM1 (20,000 TP = 1,000 air miles).",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 50.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "maybank-2-gold-mastercard",
       "cardName": "Maybank 2 Gold Mastercard (Companion Card)",
@@ -13370,6 +13823,145 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-2-platinum-amex",
+      "cardName": "Maybank 2 Platinum American Express",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "AMEX",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "5% weekend cashback on all eligible retail (capped at RM50/month per Principal Cardmember). 5X TreatsPoints on weekdays (1X on utilities, petrol, education, EzyPay, insurance). TreatsPoints valued at standard 500 TP = RM1 (air miles conversion: 20,000 TP = 1,000 miles).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Weekend retail cashback (5%, cap RM50/mo)",
+          "ratePercent": 5.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4900"
+          ],
+          "matchAllRetail": true,
+          "daysOfWeek": [
+            "SAT",
+            "SUN"
+          ],
+          "monthlyCap": 50.0
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Weekday eligible retail (5X TreatsPoints/RM)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299",
+            "5541",
+            "5542"
+          ],
+          "matchAllRetail": true,
+          "daysOfWeek": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities, petrol, education, EzyPay & insurance (1X TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299",
+            "5541",
+            "5542"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_2_platinum_card.page",
+          "notes": "5% weekend cashback capped at RM50/month; 5X TreatsPoints on weekdays; 1X utilities/petrol/education/EzyPay/insurance.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
+          "notes": "Standard TreatsPoints reference of 500 TP = RM1 (20,000 TP = 1,000 air miles).",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 50.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "maybank-2-platinum-mastercard",
       "cardName": "Maybank 2 Platinum Mastercard (Companion Card)",
@@ -13483,6 +14075,650 @@
           "lastVerified": "2026-12-03"
         }
       ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-amex-cash-back-gold",
+      "cardName": "Maybank American Express Cash Back Gold Credit Card",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "AMEX",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 1.5% cashback on eligible overseas spend and 1% cashback on eligible domestic spend, with no monthly cashback cap. Excludes government bodies, JomPAY, FPX, MyCDD and e-wallet reloads.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail cashback (1.5%, uncapped)",
+          "ratePercent": 1.5,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Domestic retail cashback (1%, uncapped)",
+          "ratePercent": 1.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/amex_cash_back_gold.page",
+          "notes": "1.5% overseas cashback and 1% domestic cashback with no cap.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/WebBank/GRCC-CashBack-TnC.pdf",
+          "notes": "Official Cash Back Terms & Conditions.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-amex-charge",
+      "cardName": "Maybank American Express Charge Card",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "AMEX",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "American Express Charge Card (full balance due monthly; modeled as CREDIT in schema v1.1.0). Earns 2X Membership Rewards points per RM1 (1X on utilities, education, EzyPay, insurance). Points never expire. Valued at 12,500 MR = 1,000 air miles (RM0.0016/pt).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (2X Membership Rewards/RM)",
+          "ratePercent": 0.32,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Membership Rewards Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities, education, EzyPay & insurance (1X MR/RM)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Membership Rewards Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/charge/american_express_card.page",
+          "notes": "2X Membership Rewards points per RM1 spent; 1X on utilities/education/EzyPay/insurance.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/maybank.html",
+          "notes": "12,500 Membership Rewards = 1,000 Enrich Points.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-amex-gold-charge",
+      "cardName": "Maybank American Express Gold Card",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "AMEX",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "American Express Gold Charge Card (full balance due monthly; modeled as CREDIT in schema v1.1.0). Effective 14 August 2026: 10% cashback on streaming, Grab (excl. e-wallet top-up) and GSC/TGV movies capped at RM30/mo; 3X Membership Rewards overseas, 2X local, 1X utilities/education/EzyPay/insurance.",
+      "rules": [
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Selected streaming, Grab & movies cashback (10%, cap RM30/mo)",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4899",
+            "5815",
+            "5816",
+            "5817",
+            "5818",
+            "7832"
+          ],
+          "merchantsInclude": [
+            "Netflix",
+            "Spotify",
+            "Viu",
+            "Disney+",
+            "YouTube",
+            "Amazon Prime",
+            "iQIYI",
+            "WeTV",
+            "Grab",
+            "GSC",
+            "TGV"
+          ],
+          "monthlyCap": 30.0
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (3X Membership Rewards/RM)",
+          "ratePercent": 0.48,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Membership Rewards Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local eligible retail (2X Membership Rewards/RM)",
+          "ratePercent": 0.32,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Membership Rewards Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities, education, EzyPay & insurance (1X MR/RM)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Membership Rewards Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/charge/american_express_gold_card.page",
+          "notes": "Effective 14 Aug 2026: 10% cashback on streaming/Grab/GSC/TGV (cap RM30/mo), 3X MR overseas, 2X MR local, 1X utilities/edu/insurance.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2026/july/amex-gold-chargecard-benefits.page",
+          "notes": "Official July 2026 enhancement notice.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 30.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-amex-platinum-credit",
+      "cardName": "Maybank American Express Platinum Credit Card",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "AMEX",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5X Membership Rewards points on groceries, telecommunications, selected cineplexes and participating bookstores (capped at RM500 per transaction per Maybank terms), and 1X MR on other eligible retail. Valued at 12,500 MR = 1,000 air miles (RM0.0016/pt).",
+      "rules": [
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries, telco, selected cinemas & bookstores (5X MR/RM)",
+          "ratePercent": 0.8,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Membership Rewards Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499",
+            "4812",
+            "4814",
+            "5942",
+            "5994",
+            "7832"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1X Membership Rewards/RM)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Membership Rewards Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/american_express_platinum_credit_card.page",
+          "notes": "5X Membership Rewards on groceries, telco, selected cineplexes & bookstores (capped at RM500/txn); 1X other retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/AMEXplat_FAQ.pdf",
+          "notes": "Product FAQ confirming 5X MR categories.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-cash-back-mastercard-platinum",
+      "cardName": "Maybank Cash Back Mastercard Platinum",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "With RM1,500 minimum posted retail spend per statement: 8% cashback on digital lifestyle (cap RM18), dining (cap RM18), and online entertainment (cap RM18), total up to RM54/month; 0.2% on other retail and below RM1,500. Statement cashback total is rounded down to whole ringgit.",
+      "rules": [
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Digital lifestyle cashback (8% with RM1,500 spend, cap RM18/mo)",
+          "ratePercent": 8.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minCycleSpend": 1500.0,
+          "lowerTierRate": 0.2,
+          "monthlyCap": 18.0,
+          "mccInclude": [
+            "4814",
+            "5734",
+            "5815",
+            "5816",
+            "5817",
+            "5818"
+          ],
+          "channels": {
+            "onlineOnly": true
+          }
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining cashback (8% with RM1,500 spend, cap RM18/mo)",
+          "ratePercent": 8.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minCycleSpend": 1500.0,
+          "lowerTierRate": 0.2,
+          "monthlyCap": 18.0,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Online entertainment cashback (8% with RM1,500 spend, cap RM18/mo)",
+          "ratePercent": 8.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minCycleSpend": 1500.0,
+          "lowerTierRate": 0.2,
+          "monthlyCap": 18.0,
+          "mccInclude": [
+            "7832",
+            "7841",
+            "7922",
+            "7929",
+            "7996",
+            "7998",
+            "7999",
+            "4899"
+          ],
+          "channels": {
+            "onlineOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail cashback (0.2%)",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/cashback-mastercard-platinum.page",
+          "notes": "Up to 8% cashback on digital lifestyle, dining & online entertainment (RM18 cap each) with RM1,500 monthly spend.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/cashback-mcard-platinum-tnc.pdf",
+          "notes": "Official Cash Back Terms & Conditions.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "minMonthlySpend": 1500.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-fc-barcelona-visa-signature",
+      "cardName": "Maybank FC Barcelona Visa Signature",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "1% cashback on all eligible retail purchases all year long, capped at RM50 per month. Excludes government bodies, utilities and e-wallet reloads. Not eligible for TreatsPoints.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "All eligible retail cashback (1%, cap RM50/mo)",
+          "ratePercent": 1.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4900"
+          ],
+          "matchAllRetail": true,
+          "monthlyCap": 50.0
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_fc_barcelona_visa_signature.page",
+          "notes": "1% cashback for all purchases all year long, capped at RM50/month.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/barcelona-visa-pds.pdf",
+          "notes": "Product Disclosure Sheet (Sep 2026) confirming 1% cashback.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 50.0
     },
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -13665,6 +14901,258 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-manchester-united-visa",
+      "cardName": "Maybank Manchester United Visa Card",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 10X TreatsPoints at United Direct Online Megastore (manutd.com), 5X TreatsPoints on groceries, and 1X on other eligible retail (plus 5X bonus on UK match days when Manchester United wins a Premier League match).",
+      "rules": [
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "United Direct Online Megastore (10X TreatsPoints/RM)",
+          "ratePercent": 2.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "merchantsInclude": [
+            "United Direct",
+            "manutd.com"
+          ],
+          "channels": {
+            "onlineOnly": true
+          }
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries (5X TreatsPoints/RM)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1X TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_manchester_united_visa_card.page",
+          "notes": "10X TreatsPoints at United Direct Online Megastore, 5X on groceries, 5X on MU Premier League win days, 1X other retail.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-manchester-united-visa-infinite",
+      "cardName": "Maybank Manchester United Visa Infinite",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5X TreatsPoints overseas, 2X local retail (plus 5X on UK match days when Manchester United wins a Premier League match), and 1X on utilities, education, EzyPay and insurance. Valued at 12,500 TP = 1,000 air miles (RM0.0016/TP).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X TreatsPoints/RM)",
+          "ratePercent": 0.8,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local eligible retail (2X TreatsPoints/RM)",
+          "ratePercent": 0.32,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities, education, EzyPay & insurance (1X TreatsPoint/RM)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_manchester_united_visa_infinite.page",
+          "notes": "Up to 5X TreatsPoints overseas, 2X local, 5X on MU win days, 1X utilities/edu/insurance.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2025/january/airmiles-revision.page",
+          "notes": "12,500 TreatsPoints = 1,000 Enrich/KrisFlyer/Asia Miles.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "maybank-mastercard-classic",
       "cardName": "Maybank Mastercard Classic",
@@ -13785,6 +15273,876 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-mastercard-platinum",
+      "cardName": "Maybank Mastercard Platinum",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 2X TreatsPoints on overseas spend (and 2X during cardholder's birthday month), 1X on local retail and on utilities, petrol, education, EzyPay and insurance. Standard reference 500 TP = RM1 (20,000 TP = 1,000 air miles).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (2X TreatsPoints/RM)",
+          "ratePercent": 0.4,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299",
+            "5541",
+            "5542"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local eligible retail (1X TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_mastercard_platinum.page",
+          "notes": "2X TreatsPoints overseas & birthday month; 1X local retail and utilities/petrol/edu/insurance.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-mercedes-benz-visa-infinite",
+      "cardName": "Maybank Mercedes-Benz Card",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "10X TreatsPoints at authorised Mercedes-Benz Autohaus in Malaysia, 3% domestic petrol cashback capped at RM50/month, 5X TreatsPoints overseas, 2X local retail, 1X utilities/petrol/education/EzyPay/insurance. Valued at 12,500 TP = 1,000 air miles (RM0.0016/TP).",
+      "rules": [
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Authorised Mercedes-Benz Autohaus Malaysia (10X TreatsPoints/RM)",
+          "ratePercent": 1.6,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "merchantsInclude": [
+            "Mercedes-Benz",
+            "Cycle & Carriage",
+            "Hap Seng Star"
+          ]
+        },
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Domestic petrol cashback (3%, cap RM50/mo)",
+          "ratePercent": 3.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "monthlyCap": 50.0
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X TreatsPoints/RM)",
+          "ratePercent": 0.8,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299",
+            "5541",
+            "5542"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local eligible retail (2X TreatsPoints/RM)",
+          "ratePercent": 0.32,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299",
+            "5541",
+            "5542"
+          ],
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities, petrol, education, EzyPay & insurance (1X TreatsPoint/RM)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299",
+            "5541",
+            "5542"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/promotions/maybank_cards/mercedes-benz-card.page",
+          "notes": "10X TP at Mercedes-Benz Autohaus, 3% domestic petrol cashback (cap RM50/mo), 5X overseas, 2X local, 1X utilities/edu/insurance.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2025/january/airmiles-revision.page",
+          "notes": "12,500 TreatsPoints = 1,000 Enrich/KrisFlyer/Asia Miles.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 50.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-myimpact-visa-signature",
+      "cardName": "Maybank myimpact Visa Signature Credit Card",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Effective 1 January 2026: earns 8% cashback on ESG-friendly categories (capped at RM35/mo) and 0.5% cashback on contactless spend (capped at RM35/mo), total RM70/mo. TreatsPoints discontinued. Excludes petrol, airlines, government, JomPAY, utilities and e-wallet reloads.",
+      "rules": [
+        {
+          "categoryKey": "TRANSPORT",
+          "categoryName": "ESG-friendly categories cashback (8%, cap RM35/mo)",
+          "ratePercent": 8.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542",
+            "4900"
+          ],
+          "mccInclude": [
+            "4111",
+            "4112",
+            "4121",
+            "4131",
+            "5552",
+            "5940",
+            "5941",
+            "7997",
+            "8211",
+            "8220",
+            "8299"
+          ],
+          "monthlyCap": 35.0
+        },
+        {
+          "categoryKey": "CONTACTLESS",
+          "categoryName": "Contactless / Apple Pay / Google Pay / Samsung Pay cashback (0.5%, cap RM35/mo)",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542",
+            "4900"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": true
+          },
+          "monthlyCap": 35.0
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/impact-visa-signature.page",
+          "notes": "8% cashback on ESG-friendly spend (cap RM35/mo) and 0.5% on contactless spend (cap RM35/mo).",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2025/december/myimpact-creditcards-feature-updates.page",
+          "notes": "Effective 1 January 2026: TreatsPoints discontinued on myimpact cards.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 70.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-petronas-visa-gold",
+      "cardName": "Maybank PETRONAS Visa Gold",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 8X TreatsPoints on weekends and 5X on weekdays at PETRONAS service stations, 8X on groceries every weekend, and 1X on other eligible retail. No TreatsPoints at non-PETRONAS petrol stations.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "PETRONAS weekend spend (8X TreatsPoints/RM)",
+          "ratePercent": 1.6,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "merchantsInclude": [
+            "PETRONAS",
+            "Setel"
+          ],
+          "daysOfWeek": [
+            "SAT",
+            "SUN"
+          ]
+        },
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "PETRONAS weekday spend (5X TreatsPoints/RM)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "merchantsInclude": [
+            "PETRONAS",
+            "Setel"
+          ],
+          "daysOfWeek": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Weekend groceries (8X TreatsPoints/RM)",
+          "ratePercent": 1.6,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499"
+          ],
+          "daysOfWeek": [
+            "SAT",
+            "SUN"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1X TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/petronas_maybank_visa.page",
+          "notes": "8X TreatsPoints weekend / 5X weekday at PETRONAS; 8X weekend groceries; 1X other retail.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-petronas-visa-platinum",
+      "cardName": "Maybank PETRONAS Visa Platinum",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 8X TreatsPoints on weekends and 5X on weekdays at PETRONAS service stations, 8X on groceries every weekend, and 1X on other eligible retail. No TreatsPoints at non-PETRONAS petrol stations.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "PETRONAS weekend spend (8X TreatsPoints/RM)",
+          "ratePercent": 1.6,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "merchantsInclude": [
+            "PETRONAS",
+            "Setel"
+          ],
+          "daysOfWeek": [
+            "SAT",
+            "SUN"
+          ]
+        },
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "PETRONAS weekday spend (5X TreatsPoints/RM)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "merchantsInclude": [
+            "PETRONAS",
+            "Setel"
+          ],
+          "daysOfWeek": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Weekend groceries (8X TreatsPoints/RM)",
+          "ratePercent": 1.6,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499"
+          ],
+          "daysOfWeek": [
+            "SAT",
+            "SUN"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1X TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/petronas_maybank_platinum_visa.page",
+          "notes": "8X TreatsPoints weekend / 5X weekday at PETRONAS; 8X weekend groceries; 1X other retail.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-shopee-visa-platinum",
+      "cardName": "Maybank Shopee Visa Platinum Credit Card",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns Shopee Coins (100 Shopee Coins = RM1, capped at 5,000 coins / RM50 per month): 4X on Shopee, 2X on dining, entertainment and contactless (boosted to 5X on Shopee PayDay 28th & special campaign days like 9.9, 11.11, 12.12, CNY, Raya), and 1X on other retail.",
+      "rules": [
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Shopee purchases (4X Shopee Coins/RM; 5X on special days)",
+          "ratePercent": 4.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Shopee Coins",
+            "pointsPerMyr": 4,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "merchantsInclude": [
+            "Shopee"
+          ],
+          "channels": {
+            "onlineOnly": true
+          },
+          "monthlyCap": 50.0,
+          "sharedCapGroup": "shopee_coins"
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining, entertainment & contactless (2X Shopee Coins/RM; 5X on special days)",
+          "ratePercent": 2.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Shopee Coins",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814",
+            "7832",
+            "7841",
+            "7922",
+            "7929",
+            "7996",
+            "7998",
+            "7999"
+          ],
+          "monthlyCap": 50.0,
+          "sharedCapGroup": "shopee_coins"
+        },
+        {
+          "categoryKey": "CONTACTLESS",
+          "categoryName": "Contactless retail (2X Shopee Coins/RM; 5X on special days)",
+          "ratePercent": 2.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Shopee Coins",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": true
+          },
+          "monthlyCap": 50.0,
+          "sharedCapGroup": "shopee_coins"
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1X Shopee Coin/RM)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Shopee Coins",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "monthlyCap": 50.0,
+          "sharedCapGroup": "shopee_coins"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/mbb-shopee-card.page",
+          "notes": "Up to 5X Shopee Coins on Shopee, dining, entertainment & contactless (28th & special days); standard 4X/2X/1X.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/shopee-visa-pds.pdf",
+          "notes": "Product Disclosure Sheet (Sep 2026).",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "maybank-visa-classic",
       "cardName": "Maybank Visa Classic",
@@ -13900,6 +16258,1792 @@
           "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/treats_rewards/treatspoints-redeem.page",
           "notes": "Standard comparison reference of 500 TreatsPoints per RM1, not cash credit.",
           "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-visa-infinite",
+      "cardName": "Maybank Visa Infinite",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5X TreatsPoints overseas, 2X local retail, and 1X on utilities, education, EzyPay and insurance. Valued at 12,500 TP = 1,000 air miles (RM0.0016/TP).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X TreatsPoints/RM)",
+          "ratePercent": 0.8,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local eligible retail (2X TreatsPoints/RM)",
+          "ratePercent": 0.32,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities, education, EzyPay & insurance (1X TreatsPoint/RM)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_visa_infinite.page",
+          "notes": "5X TreatsPoints overseas, 2X local retail, 1X utilities/education/EzyPay/insurance.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2025/january/airmiles-revision.page",
+          "notes": "12,500 TreatsPoints = 1,000 Enrich/KrisFlyer/Asia Miles.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-visa-infinite-diamante",
+      "cardName": "Maybank Visa Infinite Diamanté",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Invitation-only Maybank Private Wealth Visa Infinite Diamanté earning up to 5X TreatsPoints overseas, 2X local retail, and 1X utilities/education/EzyPay/insurance. Valued at 12,500 TP = 1,000 air miles (RM0.0016/TP).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X TreatsPoints/RM)",
+          "ratePercent": 0.8,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local eligible retail (2X TreatsPoints/RM)",
+          "ratePercent": 0.32,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities, education, EzyPay & insurance (1X TreatsPoint/RM)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2025/january/airmiles-revision.page",
+          "notes": "Visa Infinite Diamanté: 12,500 TreatsPoints = 1,000 Enrich/KrisFlyer/Asia Miles.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/maybank.html",
+          "notes": "Official Enrich partner tier for Maybank Visa Infinite Diamanté.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-visa-platinum",
+      "cardName": "Maybank Visa Platinum",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 2X TreatsPoints on overseas spend (and 2X during cardholder's birthday month), 1X on local retail and on utilities, petrol, education, EzyPay and insurance. Standard reference 500 TP = RM1 (20,000 TP = 1,000 air miles).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (2X TreatsPoints/RM)",
+          "ratePercent": 0.4,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299",
+            "5541",
+            "5542"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local eligible retail (1X TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_visa_platinum.page",
+          "notes": "2X TreatsPoints overseas & birthday month; 1X local retail and utilities/petrol/edu/insurance.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-visa-signature",
+      "cardName": "Maybank Visa Signature",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "5% cashback on domestic petrol and groceries everyday (capped at RM88/month; no TreatsPoints on petrol & groceries). Earns 5X TreatsPoints overseas and 1X TreatsPoint on other local retail. TreatsPoints convertible at 500 TP = RM1 (20,000 TP = 1,000 air miles).",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Domestic petrol & groceries cashback (5%, cap RM88/mo)",
+          "ratePercent": 5.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542",
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499"
+          ],
+          "monthlyCap": 88.0
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X TreatsPoints/RM)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542",
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local non-petrol/grocery retail (1X TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542",
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/maybank_visa_signature.page",
+          "notes": "5% domestic petrol & groceries cashback (cap RM88/mo); 5X TreatsPoints overseas; 1X local retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/Maybank_Visa_Signature-CashRebate_TnC.pdf",
+          "notes": "Official Cash Rebate Terms & Conditions.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 88.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-world-elite-mastercard",
+      "cardName": "Maybank World Elite Mastercard",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 25 TreatsPoints per RM5 overseas (5X) and 10 TreatsPoints per RM5 local (2X); 1X on utilities, education, EzyPay and insurance. Valued at 12,500 TP = 1,000 air miles (RM0.0016/TP).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (25 TreatsPoints per RM5 / 5X per RM1)",
+          "ratePercent": 0.8,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "spendIncrementMyr": 5.0
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local eligible retail (10 TreatsPoints per RM5 / 2X per RM1)",
+          "ratePercent": 0.32,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true,
+          "spendIncrementMyr": 5.0
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities, education, EzyPay & insurance (1X TreatsPoint/RM)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/world-elite-mastercard.page",
+          "notes": "25 TreatsPoints per RM5 overseas, 10 TreatsPoints per RM5 local, 1X utilities/education/insurance.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/announcement/2024/world-mc-upgrade-tnc.pdf",
+          "notes": "World Elite Mastercard upgrade FAQ confirming 10 TP/RM5 local and 25 TP/RM5 overseas.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-krisflyer-amex-gold",
+      "cardName": "Singapore Airlines KrisFlyer American Express Gold Credit Card",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "AMEX",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Direct KrisFlyer miles earn: 1 mile per RM1 on Singapore Airlines, Scoot & KrisShop websites; 1 mile per RM3 online; 1 mile per RM4 local & overseas retail. Valued at RM0.02/mile for comparison.",
+      "rules": [
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Singapore Airlines, Scoot & KrisShop online (1 mile/RM)",
+          "ratePercent": 2.0,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "KrisFlyer Miles",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.02
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "merchantsInclude": [
+            "Singapore Airlines",
+            "SIA",
+            "Scoot",
+            "KrisShop"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online transactions (1 mile per RM3)",
+          "ratePercent": 0.6666,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "KrisFlyer Miles",
+            "pointsPerMyr": 0.3333,
+            "assumedMyrPerPoint": 0.02
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local & overseas retail (1 mile per RM4)",
+          "ratePercent": 0.5,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "KrisFlyer Miles",
+            "pointsPerMyr": 0.25,
+            "assumedMyrPerPoint": 0.02
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/singapore_airlines_krisflyer_amex_gold.page",
+          "notes": "1 KrisFlyer mile per RM1 SIA/Scoot/KrisShop, per RM3 online, per RM4 local/overseas retail.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-the-platinum-card",
+      "cardName": "The Platinum Card (American Express Charge Card)",
+      "issuer": "Maybank",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "AMEX",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "American Express Platinum Charge Card (full balance due monthly; modeled as CREDIT in schema v1.1.0). Earns 5X Membership Rewards points per RM1 locally and overseas (1X on utilities, education, EzyPay, insurance). Points never expire. Valued at 7,000 MR = 1,000 air miles (RM0.02/mile = RM0.002857/pt).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local & overseas eligible retail (5X Membership Rewards/RM)",
+          "ratePercent": 1.4285,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Membership Rewards Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002857
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities, education, EzyPay & insurance (1X MR/RM)",
+          "ratePercent": 0.2857,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Membership Rewards Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002857
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/charge/the_platinum_card.page",
+          "notes": "5X Membership Rewards points per RM1 spent; 7,000 MR = 1,000 Enrich/KrisFlyer/AirAsia miles.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/maybank.html",
+          "notes": "Official Enrich partner rate: 7,000 MR = 1,000 Enrich Points.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-ikhwan-amex-platinum-i",
+      "cardName": "Maybank Islamic Ikhwan American Express Platinum Credit Card-i",
+      "issuer": "Maybank Islamic",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "AMEX",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "8% cashback on online retail spend capped at RM50/month in regular months and RM100/month during Ramadhan and Syawal. Also earns 2X TreatsPoints on selected retail (1X on petrol, utilities, education, takaful). Shariah-compliant.",
+      "rules": [
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online retail cashback (8%, cap RM50/mo; RM100 Ramadhan/Syawal)",
+          "ratePercent": 8.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4900"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "monthlyCap": 50.0
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (2X TreatsPoints/RM)",
+          "ratePercent": 0.4,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299",
+            "5541",
+            "5542"
+          ],
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Petrol, utilities, education & takaful (1X TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299",
+            "5541",
+            "5542"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/islamic_ikhwan_amex_platinum_card_i.page",
+          "notes": "8% cashback on online spend up to RM100 (Ramadhan/Syawal; RM50 regular months) + TreatsPoints.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/tc-amex-ikhwan-cashback.pdf",
+          "notes": "Official Cash Back Terms & Conditions.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 50.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-ikhwan-mastercard-gold-i",
+      "cardName": "Maybank Islamic Ikhwan Mastercard Gold Credit Card-i",
+      "issuer": "Maybank Islamic",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "5% rebate on petrol and groceries on Friday and Saturday, capped at RM50/month per Principal Cardmember. Earns 1X TreatsPoint per RM1 on other local and overseas retail. Shariah-compliant.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Friday & Saturday petrol and groceries cashback (5%, cap RM50/mo)",
+          "ratePercent": 5.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542",
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499"
+          ],
+          "daysOfWeek": [
+            "FRI",
+            "SAT"
+          ],
+          "monthlyCap": 50.0
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1X TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/islamic_mastercard_ikhwan_gold_card.page",
+          "notes": "5% cashback on petrol & groceries every Friday & Saturday capped at RM50/month; 1X TreatsPoint on other retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/MCard-Ikhwan-PDS.pdf",
+          "notes": "Product Disclosure Sheet.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 50.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-ikhwan-mastercard-platinum-i",
+      "cardName": "Maybank Islamic Ikhwan Mastercard Platinum Credit Card-i",
+      "issuer": "Maybank Islamic",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "5% rebate on petrol and groceries on Friday and Saturday, capped at RM50/month per Principal Cardmember. Earns 1X TreatsPoint per RM1 on other local and overseas retail. Shariah-compliant.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Friday & Saturday petrol and groceries cashback (5%, cap RM50/mo)",
+          "ratePercent": 5.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542",
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499"
+          ],
+          "daysOfWeek": [
+            "FRI",
+            "SAT"
+          ],
+          "monthlyCap": 50.0
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1X TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/islamic_mastercard_ikhwan_platinum_card.page",
+          "notes": "5% cashback on petrol & groceries every Friday & Saturday capped at RM50/month; 1X TreatsPoint on other retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/MCard-Ikhwan-PDS.pdf",
+          "notes": "Product Disclosure Sheet.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 50.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-ikhwan-visa-infinite-i",
+      "cardName": "Maybank Islamic Ikhwan Visa Infinite Card-i",
+      "issuer": "Maybank Islamic",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Shariah-compliant Visa Infinite earning 5X TreatsPoints overseas, 2X local retail, 1X utilities/education/EzyPay/takaful. Valued at 12,500 TP = 1,000 air miles (RM0.0016/TP).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X TreatsPoints/RM)",
+          "ratePercent": 0.8,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local eligible retail (2X TreatsPoints/RM)",
+          "ratePercent": 0.32,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities, education, EzyPay & takaful (1X TreatsPoint/RM)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/islamic_ikhwan_visa_infinite_card_i.page",
+          "notes": "5X TreatsPoints overseas, 2X local retail, 1X utilities/education/EzyPay/takaful.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2025/january/airmiles-revision.page",
+          "notes": "12,500 TreatsPoints = 1,000 Enrich/KrisFlyer/Asia Miles.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-myimpact-ikhwan-mastercard-platinum-i",
+      "cardName": "Maybank Islamic myimpact Ikhwan Mastercard Platinum Credit Card-i",
+      "issuer": "Maybank Islamic",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Effective 1 January 2026: earns 8% cashback on ESG-friendly categories (transport, EV charging, education, wellness, etc., capped at RM35/mo) and 0.5% cashback on contactless spend including Apple/Google/Samsung Pay (capped at RM35/mo), total RM70/mo. TreatsPoints discontinued. Excludes petrol, airlines, government, JomPAY, utilities and e-wallet reloads. Shariah-compliant.",
+      "rules": [
+        {
+          "categoryKey": "TRANSPORT",
+          "categoryName": "ESG-friendly categories cashback (8%, cap RM35/mo)",
+          "ratePercent": 8.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542",
+            "4900"
+          ],
+          "mccInclude": [
+            "4111",
+            "4112",
+            "4121",
+            "4131",
+            "5552",
+            "5940",
+            "5941",
+            "7997",
+            "8211",
+            "8220",
+            "8299"
+          ],
+          "monthlyCap": 35.0
+        },
+        {
+          "categoryKey": "CONTACTLESS",
+          "categoryName": "Contactless / Apple Pay / Google Pay / Samsung Pay cashback (0.5%, cap RM35/mo)",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542",
+            "4900"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": true
+          },
+          "monthlyCap": 35.0
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/impact-ikhwan-mastercard-platinum.page",
+          "notes": "8% cashback on ESG-friendly spend (cap RM35/mo) and 0.5% on contactless spend (cap RM35/mo).",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2025/december/myimpact-creditcards-feature-updates.page",
+          "notes": "Effective 1 January 2026: TreatsPoints discontinued on myimpact cards.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 70.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-petronas-ikhwan-visa-gold-i",
+      "cardName": "Maybank Islamic PETRONAS Ikhwan Visa Gold Card-i",
+      "issuer": "Maybank Islamic",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "8% cashback on Saturday & Sunday and 1% on weekdays at PETRONAS stations, shared cap RM50/month (RM600/year). 1X TreatsPoint on other eligible retail; no cashback or TreatsPoints at non-PETRONAS petrol stations. Shariah-compliant.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "PETRONAS weekend cashback (8%, shared cap RM50/mo)",
+          "ratePercent": 8.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "merchantsInclude": [
+            "PETRONAS",
+            "Setel"
+          ],
+          "daysOfWeek": [
+            "SAT",
+            "SUN"
+          ],
+          "monthlyCap": 50.0,
+          "sharedCapGroup": "petronas_cb"
+        },
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "PETRONAS weekday cashback (1%, shared cap RM50/mo)",
+          "ratePercent": 1.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "merchantsInclude": [
+            "PETRONAS",
+            "Setel"
+          ],
+          "daysOfWeek": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI"
+          ],
+          "monthlyCap": 50.0,
+          "sharedCapGroup": "petronas_cb"
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1X TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/islamic_petronas_ikhwan_visa_gold_card_i.page",
+          "notes": "8% weekend / 1% weekday cashback at PETRONAS capped at RM50/month; 1X TreatsPoint other retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/PetronasIkhwanVisa_FAQ.pdf",
+          "notes": "FAQ confirming RM50/mo and RM600/yr cap, and no rewards at non-PETRONAS petrol stations.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 50.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-petronas-ikhwan-visa-platinum-i",
+      "cardName": "Maybank Islamic PETRONAS Ikhwan Visa Platinum Credit Card-i",
+      "issuer": "Maybank Islamic",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "8% cashback on Saturday & Sunday and 1% on weekdays at PETRONAS stations, shared cap RM50/month (RM600/year). 1X TreatsPoint on other eligible retail; no rewards at non-PETRONAS petrol stations. Shariah-compliant.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "PETRONAS weekend cashback (8%, shared cap RM50/mo)",
+          "ratePercent": 8.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "merchantsInclude": [
+            "PETRONAS",
+            "Setel"
+          ],
+          "daysOfWeek": [
+            "SAT",
+            "SUN"
+          ],
+          "monthlyCap": 50.0,
+          "sharedCapGroup": "petronas_cb"
+        },
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "PETRONAS weekday cashback (1%, shared cap RM50/mo)",
+          "ratePercent": 1.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "merchantsInclude": [
+            "PETRONAS",
+            "Setel"
+          ],
+          "daysOfWeek": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI"
+          ],
+          "monthlyCap": 50.0,
+          "sharedCapGroup": "petronas_cb"
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1X TreatsPoint/RM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/islamic_petronas_ikhwan_visa_platinum_card_i.page",
+          "notes": "8% weekend / 1% weekday cashback at PETRONAS capped at RM50/month; 1X TreatsPoint other retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/PetronasIkhwanVisa_FAQ.pdf",
+          "notes": "FAQ confirming RM50/mo and RM600/yr cap.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 50.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "maybank-world-elite-mastercard-ikhwan",
+      "cardName": "Maybank Islamic World Elite Mastercard Ikhwan",
+      "issuer": "Maybank Islamic",
+      "issuerId": "maybank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Shariah-compliant World Elite Mastercard earning 25 TreatsPoints per RM5 overseas (5X) and 10 TreatsPoints per RM5 local (2X); 1X on utilities, education, EzyPay and takaful. Valued at 12,500 TP = 1,000 air miles (RM0.0016/TP).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (25 TreatsPoints per RM5 / 5X per RM1)",
+          "ratePercent": 0.8,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "spendIncrementMyr": 5.0
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local eligible retail (10 TreatsPoints per RM5 / 2X per RM1)",
+          "ratePercent": 0.32,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true,
+          "spendIncrementMyr": 5.0
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities, education, EzyPay & takaful (1X TreatsPoint/RM)",
+          "ratePercent": 0.16,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "TreatsPoints",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.0016
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/world-elite-mastercard-ikhwan.page",
+          "notes": "25 TreatsPoints per RM5 overseas, 10 TreatsPoints per RM5 local, 1X utilities/education/takaful.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/announcement/2024/world-mc-upgrade-tnc.pdf",
+          "notes": "World Elite Mastercard upgrade FAQ confirming 10 TP/RM5 local and 25 TP/RM5 overseas.",
+          "lastVerified": "2026-12-05"
         }
       ]
     },

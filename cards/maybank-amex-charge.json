@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-amex-charge",
+  "cardName": "Maybank American Express Charge Card",
+  "issuer": "Maybank",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "AMEX",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "American Express Charge Card (full balance due monthly; modeled as CREDIT in schema v1.1.0). Earns 2X Membership Rewards points per RM1 (1X on utilities, education, EzyPay, insurance). Points never expire. Valued at 12,500 MR = 1,000 air miles (RM0.0016/pt).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Eligible retail spend (2X Membership Rewards/RM)",
+      "ratePercent": 0.32,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Membership Rewards Points",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ],
+      "matchAllRetail": true
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Utilities, education, EzyPay & insurance (1X MR/RM)",
+      "ratePercent": 0.16,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Membership Rewards Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/charge/american_express_card.page",
+      "notes": "2X Membership Rewards points per RM1 spent; 1X on utilities/education/EzyPay/insurance.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/maybank.html",
+      "notes": "12,500 Membership Rewards = 1,000 Enrich Points.",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

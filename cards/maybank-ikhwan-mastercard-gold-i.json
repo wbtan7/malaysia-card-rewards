@@ -1,0 +1,89 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "maybank-ikhwan-mastercard-gold-i",
+  "cardName": "Maybank Islamic Ikhwan Mastercard Gold Credit Card-i",
+  "issuer": "Maybank Islamic",
+  "issuerId": "maybank-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "5% rebate on petrol and groceries on Friday and Saturday, capped at RM50/month per Principal Cardmember. Earns 1X TreatsPoint per RM1 on other local and overseas retail. Shariah-compliant.",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Friday & Saturday petrol and groceries cashback (5%, cap RM50/mo)",
+      "ratePercent": 5.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5541",
+        "5542",
+        "5411",
+        "5422",
+        "5441",
+        "5451",
+        "5462",
+        "5499"
+      ],
+      "daysOfWeek": [
+        "FRI",
+        "SAT"
+      ],
+      "monthlyCap": 50.0
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail (1X TreatsPoint/RM)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "TreatsPoints",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/cards/credit/islamic_mastercard_ikhwan_gold_card.page",
+      "notes": "5% cashback on petrol & groceries every Friday & Saturday capped at RM50/month; 1X TreatsPoint on other retail.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.maybank2u.com.my/iwov-resources/pdf/personal/cards/credit_cards/MCard-Ikhwan-PDS.pdf",
+      "notes": "Product Disclosure Sheet.",
+      "lastVerified": "2026-12-05"
+    }
+  ],
+  "maxMonthlyCashbackCap": 50.0
+}
