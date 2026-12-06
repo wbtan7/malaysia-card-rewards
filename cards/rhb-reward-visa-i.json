@@ -1,0 +1,126 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "rhb-reward-visa-i",
+  "cardName": "RHB Rewards Visa Credit Card-i",
+  "issuer": "RHB Islamic Bank",
+  "issuerId": "rhbi-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 10x Loyalty Points on cinema entertainment, 5x on overseas, online & e-wallet top-ups, and 1x on other retail (official Enrich conversion: 14,000 Loyalty Points = 1,000 Enrich Points @ RM0.02/mile = RM0.001429/pt).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Cinema entertainment (10x Loyalty Points)",
+      "ratePercent": 1.429,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "RHB Loyalty Points",
+        "pointsPerMyr": 10,
+        "assumedMyrPerPoint": 0.001429
+      },
+      "spendIncrementMyr": 1,
+      "mccInclude": [
+        "7832"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas spend (5x Loyalty Points)",
+      "ratePercent": 0.7145,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "RHB Loyalty Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.001429
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Online & e-wallet top-up (5x Loyalty Points)",
+      "ratePercent": 0.7145,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "RHB Loyalty Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.001429
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      }
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Other retail spend (1x Loyalty Point)",
+      "ratePercent": 0.1429,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "RHB Loyalty Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.001429
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rhbgroup.com/islamic/cards/credit-cards/rhb-visa-rewards-credit-card-i/index.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official RHB Rewards Credit Card product page."
+    },
+    {
+      "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/rhb.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Enrich conversion: 14,000 Loyalty Points = 1,000 Enrich Points."
+    }
+  ]
+}

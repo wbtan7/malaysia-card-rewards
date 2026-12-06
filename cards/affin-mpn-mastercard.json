@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "affin-mpn-mastercard",
+  "cardName": "AFFIN MPN Credit Card",
+  "issuer": "AFFIN Bank",
+  "issuerId": "affin-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 1x AFFIN Rewards Point per RM1 on eligible retail spend (official AFFIN Rewards redemption: 20,000 pts = 1,000 Enrich Points @ RM0.02/mile = RM0.001/pt).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Eligible retail spend (1x AFFIN Rewards Point)",
+      "ratePercent": 0.1,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AFFIN Rewards Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.affinalways.com/my-cards",
+      "lastVerified": "2026-12-06",
+      "notes": "Official AFFIN Bank cards listing."
+    },
+    {
+      "url": "https://www.affinalways.com/rewards",
+      "lastVerified": "2026-12-06",
+      "notes": "Official AFFIN Rewards redemption: 20,000 points = 1,000 Enrich Points."
+    }
+  ]
+}

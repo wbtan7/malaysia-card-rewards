@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "rhb-premier-visa-infinite",
+  "cardName": "RHB Premier Visa Infinite Credit Card",
+  "issuer": "RHB Bank",
+  "issuerId": "rhb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "availability": "INVITATION_ONLY",
+  "notes": "By invitation for RHB Premier clients. Earns 8x Loyalty Points on overseas spend, 3x on dining, and 1x on other retail (official Enrich partner rate: 8,000 Loyalty Points = 1,000 Enrich Points @ RM0.02/mile = RM0.0025/pt).",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas spend (8x Loyalty Points)",
+      "ratePercent": 2.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "RHB Loyalty Points",
+        "pointsPerMyr": 8,
+        "assumedMyrPerPoint": 0.0025
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining spend (3x Loyalty Points)",
+      "ratePercent": 0.75,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "RHB Loyalty Points",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.0025
+      },
+      "spendIncrementMyr": 1,
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5814"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other retail spend (1x Loyalty Point)",
+      "ratePercent": 0.25,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "RHB Loyalty Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.0025
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rhbgroup.com/personal/cards/credit-cards/rhb-premier-visa-infinite-credit-card/index.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official RHB Premier Visa Infinite product page."
+    },
+    {
+      "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/rhb.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Enrich conversion: 8,000 Loyalty Points = 1,000 Enrich Points."
+    }
+  ]
+}

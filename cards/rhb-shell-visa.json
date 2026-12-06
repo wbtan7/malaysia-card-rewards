@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "rhb-shell-visa",
+  "cardName": "RHB Shell Visa Credit Card",
+  "issuer": "RHB Bank",
+  "issuerId": "rhb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Tiered cashback at RM3,000+ monthly spend (lower tier at RM2,000+): 12% Shell petrol (cap RM30/mo), 5% groceries (cap RM10/mo), 5% online & e-wallet top-up (cap RM10/mo), 5% overseas (cap RM50/mo), and unlimited 0.2% on other retail.",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Shell petrol (12% at RM3,000+ spend, 5% at RM2,000+, cap RM30)",
+      "ratePercent": 12,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 30,
+      "minCycleSpend": 3000,
+      "lowerTierRate": 5,
+      "merchantsInclude": [
+        "Shell"
+      ],
+      "mccInclude": [
+        "5541",
+        "5542"
+      ]
+    },
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Groceries (5% at RM3,000+, 2% at RM2,000+, cap RM10)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 10,
+      "minCycleSpend": 3000,
+      "lowerTierRate": 2,
+      "mccInclude": [
+        "5411"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Online & e-Wallet top-up (5% at RM3,000+, 2% at RM2,000+, cap RM10)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 10,
+      "minCycleSpend": 3000,
+      "lowerTierRate": 2,
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      }
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas spend (5% at RM3,000+, cap RM50)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 50,
+      "minCycleSpend": 3000,
+      "lowerTierRate": 2,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other retail spend (0.2% unlimited)",
+      "ratePercent": 0.2,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rhbgroup.com/personal/cards/credit-cards/rhb-shell-visa-credit-card/index.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official RHB Shell Visa product page."
+    }
+  ]
+}

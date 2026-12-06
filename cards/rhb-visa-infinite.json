@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "rhb-visa-infinite",
+  "cardName": "RHB Visa Infinite Credit Card",
+  "issuer": "RHB Bank",
+  "issuerId": "rhb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 5x Loyalty Points on overseas spend and 1x Loyalty Point on other retail (official Enrich conversion: 10,000 Loyalty Points = 1,000 Enrich Points @ RM0.02/mile = RM0.002/pt).",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas spend (5x Loyalty Points)",
+      "ratePercent": 1.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "RHB Loyalty Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.002
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other retail spend (1x Loyalty Point)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "RHB Loyalty Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rhbgroup.com/personal/cards/credit-cards/rhb-visa-infinite-credit-card/index.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official RHB Visa Infinite product page."
+    },
+    {
+      "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/rhb.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Enrich conversion: 10,000 Loyalty Points = 1,000 Enrich Points."
+    }
+  ]
+}

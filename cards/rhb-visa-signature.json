@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "rhb-visa-signature",
+  "cardName": "RHB Visa Signature Credit Card",
+  "issuer": "RHB Bank",
+  "issuerId": "rhb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Tiered cashback: 6% at RM3,500+ monthly spend (2% at RM2,500\u2013RM3,499.99) on Online, Shopping & Entertainment (capped RM30 per category/month), plus 0.2% on other retail.",
+  "rules": [
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Online spend (6% at RM3,500+, 2% at RM2,500+, cap RM30)",
+      "ratePercent": 6,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 30,
+      "minCycleSpend": 3500,
+      "lowerTierRate": 2,
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Shopping & Entertainment (6% at RM3,500+, 2% at RM2,500+, cap RM30)",
+      "ratePercent": 6,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 30,
+      "minCycleSpend": 3500,
+      "lowerTierRate": 2,
+      "mccInclude": [
+        "5311",
+        "5611",
+        "5621",
+        "5631",
+        "5651",
+        "5661",
+        "5691",
+        "7832",
+        "7922"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Other retail spend (0.2% unlimited)",
+      "ratePercent": 0.2,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rhbgroup.com/personal/cards/credit-cards/rhb-visa-signature-credit-card/index.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official RHB Visa Signature product page."
+    }
+  ]
+}

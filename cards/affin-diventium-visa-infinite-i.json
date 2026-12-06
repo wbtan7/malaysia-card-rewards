@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "affin-diventium-visa-infinite-i",
+  "cardName": "AFFIN DIVENTIUM Visa Infinite Credit Card-i",
+  "issuer": "AFFIN Islamic",
+  "issuerId": "affin-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "availability": "INVITATION_ONLY",
+  "notes": "Ultra-high-net-worth private banking card for AFFIN DIVENTIUM clients. Earns 5x AFFIN Rewards Points on overseas retail and 1x on local retail (8,000 pts = 1,000 Enrich Points @ RM0.02/mile = RM0.0025/pt).",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail (5x AFFIN Rewards Points)",
+      "ratePercent": 1.25,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AFFIN Rewards Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.0025
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local retail (1x AFFIN Rewards Point)",
+      "ratePercent": 0.25,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AFFIN Rewards Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.0025
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.affinalways.com/rewards",
+      "lastVerified": "2026-12-06",
+      "notes": "Official AFFIN Rewards redemption: 8,000 points = 1,000 Enrich Points for DIVENTIUM & INVIKTA."
+    }
+  ]
+}

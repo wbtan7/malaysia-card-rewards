@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "affin-avance-mastercard",
+  "cardName": "AFFIN AVANCE Mastercard Credit Card",
+  "issuer": "AFFIN Bank",
+  "issuerId": "affin-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Lifetime annual fee waived for professionals. Earns 3x AFFIN Rewards Points on Dining and Professional Bodies in Malaysia, and 1x on other retail (20,000 pts = 1,000 Enrich @ RM0.02/mile = RM0.001/pt).",
+  "rules": [
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining & Professional Bodies (3x AFFIN Rewards Points)",
+      "ratePercent": 0.3,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AFFIN Rewards Points",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5814",
+        "8699"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other retail spend (1x AFFIN Rewards Point)",
+      "ratePercent": 0.1,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AFFIN Rewards Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.affinalways.com/affin-avance",
+      "lastVerified": "2026-12-06",
+      "notes": "Official AFFIN AVANCE product page."
+    }
+  ]
+}

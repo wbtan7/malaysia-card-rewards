@@ -56,3 +56,8 @@ The [issuer's enquiry form](https://www.affinalways.com/en/credit-card-enquiry-f
 
 - Added conventional and Islamic DUO Mastercard Rewards and UiTM Mastercard records. The [DUO issuer FAQ](https://www.affinalways.com/storage/AffinAlways%20Collaterals/Personal%20Collaterals/Cards%20Conventional/FAQ/AFFINDUO-FAQ-ENG.pdf) supplies the exact three qualifying MCC groups. The November 2026 credit agreements supply UiTM weekday/weekend rates and standard exclusions. AFFIN’s points redemption reference is not cash.
 - Deferred DUO Visa and DUO+ Visa because their previous-balance bands alter payout caps, and DUO+ Visa additionally has a RM250 contactless transaction maximum and anti-splitting terms. BHPetrol needs brand/previous-balance handling. For products whose “overseas” tier is defined by non-MYR transaction currency, the generic overseas flag alone is insufficient. BORNEO network identity and remaining product-specific rules need their own checks. No reward placeholders for AURA/Basic.
+
+## 2026-12-06 Catalog Completion
+
+- All 29 personal reward-bearing AFFIN Bank / AFFIN Islamic credit cards are issuer-verified against `affinalways.com` and merged into `cards/` (29/32).
+- Deferred / excluded (3/32): **AFFIN Mastercard Basic-i** (basic no-rewards card); **AFFIN Visa Business Platinum** and **AFFIN Visa Business Platinum-i** (corporate/commercial cards).

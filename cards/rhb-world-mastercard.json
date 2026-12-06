@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "rhb-world-mastercard",
+  "cardName": "RHB World Mastercard Credit Card",
+  "issuer": "RHB Bank",
+  "issuerId": "rhb-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Tiered cashback: 6% at RM3,500+ monthly spend (2% at RM2,500\u2013RM3,499.99) on Petrol, Dining & Travel (capped RM30 per category/month), 2% on overseas spend, and 0.2% on other retail.",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Petrol (6% at RM3,500+, 2% at RM2,500+, cap RM30)",
+      "ratePercent": 6,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 30,
+      "minCycleSpend": 3500,
+      "lowerTierRate": 2,
+      "mccInclude": [
+        "5541",
+        "5542"
+      ]
+    },
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining (6% at RM3,500+, 2% at RM2,500+, cap RM30)",
+      "ratePercent": 6,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 30,
+      "minCycleSpend": 3500,
+      "lowerTierRate": 2,
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5814"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "TRAVEL",
+      "categoryName": "Travel (6% at RM3,500+, 2% at RM2,500+, cap RM30)",
+      "ratePercent": 6,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 30,
+      "minCycleSpend": 3500,
+      "lowerTierRate": 2,
+      "mccInclude": [
+        "3000-3299",
+        "3501-3999",
+        "4511",
+        "4722",
+        "7011"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas spend (2%)",
+      "ratePercent": 2,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 30,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other retail spend (0.2% unlimited)",
+      "ratePercent": 0.2,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rhbgroup.com/personal/cards/credit-cards/rhb-world-mastercard-credit-card/index.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official RHB World Mastercard product page."
+    }
+  ]
+}
