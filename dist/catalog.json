@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-06T06:27:12Z",
-  "cardCount": 248,
+  "generatedAt": "2026-12-06T06:29:11Z",
+  "cardCount": 283,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -3639,6 +3639,2357 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-bonuslink-visa-gold",
+      "cardName": "AmBank BonusLink Visa Gold Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns BonusLink Points (100 BLP = RM1 reference): RM1 = 1 BLP on Shell & Parkson (bonus capped at 3,000 BLP/mo), RM2 = 1 BLP on local dining/grocery/shopping & overseas, RM8 = 1 BLP on other retail.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Shell petrol & Parkson shopping (1 BLP/RM, cap 3,000 BLP/mo)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542",
+            "5311"
+          ],
+          "merchantsInclude": [
+            "Shell",
+            "Parkson"
+          ],
+          "monthlyCap": 30.0
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Local dining, grocery, shopping & overseas (0.5 BLP/RM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 0.5,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814",
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499",
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5651",
+            "5661",
+            "5691",
+            "5944",
+            "5999"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (0.5 BLP/RM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 0.5,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1 BLP per RM8)",
+          "ratePercent": 0.125,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 0.125,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-bonuslink-visa-gold-card",
+          "notes": "RM1 = 1 BLP Shell & Parkson (cap 3,000 BLP), RM2 = 1 BLP dining/grocery/shopping/overseas, RM8 = 1 BLP other.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/announcements/2025/revision-in-the-features-of-ambank-bonuslink-visa-card",
+          "notes": "Effective 3 Dec 2025 BonusLink Visa card features.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-bonuslink-visa-platinum",
+      "cardName": "AmBank BonusLink Visa Platinum Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns BonusLink Points (100 BLP = RM1 reference): RM1 = 3 BLP on Shell & Parkson (bonus capped at 3,000 BLP/mo), RM1 = 1 BLP on local dining/grocery/shopping & overseas, RM6 = 1 BLP on other retail.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Shell petrol & Parkson shopping (3 BLP/RM, cap 3,000 BLP/mo)",
+          "ratePercent": 3.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 3.0,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542",
+            "5311"
+          ],
+          "merchantsInclude": [
+            "Shell",
+            "Parkson"
+          ],
+          "monthlyCap": 30.0
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Local dining, grocery & shopping (1 BLP/RM)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814",
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499",
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5651",
+            "5661",
+            "5691",
+            "5944",
+            "5999"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (1 BLP/RM)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1 BLP per RM6)",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 0.1667,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-bonuslink-visa-card",
+          "notes": "RM1 = 3 BLP Shell & Parkson (cap 3,000 BLP), RM1 = 1 BLP dining/grocery/shopping/overseas, RM6 = 1 BLP other.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/announcements/2025/revision-in-the-features-of-ambank-bonuslink-visa-card",
+          "notes": "Effective 3 Dec 2025 BonusLink Visa card features.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-bonuslink-visa-signature",
+      "cardName": "AmBank BonusLink Visa Signature Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns BonusLink Points (100 BLP = RM1 reference): RM1 = 5 BLP on Shell & Parkson (bonus capped at 3,000 BLP/mo), RM1 = 2 BLP on local dining/grocery/shopping & overseas, RM5 = 1 BLP on other retail.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Shell petrol & Parkson shopping (5 BLP/RM, cap 3,000 BLP/mo)",
+          "ratePercent": 5.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 5.0,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542",
+            "5311"
+          ],
+          "merchantsInclude": [
+            "Shell",
+            "Parkson"
+          ],
+          "monthlyCap": 30.0
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Local dining, grocery & shopping (2 BLP/RM)",
+          "ratePercent": 2.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 2.0,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814",
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499",
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5651",
+            "5661",
+            "5691",
+            "5944",
+            "5999"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (2 BLP/RM)",
+          "ratePercent": 2.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 2.0,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1 BLP per RM5)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 0.2,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-bonuslink-visa-card",
+          "notes": "RM1 = 5 BLP Shell & Parkson (cap 3,000 BLP), RM1 = 2 BLP dining/grocery/shopping/overseas, RM5 = 1 BLP other.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/announcements/2025/revision-in-the-features-of-ambank-bonuslink-visa-card",
+          "notes": "Effective 3 Dec 2025 BonusLink Visa card features.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-cash-rebate-visa-platinum",
+      "cardName": "AmBank Cash Rebate Visa Platinum Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Effective 1 November 2025: with RM1,500 minimum monthly spend, earns 10% cashback on Dining, Groceries & Shopping, Online, and Public Transport (capped at RM10 per category per month; subsequent spend beyond cap earns 0.2% unlimited), plus 0.2% unlimited on other eligible retail.",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining cashback (10% with RM1,500 spend, cap RM10/mo)",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minCycleSpend": 1500.0,
+          "lowerTierRate": 0.2,
+          "monthlyCap": 10.0,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries & shopping cashback (10% with RM1,500 spend, cap RM10/mo)",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minCycleSpend": 1500.0,
+          "lowerTierRate": 0.2,
+          "monthlyCap": 10.0,
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499",
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5651",
+            "5661",
+            "5691",
+            "5944",
+            "5999"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online spend cashback (10% with RM1,500 spend, cap RM10/mo)",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minCycleSpend": 1500.0,
+          "lowerTierRate": 0.2,
+          "monthlyCap": 10.0,
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          }
+        },
+        {
+          "categoryKey": "TRANSPORT",
+          "categoryName": "Public transport cashback (10% with RM1,500 spend, cap RM10/mo)",
+          "ratePercent": 10.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "minCycleSpend": 1500.0,
+          "lowerTierRate": 0.2,
+          "monthlyCap": 10.0,
+          "mccInclude": [
+            "4111",
+            "4112",
+            "4121",
+            "4131"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (0.2% unlimited)",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-cash-rebate-visa-platinum-card",
+          "notes": "Effective 1 Nov 2025: 10% cashback on Dining, Groceries & Shopping, Online, Public Transport (cap RM10 each) with RM1,500 monthly spend; 0.2% unlimited other/excess.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambank-cash-rebate-platinum-card-tnc.pdf",
+          "notes": "Official Cash Rebate Terms & Conditions (Nov 2025).",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "minMonthlySpend": 1500.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-enrich-visa-infinite",
+      "cardName": "AmBank Enrich Visa Infinite Credit Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Direct Enrich Points earn (valued at RM0.02/pt for comparison): RM2 = 1 Enrich Point overseas & on Malaysia Airlines; RM6 = 1 Enrich Point local retail & other airlines; RM12 = 1 Enrich Point on local education, insurance & utilities (capped at 8,000 Enrich Points per statement cycle).",
+      "rules": [
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Malaysia Airlines spend (1 Enrich Point per RM2)",
+          "ratePercent": 1.0,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.5,
+            "assumedMyrPerPoint": 0.02
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "3100",
+            "4511"
+          ],
+          "merchantsInclude": [
+            "Malaysia Airlines",
+            "Enrich"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (1 Enrich Point per RM2)",
+          "ratePercent": 1.0,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.5,
+            "assumedMyrPerPoint": 0.02
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local retail & other airlines (1 Enrich Point per RM6)",
+          "ratePercent": 0.3334,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.1667,
+            "assumedMyrPerPoint": 0.02
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Local education, insurance & utilities (1 Enrich Point per RM12, cap 8,000 pts)",
+          "ratePercent": 0.1666,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.0833,
+            "assumedMyrPerPoint": 0.02
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "monthlyCap": 160.0
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-enrich-visa-infinite-credit-cards",
+          "notes": "RM2 overseas & Malaysia Airlines = 1 Enrich Point; RM6 local & other airlines = 1 Enrich Point; RM12 local edu/ins/util = 1 Enrich Point (cap 8,000 pts/cycle).",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/credit-cards-doc/terms-and-conditions/enrichvisacreditcardstnc.pdf",
+          "notes": "AmBank Enrich Visa Card Terms & Conditions (2026).",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-enrich-visa-platinum",
+      "cardName": "AmBank Enrich Visa Platinum Credit Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Direct Enrich Points earn (valued at RM0.02/pt for comparison): RM3 = 1 Enrich Point overseas & on Malaysia Airlines; RM7 = 1 Enrich Point local retail & other airlines; RM13 = 1 Enrich Point on local education, insurance & utilities (capped at 8,000 Enrich Points per statement cycle).",
+      "rules": [
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Malaysia Airlines spend (1 Enrich Point per RM3)",
+          "ratePercent": 0.6666,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.3333,
+            "assumedMyrPerPoint": 0.02
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "3100",
+            "4511"
+          ],
+          "merchantsInclude": [
+            "Malaysia Airlines",
+            "Enrich"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (1 Enrich Point per RM3)",
+          "ratePercent": 0.6666,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.3333,
+            "assumedMyrPerPoint": 0.02
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local retail & other airlines (1 Enrich Point per RM7)",
+          "ratePercent": 0.2858,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.1429,
+            "assumedMyrPerPoint": 0.02
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Local education, insurance & utilities (1 Enrich Point per RM13, cap 8,000 pts)",
+          "ratePercent": 0.1538,
+          "rewardUnit": "MILES",
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.0769,
+            "assumedMyrPerPoint": 0.02
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4814",
+            "4900",
+            "6300",
+            "5960",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "monthlyCap": 160.0
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-enrich-visa-platinum-credit-card",
+          "notes": "RM3 overseas & Malaysia Airlines = 1 Enrich Point; RM7 local & other airlines = 1 Enrich Point; RM13 local edu/ins/util = 1 Enrich Point (cap 8,000 pts/cycle).",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/credit-cards-doc/terms-and-conditions/enrichvisacreditcardstnc.pdf",
+          "notes": "AmBank Enrich Visa Card Terms & Conditions (2026).",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-m-gold-mastercard",
+      "cardName": "AmBank M-Gold Mastercard",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 3 BonusLink Points per RM20 retail spend. Valued at 100 BLP = RM1.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (3 BonusLink Points per RM20)",
+          "ratePercent": 0.15,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 0.15,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "spendIncrementMyr": 20.0
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-m-gold-card",
+          "notes": "3 BonusLink Points per RM20 spent.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-m-gold-visa",
+      "cardName": "AmBank M-Gold Visa",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 3 BonusLink Points per RM20 retail spend. Valued at 100 BLP = RM1.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (3 BonusLink Points per RM20)",
+          "ratePercent": 0.15,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 0.15,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "spendIncrementMyr": 20.0
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-m-gold-card",
+          "notes": "3 BonusLink Points per RM20 spent.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-m-platinum-mastercard",
+      "cardName": "AmBank M-Platinum Mastercard",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 3 BonusLink Points per RM20 retail spend and 2X (6 BLP per RM20) on overseas spend. Valued at 100 BLP = RM1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (6 BonusLink Points per RM20 / 2X)",
+          "ratePercent": 0.3,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 0.3,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "spendIncrementMyr": 20.0
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (3 BonusLink Points per RM20)",
+          "ratePercent": 0.15,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 0.15,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "spendIncrementMyr": 20.0
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-m-platinum-card",
+          "notes": "3 BonusLink Points per RM20 spent (2X overseas).",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-m-platinum-visa",
+      "cardName": "AmBank M-Platinum Visa Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 3 BonusLink Points per RM20 retail spend and 2X (6 BLP per RM20) on overseas spend. Valued at 100 BLP = RM1.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (6 BonusLink Points per RM20 / 2X)",
+          "ratePercent": 0.3,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 0.3,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "spendIncrementMyr": 20.0
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (3 BonusLink Points per RM20)",
+          "ratePercent": 0.15,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 0.15,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "spendIncrementMyr": 20.0
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-m-platinum-card",
+          "notes": "3 BonusLink Points per RM20 spent (2X overseas).",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-m-signature-visa",
+      "cardName": "AmBank M-Signature Visa",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 3 BonusLink Points per RM20 retail spend. Valued at 100 BLP = RM1.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail (3 BonusLink Points per RM20)",
+          "ratePercent": 0.15,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "BonusLink Points",
+            "pointsPerMyr": 0.15,
+            "assumedMyrPerPoint": 0.01
+          },
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "spendIncrementMyr": 20.0
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-m-signature-card",
+          "notes": "3 BonusLink Points per RM20 spent.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-mastercard-gold",
+      "cardName": "AmBank Mastercard Gold Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 1X AmBonus Point per RM1 on eligible retail (no points on petrol or e-wallet reloads). Valued at RM50 credit = 32,000 AmBonus Points (RM0.0015625/pt).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1562,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-mastercard-gold-card",
+          "notes": "1X AmBonus Point per RM1 retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-mastercard-platinum",
+      "cardName": "AmBank Mastercard Platinum Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 2X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at RM50 credit = 32,000 AmBonus Points (RM0.0015625/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (2X AmBonus Points/RM)",
+          "ratePercent": 0.3125,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 2.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1562,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-mastercard-platinum-card",
+          "notes": "2X overseas, 1X local AmBonus Points.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-mastercard-platinum-carz",
+      "cardName": "AmBank Mastercard Platinum CARz Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Petrol cashback up to 5% (headline revolver rate; lower tier applies for full-balance payers) capped at RM80/card/month, plus 1X AmBonus Point on non-petrol eligible retail.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol cashback (up to 5%, cap RM80/mo)",
+          "ratePercent": 5.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "monthlyCap": 80.0
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Non-petrol eligible retail (1X AmBonus Point/RM)",
+          "ratePercent": 0.1562,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-mastercard-platinum-carz-card",
+          "notes": "Up to 5% petrol cashback capped at RM80/month; 1X AmBonus Point on non-petrol retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/carztnc.pdf",
+          "notes": "AmBank CARz Card Terms & Conditions.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 80.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-signature-priority-banking-the-metal-visa-infinite",
+      "cardName": "AmBank SIGNATURE Priority Banking The Metal Visa Infinite",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at 12,000 AmBonus Points = 1,000 Enrich Points (RM0.001667/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X AmBonus Points/RM)",
+          "ratePercent": 0.8335,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 5.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-signature-priority-banking-the-metal-visa-infinite-credit-card-amspb",
+          "notes": "5X overseas, 1X local AmBonus Points.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/announcements/2026/ambonus-points-reward-catalogue-update-and-revision-of-enrich-point-conversion-rates",
+          "notes": "2026 AmBonus Enrich conversion tiers (12,000 pts premier / 18,000 pts standard = 1,000 Enrich).",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-signature-priority-banking-visa-infinite",
+      "cardName": "AmBank SIGNATURE Priority Banking Visa Infinite",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at 12,000 AmBonus Points = 1,000 Enrich Points (RM0.001667/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X AmBonus Points/RM)",
+          "ratePercent": 0.8335,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 5.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-signature-priority-banking-visa-infinite-credit-card-diamond",
+          "notes": "5X overseas, 1X local AmBonus Points.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/announcements/2026/ambonus-points-reward-catalogue-update-and-revision-of-enrich-point-conversion-rates",
+          "notes": "2026 AmBonus Enrich conversion tiers (12,000 pts premier / 18,000 pts standard = 1,000 Enrich).",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-signature-priority-banking-world-mastercard",
+      "cardName": "AmBank SIGNATURE Priority Banking World Mastercard",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at 12,000 AmBonus Points = 1,000 Enrich Points (RM0.001667/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X AmBonus Points/RM)",
+          "ratePercent": 0.8335,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 5.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-signature-priority-banking-world-mastercard",
+          "notes": "5X overseas, 1X local AmBonus Points.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/announcements/2026/ambonus-points-reward-catalogue-update-and-revision-of-enrich-point-conversion-rates",
+          "notes": "2026 AmBonus Enrich conversion tiers (12,000 pts premier / 18,000 pts standard = 1,000 Enrich).",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-true-visa",
+      "cardName": "AmBank TRUE Visa Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 3% cash rebate on eligible online transactions capped at RM30 per month.",
+      "rules": [
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Eligible online retail cashback (3%, cap RM30/mo)",
+          "ratePercent": 3.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "monthlyCap": 30.0
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-true-visa-card",
+          "notes": "3% cash rebate on eligible online transactions capped at RM30/month.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 30.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-unionpay-platinum",
+      "cardName": "AmBank UnionPay Platinum Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "UNIONPAY",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5X AmBonus Points on overseas in-person retail (excluding online) and 1X AmBonus Point on other eligible retail. Valued at RM50 = 32,000 points.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail in person (5X AmBonus Points/RM)",
+          "ratePercent": 0.7812,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 5.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1562,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-unionpay-platinum-card",
+          "notes": "5X AmBonus Points on overseas in-person retail; 1X AmBonus Point on local retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-visa-gold",
+      "cardName": "AmBank Visa Gold Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 1X AmBonus Point per RM1 on eligible retail (no points on petrol or e-wallet reloads). Valued at RM50 credit = 32,000 AmBonus Points (RM0.0015625/pt).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1562,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-visa-gold-card",
+          "notes": "1X AmBonus Point per RM1 retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-visa-gold-carz",
+      "cardName": "AmBank Visa Gold CARz Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Petrol cashback up to 3% (headline revolver rate; lower tier applies for full-balance payers) capped at RM80/card/month, plus 1X AmBonus Point on non-petrol eligible retail.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol cashback (up to 3%, cap RM80/mo)",
+          "ratePercent": 3.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "monthlyCap": 80.0
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Non-petrol eligible retail (1X AmBonus Point/RM)",
+          "ratePercent": 0.1562,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-carz-gold-card",
+          "notes": "Up to 3% petrol cashback capped at RM80/month; 1X AmBonus Point on non-petrol retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/carztnc.pdf",
+          "notes": "AmBank CARz Card Terms & Conditions.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 80.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-visa-infinite",
+      "cardName": "AmBank Visa Infinite Credit Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at 12,000 AmBonus Points = 1,000 Enrich Points (RM0.001667/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X AmBonus Points/RM)",
+          "ratePercent": 0.8335,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 5.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-islamic-visa-infinite",
+          "notes": "5X overseas, 1X local AmBonus Points.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/announcements/2026/ambonus-points-reward-catalogue-update-and-revision-of-enrich-point-conversion-rates",
+          "notes": "2026 AmBonus Enrich conversion tiers (12,000 pts premier / 18,000 pts standard = 1,000 Enrich).",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "ambank-visa-platinum",
       "cardName": "AmBank Visa Platinum Card",
@@ -3738,6 +6089,899 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-visa-signature",
+      "cardName": "AmBank Visa Signature Card",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 3X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at RM50 credit = 32,000 AmBonus Points (RM0.0015625/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (3X AmBonus Points/RM)",
+          "ratePercent": 0.4688,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 3.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1562,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-islamic-visa-signature-card",
+          "notes": "3X overseas, 1X local AmBonus Points.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-world-mastercard",
+      "cardName": "AmBank World Mastercard",
+      "issuer": "AmBank",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at 12,000 AmBonus Points = 1,000 Enrich Points (RM0.001667/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X AmBonus Points/RM)",
+          "ratePercent": 0.8335,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 5.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-world-mastercard",
+          "notes": "5X overseas, 1X local AmBonus Points.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/announcements/2026/ambonus-points-reward-catalogue-update-and-revision-of-enrich-point-conversion-rates",
+          "notes": "2026 AmBonus Enrich conversion tiers (12,000 pts premier / 18,000 pts standard = 1,000 Enrich).",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-islamic-mastercard-gold",
+      "cardName": "AmBank Islamic Mastercard Gold Card-i",
+      "issuer": "AmBank Islamic",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 1X AmBonus Point per RM1 on eligible retail (no points on petrol or e-wallet reloads). Valued at RM50 credit = 32,000 AmBonus Points (RM0.0015625/pt).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1562,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-mastercard-gold-card",
+          "notes": "1X AmBonus Point per RM1 retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-islamic-mastercard-platinum",
+      "cardName": "AmBank Islamic Mastercard Platinum Card-i",
+      "issuer": "AmBank Islamic",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 2X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at RM50 credit = 32,000 AmBonus Points (RM0.0015625/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (2X AmBonus Points/RM)",
+          "ratePercent": 0.3125,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 2.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1562,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-mastercard-platinum-card",
+          "notes": "2X overseas, 1X local AmBonus Points.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-islamic-mastercard-platinum-carz",
+      "cardName": "AmBank Islamic Mastercard Platinum CARz Card-i",
+      "issuer": "AmBank Islamic",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Petrol cashback up to 5% (headline revolver rate; lower tier applies for full-balance payers) capped at RM80/card/month, plus 1X AmBonus Point on non-petrol eligible retail.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol cashback (up to 5%, cap RM80/mo)",
+          "ratePercent": 5.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "monthlyCap": 80.0
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Non-petrol eligible retail (1X AmBonus Point/RM)",
+          "ratePercent": 0.1562,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-mastercard-platinum-carz-card",
+          "notes": "Up to 5% petrol cashback capped at RM80/month; 1X AmBonus Point on non-petrol retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/carztnc.pdf",
+          "notes": "AmBank CARz Card Terms & Conditions.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 80.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-islamic-signature-priority-banking-visa-infinite",
+      "cardName": "AmBank Islamic SIGNATURE Priority Banking Visa Infinite-i",
+      "issuer": "AmBank Islamic",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at 12,000 AmBonus Points = 1,000 Enrich Points (RM0.001667/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X AmBonus Points/RM)",
+          "ratePercent": 0.8335,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 5.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-signature-priority-banking-visa-infinite-credit-card-i-diamond",
+          "notes": "5X overseas, 1X local AmBonus Points.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/announcements/2026/ambonus-points-reward-catalogue-update-and-revision-of-enrich-point-conversion-rates",
+          "notes": "2026 AmBonus Enrich conversion tiers (12,000 pts premier / 18,000 pts standard = 1,000 Enrich).",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-islamic-signature-priority-banking-world-mastercard",
+      "cardName": "AmBank Islamic SIGNATURE Priority Banking World Mastercard-i",
+      "issuer": "AmBank Islamic",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at 12,000 AmBonus Points = 1,000 Enrich Points (RM0.001667/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X AmBonus Points/RM)",
+          "ratePercent": 0.8335,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 5.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-signature-priority-banking-world-mastercard",
+          "notes": "5X overseas, 1X local AmBonus Points.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/announcements/2026/ambonus-points-reward-catalogue-update-and-revision-of-enrich-point-conversion-rates",
+          "notes": "2026 AmBonus Enrich conversion tiers (12,000 pts premier / 18,000 pts standard = 1,000 Enrich).",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-islamic-visa-gold",
+      "cardName": "AmBank Islamic Visa Gold Card-i",
+      "issuer": "AmBank Islamic",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 1X AmBonus Point per RM1 on eligible retail (no points on petrol or e-wallet reloads). Valued at RM50 credit = 32,000 AmBonus Points (RM0.0015625/pt).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1562,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-visa-gold-card",
+          "notes": "1X AmBonus Point per RM1 retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-islamic-visa-gold-carz",
+      "cardName": "AmBank Islamic Visa Gold CARz Card-i",
+      "issuer": "AmBank Islamic",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Petrol cashback up to 3% (headline revolver rate; lower tier applies for full-balance payers) capped at RM80/card/month, plus 1X AmBonus Point on non-petrol eligible retail.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol cashback (up to 3%, cap RM80/mo)",
+          "ratePercent": 3.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "monthlyCap": 80.0
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Non-petrol eligible retail (1X AmBonus Point/RM)",
+          "ratePercent": 0.1562,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-carz-gold-card",
+          "notes": "Up to 3% petrol cashback capped at RM80/month; 1X AmBonus Point on non-petrol retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/carztnc.pdf",
+          "notes": "AmBank CARz Card Terms & Conditions.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 80.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-islamic-visa-infinite",
+      "cardName": "AmBank Islamic Visa Infinite Credit Card-i",
+      "issuer": "AmBank Islamic",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at 12,000 AmBonus Points = 1,000 Enrich Points (RM0.001667/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X AmBonus Points/RM)",
+          "ratePercent": 0.8335,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 5.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-islamic-visa-infinite",
+          "notes": "5X overseas, 1X local AmBonus Points.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/announcements/2026/ambonus-points-reward-catalogue-update-and-revision-of-enrich-point-conversion-rates",
+          "notes": "2026 AmBonus Enrich conversion tiers (12,000 pts premier / 18,000 pts standard = 1,000 Enrich).",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "ambank-islamic-visa-platinum",
       "cardName": "AmBank Islamic Visa Platinum Card",
@@ -3832,6 +7076,292 @@
           "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
           "notes": "November 2026 redemption catalogue, MNY50: RM50 credit for 32,000 points.",
           "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-islamic-visa-platinum-carz",
+      "cardName": "AmBank Islamic Visa Platinum CARz Card-i",
+      "issuer": "AmBank Islamic",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Petrol cashback up to 5% (headline revolver rate; lower tier applies for full-balance payers) capped at RM80/card/month, plus 1X AmBonus Point on non-petrol eligible retail.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol cashback (up to 5%, cap RM80/mo)",
+          "ratePercent": 5.0,
+          "rewardUnit": "CASHBACK",
+          "mccExclude": [
+            "0000",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "monthlyCap": 80.0
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Non-petrol eligible retail (1X AmBonus Point/RM)",
+          "ratePercent": 0.1562,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-islamic-visa-platinum-carz-card",
+          "notes": "Up to 5% petrol cashback capped at RM80/month; 1X AmBonus Point on non-petrol retail.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/carztnc.pdf",
+          "notes": "AmBank CARz Card Terms & Conditions.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+          "lastVerified": "2026-12-05"
+        }
+      ],
+      "maxMonthlyCashbackCap": 80.0
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-islamic-visa-signature",
+      "cardName": "AmBank Islamic Visa Signature Card-i",
+      "issuer": "AmBank Islamic",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 3X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at RM50 credit = 32,000 AmBonus Points (RM0.0015625/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (3X AmBonus Points/RM)",
+          "ratePercent": 0.4688,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 3.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1562,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.0015625
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-islamic-visa-signature-card",
+          "notes": "3X overseas, 1X local AmBonus Points.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+          "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+          "lastVerified": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "ambank-islamic-world-mastercard",
+      "cardName": "AmBank Islamic World Mastercard-i",
+      "issuer": "AmBank Islamic",
+      "issuerId": "ambank-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at 12,000 AmBonus Points = 1,000 Enrich Points (RM0.001667/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas retail (5X AmBonus Points/RM)",
+          "ratePercent": 0.8335,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 5.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AmBonus Points",
+            "pointsPerMyr": 1.0,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "mccExclude": [
+            "0000",
+            "5541",
+            "5542",
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-world-mastercard",
+          "notes": "5X overseas, 1X local AmBonus Points.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+          "notes": "AmBonus Rewards Program T&Cs.",
+          "lastVerified": "2026-12-05"
+        },
+        {
+          "url": "https://www.ambank.com.my/announcements/2026/ambonus-points-reward-catalogue-update-and-revision-of-enrich-point-conversion-rates",
+          "notes": "2026 AmBonus Enrich conversion tiers (12,000 pts premier / 18,000 pts standard = 1,000 Enrich).",
+          "lastVerified": "2026-12-05"
         }
       ]
     },

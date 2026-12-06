@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "ambank-m-gold-visa",
+  "cardName": "AmBank M-Gold Visa",
+  "issuer": "AmBank",
+  "issuerId": "ambank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 3 BonusLink Points per RM20 retail spend. Valued at 100 BLP = RM1.",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Eligible retail (3 BonusLink Points per RM20)",
+      "ratePercent": 0.15,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "BonusLink Points",
+        "pointsPerMyr": 0.15,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "0000",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true,
+      "spendIncrementMyr": 20.0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ambank.com.my/cards/credit-cards/ambank-m-gold-card",
+      "notes": "3 BonusLink Points per RM20 spent.",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

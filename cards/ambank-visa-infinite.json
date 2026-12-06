@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "ambank-visa-infinite",
+  "cardName": "AmBank Visa Infinite Credit Card",
+  "issuer": "AmBank",
+  "issuerId": "ambank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 5X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at 12,000 AmBonus Points = 1,000 Enrich Points (RM0.001667/pt).",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail (5X AmBonus Points/RM)",
+      "ratePercent": 0.8335,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AmBonus Points",
+        "pointsPerMyr": 5.0,
+        "assumedMyrPerPoint": 0.001667
+      },
+      "mccExclude": [
+        "0000",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+      "ratePercent": 0.1667,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AmBonus Points",
+        "pointsPerMyr": 1.0,
+        "assumedMyrPerPoint": 0.001667
+      },
+      "mccExclude": [
+        "0000",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ambank.com.my/cards/credit-cards/ambank-islamic-visa-infinite",
+      "notes": "5X overseas, 1X local AmBonus Points.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+      "notes": "AmBonus Rewards Program T&Cs.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.ambank.com.my/announcements/2026/ambonus-points-reward-catalogue-update-and-revision-of-enrich-point-conversion-rates",
+      "notes": "2026 AmBonus Enrich conversion tiers (12,000 pts premier / 18,000 pts standard = 1,000 Enrich).",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

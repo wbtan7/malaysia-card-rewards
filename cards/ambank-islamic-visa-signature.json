@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "ambank-islamic-visa-signature",
+  "cardName": "AmBank Islamic Visa Signature Card-i",
+  "issuer": "AmBank Islamic",
+  "issuerId": "ambank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 3X AmBonus Points overseas and 1X locally on eligible retail (no points on petrol or e-wallet reloads). Valued at RM50 credit = 32,000 AmBonus Points (RM0.0015625/pt).",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail (3X AmBonus Points/RM)",
+      "ratePercent": 0.4688,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AmBonus Points",
+        "pointsPerMyr": 3.0,
+        "assumedMyrPerPoint": 0.0015625
+      },
+      "mccExclude": [
+        "0000",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+      "ratePercent": 0.1562,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AmBonus Points",
+        "pointsPerMyr": 1.0,
+        "assumedMyrPerPoint": 0.0015625
+      },
+      "mccExclude": [
+        "0000",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ambank.com.my/cards/credit-cards/ambank-islamic-visa-signature-card",
+      "notes": "3X overseas, 1X local AmBonus Points.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+      "notes": "AmBonus Rewards Program T&Cs.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+      "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}
