@@ -1,0 +1,161 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "al-rajhi-visa-platinum-i",
+  "cardName": "alrajhi bank Malaysia Visa Platinum Credit Card-i",
+  "issuer": "alrajhi bank Malaysia",
+  "issuerId": "alrajhi-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "availability": "PUBLIC",
+  "colorHex": "#0055A5",
+  "cycle": "STATEMENT",
+  "notes": "Earns 5% cashback on Dining, Groceries, Online purchases, and Utilities (shared RM30 cap per statement cycle across principal & supplementary cards) and 0.2% unlimited cashback on other eligible retail. Whole-RM spend block rounding (spendIncrementMyr: 1). Excludes petrol, non-Shariah merchants, e-wallet reloads (MCC 6540), government, charity, JomPAY, FPX, DuitNow QR, instalments, and cash advances. Note: bonus-category spend after the RM30 cap does not fall back to 0.2%.",
+  "rules": [
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining (5%)",
+      "rewardUnit": "CASHBACK",
+      "ratePercent": 5,
+      "minTxAmount": 1,
+      "spendIncrementMyr": 1,
+      "monthlyCap": 30,
+      "sharedCapGroup": "platinum-bonus",
+      "validFrom": "2026-03-18",
+      "mccExclude": [
+        "5541",
+        "5542",
+        "6050",
+        "6051",
+        "6540",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5814"
+      ]
+    },
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Groceries (5%)",
+      "rewardUnit": "CASHBACK",
+      "ratePercent": 5,
+      "minTxAmount": 1,
+      "spendIncrementMyr": 1,
+      "monthlyCap": 30,
+      "sharedCapGroup": "platinum-bonus",
+      "validFrom": "2026-03-18",
+      "mccExclude": [
+        "5541",
+        "5542",
+        "6050",
+        "6051",
+        "6540",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5411",
+        "5422",
+        "5441",
+        "5451",
+        "5462",
+        "5499"
+      ]
+    },
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Online Purchases (5%)",
+      "rewardUnit": "CASHBACK",
+      "ratePercent": 5,
+      "minTxAmount": 1,
+      "spendIncrementMyr": 1,
+      "monthlyCap": 30,
+      "sharedCapGroup": "platinum-bonus",
+      "validFrom": "2026-03-18",
+      "mccExclude": [
+        "5541",
+        "5542",
+        "6050",
+        "6051",
+        "6540",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      }
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Utilities (5%)",
+      "rewardUnit": "CASHBACK",
+      "ratePercent": 5,
+      "minTxAmount": 1,
+      "spendIncrementMyr": 1,
+      "monthlyCap": 30,
+      "sharedCapGroup": "platinum-bonus",
+      "validFrom": "2026-03-18",
+      "mccExclude": [
+        "5541",
+        "5542",
+        "6050",
+        "6051",
+        "6540",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "4812",
+        "4813",
+        "4814",
+        "4816",
+        "4821",
+        "4899",
+        "4900"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.alrajhibank.com.my/personal/cards/credit-cards/",
+      "lastVerified": "2026-12-05",
+      "notes": "Official issuer product page: 5% cashback on dining, groceries, online, utilities (RM30/month cap) and 0.2% unlimited on other eligible retail.",
+      "contentHash": null
+    },
+    {
+      "url": "https://www.alrajhibank.com.my/assets/files/ARBM_Cash_Back_TC_ENG_bc01b5ff5b.pdf",
+      "lastVerified": "2026-12-05",
+      "notes": "Official Credit Card-i Cashback Program Terms and Conditions (effective 18 March 2026).",
+      "contentHash": null
+    }
+  ]
+}
