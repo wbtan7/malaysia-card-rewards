@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "bank-muamalat-eon-visa-platinum-i",
+  "cardName": "Muamalat EON Visa Platinum-i",
+  "issuer": "Bank Muamalat",
+  "issuerId": "bmmb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Shariah-compliant Tawarruq co-brand card. Earns 3% cashback on contactless retail spend (capped at RM50/month) and unlimited 1% cashback on overseas face-to-face retail spend. Also earns 1x Muamalat Reward Point per RM1 on eligible spend.",
+  "rules": [
+    {
+      "categoryKey": "CONTACTLESS",
+      "categoryName": "Contactless retail spend (3%, capped RM50/month)",
+      "ratePercent": 3,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 50,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": true,
+        "physicalPosOnly": true
+      }
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas face-to-face retail (1% unlimited)",
+      "ratePercent": 1,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true,
+        "physicalPosOnly": true
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.muamalat.com.my/card/personal/credit-card-i/muamalat-eon-visa-platinum-i/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Muamalat EON Visa Platinum-i product page (3% contactless cap RM50, unlimited 1% overseas face-to-face)."
+    }
+  ]
+}

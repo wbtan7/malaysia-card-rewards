@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "alliance-privilege-visa-signature",
+  "cardName": "Alliance Privilege Visa Signature Credit Card",
+  "issuer": "Alliance Bank",
+  "issuerId": "abmb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "availability": "INVITATION_ONLY",
+  "notes": "Exclusive for Alliance Privilege / Alliance Personal clients with AUM RM300,000+. Earns the same marginal tiered base cashback as Alliance Visa Signature (up to 5% on RM2,001\u2013RM3,000, max RM50/month; 0.25% uncapped above RM3,000), plus up to 3% additional annual cashback (AUM-tiered, requires RM120,000+ annual spend, not modeled in monthly cycle rules).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "All retail spend RM2,001\u2013RM3,000 (5% marginal band)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 50,
+      "minCycleSpend": 2001,
+      "lowerTierRate": 0.5,
+      "isMarginalTier": true,
+      "matchAllRetail": true
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "All retail spend above RM3,000 (0.25% uncapped)",
+      "ratePercent": 0.25,
+      "rewardUnit": "CASHBACK",
+      "minCycleSpend": 3001,
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.alliancebank.com.my/personal/Cards/Credit-Cards/visa-signature-credit-card-for-alliance-privilege",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Alliance Privilege Visa Signature product page."
+    },
+    {
+      "url": "https://www.alliancebank.com.my/faqs-revision-to-alliance-privilege-visa-signature",
+      "lastVerified": "2026-12-06",
+      "notes": "Official FAQ confirming base 5% cashback structure and annual AUM-tiered additional cashback."
+    }
+  ]
+}

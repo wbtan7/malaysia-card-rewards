@@ -28,3 +28,8 @@ Reviewed 2026-12-03. The lists below reflect the cited issuer sources; they do n
 - [Hong Leong Islamic Debit Card-i](https://www.hlisb.com.my/content/dam/hlisb/my/docs/pdf/personal-i/deposit-i/Debit-Card-i/debit-card-i/hlisb-debit-card-i-pds-bm.pdf)
 
 The [HLB x Spider-Man: Brand New Day campaign](https://www.hlb.com.my/en/personal-banking/promotions/cards-hlb-spider-man-brand-new-day-campaign.html) names limited designs for Sutera Platinum and HLB debit through 31 December 2026; these are not counted as distinct rewards products. No standalone prepaid card was identified in the cited lists.
+
+## 2026-12-06 Catalog Completion
+
+- All 9 reward-bearing consumer credit cards are issuer-verified and merged into `cards/` (`hlb-wise`, `hlb-essential`, `hlb-infinite`, `hlb-infinite-doctors`, `hlb-infinite-p`, `hlb-sutera-platinum`, `hlb-gsc-gold`, `hlb-gsc-platinum`, `hlb-opus`).
+- Deferred / excluded (1/10): **HLB I'm Card** — official HLB FAQ explicitly confirms zero reward points and zero cashback (basic no-annual-fee, 0% bank FX markup card; no zero-rate placeholder added).

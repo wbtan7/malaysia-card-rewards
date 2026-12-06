@@ -1,0 +1,178 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "hlb-sutera-platinum",
+  "cardName": "Hong Leong Sutera Platinum Credit Card",
+  "issuer": "Hong Leong Bank",
+  "issuerId": "hlb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Unlimited 8x HLB Reward Points on selected online merchants (Lazada, Shopee, Grab, Foodpanda, Touch n Go, MYEG, Spotify, Netflix, iTunes, GSC), Groceries (MCC 5411), Pharmacies (MCC 5912), MyNews, 7-Eleven, Dining (MCC 5811/5812/5814), and Overseas non-MYR spend; 1x on other eligible retail. Valuation uses official Hong Leong Club Rewards OTSR rate of 500 Reward Points = RM1 (RM0.002/point).",
+  "rules": [
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Selected online merchants (8x HLB Reward Points)",
+      "ratePercent": 1.6,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HLB Reward Points",
+        "pointsPerMyr": 8,
+        "assumedMyrPerPoint": 0.002
+      },
+      "spendIncrementMyr": 1,
+      "merchantsInclude": [
+        "Lazada",
+        "Shopee",
+        "Grab",
+        "Foodpanda",
+        "Touch 'n Go",
+        "MYEG",
+        "Spotify",
+        "Netflix",
+        "iTunes",
+        "GSC"
+      ],
+      "channels": {
+        "onlineOnly": true
+      },
+      "mccExclude": [
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Groceries, Pharmacies & Essentials (8x HLB Reward Points)",
+      "ratePercent": 1.6,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HLB Reward Points",
+        "pointsPerMyr": 8,
+        "assumedMyrPerPoint": 0.002
+      },
+      "spendIncrementMyr": 1,
+      "mccInclude": [
+        "5411",
+        "5912"
+      ],
+      "merchantsInclude": [
+        "MyNews",
+        "7-Eleven"
+      ],
+      "mccExclude": [
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining (8x HLB Reward Points)",
+      "ratePercent": 1.6,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HLB Reward Points",
+        "pointsPerMyr": 8,
+        "assumedMyrPerPoint": 0.002
+      },
+      "spendIncrementMyr": 1,
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5814"
+      ],
+      "mccExclude": [
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas non-MYR spend (8x HLB Reward Points)",
+      "ratePercent": 1.6,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HLB Reward Points",
+        "pointsPerMyr": 8,
+        "assumedMyrPerPoint": 0.002
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "currencyExclude": [
+        "MYR"
+      ],
+      "mccExclude": [
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail spend (1x HLB Reward Point)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HLB Reward Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.hlb.com.my/en/personal-banking/credit-cards/rewards-points/sutera-platinum-card.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official HLB Sutera Platinum product page: 8x categories and unlimited cap."
+    },
+    {
+      "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/Rewards/club-rewards-catalogue-tnc.pdf",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Hong Leong Club Rewards T&C Clause 8.2: 500 Reward Points = RM1 OTSR."
+    }
+  ]
+}

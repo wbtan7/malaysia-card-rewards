@@ -29,3 +29,8 @@ Reviewed 2026-12-03. This inventory records cards in the issuer's [Personal and 
 - Muamalat SME Business Debit Card-i — listed under the issuer's Business Card menu.
 
 No separate prepaid product was verified in the issuer material reviewed. Payment-wallet integrations and card services are not card products.
+
+## 2026-12-06 Catalog Completion
+
+- All 7 personal reward-bearing Credit Card-i products are issuer-verified and merged into `cards/` (including `bank-muamalat-eon-visa-platinum-i`).
+- Deferred / excluded (4 business cards): **Visa Infinite Business Credit Card-i**, **Visa Platinum Business Credit Card-i**, **Visa Platinum Business Petrol Credit Card-i**, and **Muamalat CGC Visa Platinum Business Credit Card-i** (corporate/SME business cards).

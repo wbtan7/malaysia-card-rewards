@@ -1,0 +1,150 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "hlb-opus",
+  "cardName": "Hong Leong Bank opus Credit Card",
+  "issuer": "Hong Leong Bank",
+  "issuerId": "hlb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "availability": "INVITATION_ONLY",
+  "notes": "Invitation-only ceramic Visa Infinite Privilege card. Earns unlimited Enrich Points: RM1 = 1 Enrich Point on Dining, RM3 = 1 Enrich Point on Travel & Retail Shopping, RM5 = 1 Enrich Point on Other retail, plus accelerated 2.5 Enrich Points per RM1 spent in Singapore, UK, Japan, Thailand, and South Korea (5-country subset not separately enforced in schema). Reference value matches HLB Infinite P (RM50 / 5,000 Enrich Points = RM0.01/point).",
+  "rules": [
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining (RM1 = 1 Enrich Point)",
+      "ratePercent": 1.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Enrich Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.01
+      },
+      "spendIncrementMyr": 1,
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5814"
+      ],
+      "mccExclude": [
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryKey": "TRAVEL",
+      "categoryName": "Travel (RM3 = 1 Enrich Point)",
+      "ratePercent": 0.3333,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Enrich Points",
+        "pointsPerMyr": 0.3333,
+        "assumedMyrPerPoint": 0.01
+      },
+      "spendIncrementMyr": 1,
+      "minTxAmount": 3,
+      "mccInclude": [
+        "3000-3299",
+        "3501-3999",
+        "4511",
+        "4722-4723",
+        "7011"
+      ],
+      "mccExclude": [
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Retail shopping (RM3 = 1 Enrich Point)",
+      "ratePercent": 0.3333,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Enrich Points",
+        "pointsPerMyr": 0.3333,
+        "assumedMyrPerPoint": 0.01
+      },
+      "spendIncrementMyr": 1,
+      "minTxAmount": 3,
+      "mccInclude": [
+        "5309",
+        "5311",
+        "5611",
+        "5621",
+        "5631",
+        "5641",
+        "5651",
+        "5655",
+        "5661",
+        "5691",
+        "5699",
+        "5977"
+      ],
+      "mccExclude": [
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Other eligible retail (RM5 = 1 Enrich Point)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Enrich Points",
+        "pointsPerMyr": 0.2,
+        "assumedMyrPerPoint": 0.01
+      },
+      "spendIncrementMyr": 1,
+      "minTxAmount": 5,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.hlb.com.my/en/personal-banking/credit-cards/travel/hlb-opus-card.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official HLB opus Visa Infinite Privilege product page."
+    },
+    {
+      "url": "https://www.hlb.com.my/content/dam/hlb/my/images/Personal/Credit_Cards/hlb-opus-card/hlb-opus-credit-card-tnc-bm.pdf",
+      "lastVerified": "2026-12-06",
+      "notes": "Official HLB opus Credit Card T&C."
+    }
+  ]
+}

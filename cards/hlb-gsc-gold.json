@@ -1,0 +1,145 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "hlb-gsc-gold",
+  "cardName": "Hong Leong GSC Gold Credit Card",
+  "issuer": "Hong Leong Bank",
+  "issuerId": "hlb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "CALENDAR",
+  "notes": "Earns 3x GSC Reward Points on GSC spend, Overseas (foreign-currency) spend, and E-commerce (online) spend; 1x on other retail spend (plus extra 1x = 2x total when Other Retail Spend >= RM1,000 in a calendar month). Petrol, government, JomPAY, FPX, and HLB QR Pay excluded. Official redemption rate: 200 GSC Reward Points = RM1 at GSC (RM0.005/point).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "GSC cinemas spend (3x GSC Reward Points)",
+      "ratePercent": 1.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "GSC Reward Points",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.005
+      },
+      "spendIncrementMyr": 1,
+      "merchantsInclude": [
+        "GSC",
+        "Golden Screen Cinemas"
+      ],
+      "mccExclude": [
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "5541",
+        "5542"
+      ]
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas foreign-currency spend (3x GSC Reward Points)",
+      "ratePercent": 1.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "GSC Reward Points",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.005
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "currencyExclude": [
+        "MYR"
+      ],
+      "mccExclude": [
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "5541",
+        "5542"
+      ]
+    },
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "E-commerce online retail spend (3x GSC Reward Points)",
+      "ratePercent": 1.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "GSC Reward Points",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.005
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      },
+      "mccExclude": [
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "5541",
+        "5542"
+      ]
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Other retail spend (2x at RM1,000+/month, 1x below)",
+      "ratePercent": 1.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "GSC Reward Points",
+        "pointsPerMyr": 2,
+        "assumedMyrPerPoint": 0.005
+      },
+      "spendIncrementMyr": 1,
+      "minCycleSpend": 1000,
+      "lowerTierRate": 0.5,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6050",
+        "6051",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "5541",
+        "5542"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.hlb.com.my/en/personal-banking/credit-cards/rewards-points/gsc-gold-and-platinum-cards.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official HLB GSC Gold & Platinum product page."
+    },
+    {
+      "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/GSC/hlb-gsc-hl-credit-card-tnc-en.pdf",
+      "lastVerified": "2026-12-06",
+      "notes": "Official GSC HLB Credit Card T&C Clauses 23\u201329 (3x/1x+1x earn rates and 200 RP = RM1 redemption)."
+    }
+  ]
+}
