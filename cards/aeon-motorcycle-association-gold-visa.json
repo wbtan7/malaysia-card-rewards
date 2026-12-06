@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "aeon-motorcycle-association-gold-visa",
+  "cardName": "Motorcycle Association Affinity Gold Visa",
+  "issuer": "AEON Credit Service",
+  "issuerId": "aeoncredit-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "CALENDAR",
+  "notes": "Earns 0.7% cash rebate on Mforce transactions and 1x AEON Point per RM1 on other retail (200 AEON Points = RM1).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Mforce transactions (0.7% cash rebate)",
+      "ratePercent": 0.7,
+      "rewardUnit": "CASHBACK",
+      "merchantsInclude": [
+        "Mforce"
+      ]
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Other eligible retail (1x AEON Point)",
+      "ratePercent": 0.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AEON Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.005
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://myaeoncredit.com.my/aeon-cards/motorcycle-association-affinity-gold-visa/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Motorcycle Association Affinity Gold Visa product page."
+    }
+  ]
+}

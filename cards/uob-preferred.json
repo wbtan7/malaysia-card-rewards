@@ -1,0 +1,147 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "uob-preferred",
+  "cardName": "UOB Preferred Card",
+  "issuer": "UOB",
+  "issuerId": "uob-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 10x UNIRM on streaming platforms (Netflix, Amazon Prime, HBO Max, YouTube Premium), 5x UNIRM on dining, entertainment & groceries, 3x UNIRM on petrol & recurring transactions, and 1x UNIRM on other local retail (20,000 UNIRM = 1,000 Enrich @ RM0.02/mile = RM0.001/pt).",
+  "rules": [
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Streaming platforms \u2014 Netflix, Amazon Prime, HBO Max, YouTube Premium (10x UNIRM)",
+      "ratePercent": 1.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 10,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "merchantsInclude": [
+        "Netflix",
+        "Amazon Prime",
+        "HBO Max",
+        "YouTube Premium"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining, entertainment & groceries (5x UNIRM)",
+      "ratePercent": 0.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "mccInclude": [
+        "5411",
+        "5811",
+        "5812",
+        "5813",
+        "5814",
+        "7832",
+        "7922"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Petrol & recurring transactions (3x UNIRM)",
+      "ratePercent": 0.3,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "mccInclude": [
+        "5541",
+        "5542"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other local retail (1x UNIRM)",
+      "ratePercent": 0.1,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.uob.com.my/personal/cards/credit-cards/uob-preferred-card.page",
+      "lastVerified": "2026-12-06",
+      "notes": "Official UOB Preferred Card product page (10x/5x/3x/1x UNIRM)."
+    },
+    {
+      "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/uob.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Enrich partner table: 20,000 UNIRinggit = 1,000 Enrich Points."
+    }
+  ]
+}

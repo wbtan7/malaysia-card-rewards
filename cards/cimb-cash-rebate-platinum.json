@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "cimb-cash-rebate-platinum",
+  "cardName": "CIMB Cash Rebate Platinum Credit Card",
+  "issuer": "CIMB",
+  "issuerId": "cimb-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Lifetime annual fee waived. Earns 5% cashback (at RM3,000+ monthly spend; 2% below RM3,000) on Groceries, Petrol, Cinema, Mobile & Utility Bill Payments via Standing Instruction, capped at RM30/month total; unlimited 0.2% cashback on other retail & online spend.",
+  "rules": [
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Groceries, Petrol, Cinema & Standing Instruction Bills (5% at RM3,000+, 2% below, cap RM30)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 30,
+      "minCycleSpend": 3000,
+      "lowerTierRate": 2,
+      "mccInclude": [
+        "5411",
+        "5541",
+        "5542",
+        "7832",
+        "4814",
+        "4899",
+        "4900"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other retail & online spend (0.2% unlimited)",
+      "ratePercent": 0.2,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/cards/credit-card/cimb-cash-rebate-platinum-credit-card.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official CIMB Cash Rebate Platinum product page."
+    }
+  ]
+}

@@ -51,3 +51,8 @@ Issuer's [debit hub](https://www.cimb.com.my/en/personal/day-to-day-banking/card
 ## Schema blockers
 
 Statement balance ≠ monthly spend; necessary for Cash Rebate Platinum. Recurring-only vs all retail, local foreign-currency/DCC fallback, points day-of-month promotions, and bank-wide quota/average-balance/merchant restrictions require explicit modeling. Do not publish dummy entries in calculator JSON. If describing coverage, label inventory versus calculated rewards and show what was verified.
+
+## 2026-12-06 Catalog Completion
+
+- All 16 personal reward-bearing CIMB / CIMB Islamic credit cards are issuer-verified against `cimb.com.my` and merged into `cards/` (16/17).
+- Deferred / excluded (1/17): **CIMB SME BusinessCard** (corporate/SME commercial card excluded from personal consumer modeling).

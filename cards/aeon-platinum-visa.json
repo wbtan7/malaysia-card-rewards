@@ -1,0 +1,80 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "aeon-platinum-visa",
+  "cardName": "AEON Member Plus (AMP) Visa Platinum Credit Card",
+  "issuer": "AEON Credit Service",
+  "issuerId": "aeoncredit-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "CALENDAR",
+  "notes": "Earns 2% cashback on online spending, 6x AEON Points on overseas spend, 5x AEON Points at AEON Stores & AEON BiG, and 1x AEON Point on other retail (200 AEON Points = RM1). Also offers 10% cashback on AEON Thank You Day (20th & 28th of each month, capped RM100/month; date-of-month promo noted here).",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas spend (6x AEON Points)",
+      "ratePercent": 3.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AEON Points",
+        "pointsPerMyr": 6,
+        "assumedMyrPerPoint": 0.005
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      }
+    },
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "AEON Stores & AEON BiG (5x AEON Points)",
+      "ratePercent": 2.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AEON Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.005
+      },
+      "spendIncrementMyr": 1,
+      "merchantsInclude": [
+        "AEON",
+        "AEON BiG",
+        "MaxValu",
+        "Daiso",
+        "AEON Wellness"
+      ]
+    },
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Online spending (2% cashback)",
+      "ratePercent": 2,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail (1x AEON Point)",
+      "ratePercent": 0.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AEON Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.005
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://myaeoncredit.com.my/aeon-cards/aeon-member-plus-visa-platinum-credit-card/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official AEON Credit Service product page (200 AEON Points = RM1)."
+    }
+  ]
+}

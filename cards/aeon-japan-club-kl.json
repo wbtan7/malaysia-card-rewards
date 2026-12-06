@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "aeon-japan-club-kl",
+  "cardName": "Japan Club of Kuala Lumpur Credit Card",
+  "issuer": "AEON Credit Service",
+  "issuerId": "aeoncredit-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "CALENDAR",
+  "notes": "Affinity card for Japan Club of Kuala Lumpur members. Earns 1x AEON Point per RM1 (200 AEON Points = RM1) plus 8% cashback at AEON Stores & AEON BiG on the 20th & 28th of each month.",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Eligible retail spend (1x AEON Point)",
+      "ratePercent": 0.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AEON Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.005
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://myaeoncredit.com.my/cards/credit-cards/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official AEON Credit Service credit cards listing."
+    }
+  ]
+}

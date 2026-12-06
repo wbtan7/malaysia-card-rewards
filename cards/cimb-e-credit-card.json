@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "cimb-e-credit-card",
+  "cardName": "CIMB e Credit Card",
+  "issuer": "CIMB",
+  "issuerId": "cimb-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 12x Bonus Points on eDAY (10th of every month) and selected e-wallet/online/auto-billing featured partners, and 1x Bonus Point on other retail spend (500 BP = RM1 = RM0.002/pt).",
+  "rules": [
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Selected online & e-wallet spend (up to 12x BP on eDAY / featured)",
+      "ratePercent": 2.4,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Bonus Points",
+        "pointsPerMyr": 12,
+        "assumedMyrPerPoint": 0.002
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail spend (1x BP)",
+      "ratePercent": 0.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Bonus Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/cards/credit-card/cimb-e-credit-card.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official CIMB e Credit Card product page."
+    }
+  ]
+}

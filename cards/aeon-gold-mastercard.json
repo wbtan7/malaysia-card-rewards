@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "aeon-gold-mastercard",
+  "cardName": "AEON Member Plus (AMP) Mastercard Gold Credit Card",
+  "issuer": "AEON Credit Service",
+  "issuerId": "aeoncredit-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "CALENDAR",
+  "notes": "Earns 5% cashback on dining, 3x AEON Points at AEON Stores & AEON BiG, and 1x AEON Point on other retail (200 AEON Points = RM1). Also offers 8% cashback on AEON Thank You Day (20th & 28th of each month).",
+  "rules": [
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining spend (5% cashback)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5813",
+        "5814"
+      ]
+    },
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "AEON Stores & AEON BiG (3x AEON Points)",
+      "ratePercent": 1.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AEON Points",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.005
+      },
+      "spendIncrementMyr": 1,
+      "merchantsInclude": [
+        "AEON",
+        "AEON BiG",
+        "MaxValu",
+        "Daiso",
+        "AEON Wellness"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail (1x AEON Point)",
+      "ratePercent": 0.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AEON Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.005
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://myaeoncredit.com.my/aeon-cards/aeon-member-plus-mastercard-gold-credit-card/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official AEON Credit Service product page (200 AEON Points = RM1)."
+    }
+  ]
+}
