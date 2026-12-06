@@ -48,3 +48,7 @@ The [Bank Islam Debit Card-i disclosure, page 1](https://www.bankislam.com/wp-co
 
 - Added Bank Islam Visa PTPTN Debit Card-i at the verified retail earn rate and a PTPTN-restricted comparison value. The issuer rewards terms and latest cited debit PDS agree on 2,000 TruPoints per RM10; this is not cashback and cannot be used as a general Bank Islam card point valuation.
 - The Visa credit cashback terms have ordered reward types, bonus tiers, and transaction eligibility that includes auto-billing. Do not equate the program's precedence with the schema's highest-reward rule without evidence they are equivalent. Mastercard credit TruPoints require a defensible current redemption basis and the products with capped bonus points need the actual cap/fallback behavior verified. Other debits and campaigns were not converted.
+
+## 2026-12-06 Catalog Completion
+
+- All 9 credit cards (`bank-islam-visa-infinite-i`, `bank-islam-visa-infinite-business-i`, `bank-islam-visa-platinum-i`, `bank-islam-visa-gold-i`, `bank-islam-mastercard-world-i`, `bank-islam-mastercard-world-premier-wealth-i`, `bank-islam-mastercard-platinum-i`, `bank-islam-mastercard-gold-i`, `bank-islam-mastercard-inspire-i`) are issuer-verified against `bankislam.com` product pages, Visa Cash Back Program T&C, and TruRewards T&C and merged into `cards/` (9/9 complete).

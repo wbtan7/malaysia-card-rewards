@@ -1,0 +1,104 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "sc-priority-banking-visa-infinite",
+  "cardName": "Standard Chartered Priority Banking Visa Infinite",
+  "issuer": "Standard Chartered Bank Malaysia",
+  "issuerId": "sc-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "availability": "INVITATION_ONLY",
+  "notes": "Legacy Priority Banking Visa Infinite (predecessor to Beyond Priority Banking). Earns 5x 360 Rewards Points per RM1 on overseas foreign-currency spend and 1x on local spend. Comparison value uses 7,000 360 Rewards Points = 1,000 Enrich Points at RM0.02/mile (RM0.002857/point).",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas foreign-currency spend (5x)",
+      "ratePercent": 1.4285,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "360\u00b0 Rewards Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.002857
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "4814",
+        "4816",
+        "4829",
+        "4899",
+        "4900",
+        "4784",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6051",
+        "6540",
+        "7995",
+        "8999",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402"
+      ],
+      "channels": {
+        "overseasOnly": true
+      },
+      "currencyExclude": [
+        "MYR"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local retail spend (1x)",
+      "ratePercent": 0.2857,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "360\u00b0 Rewards Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.002857
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "4814",
+        "4816",
+        "4829",
+        "4899",
+        "4900",
+        "4784",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6051",
+        "6540",
+        "7995",
+        "8999",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.sc.com/my/credit-cards/priority-banking-visa-infinite/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Priority Banking Visa Infinite product page (5x overseas, 1x local)."
+    },
+    {
+      "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/standard-chartered-bank.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Enrich partner table: 7,000 SCB Rewards Points = 1,000 Enrich Points for Visa Infinite."
+    }
+  ]
+}
