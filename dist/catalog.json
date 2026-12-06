@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-06T06:11:16Z",
-  "cardCount": 109,
+  "generatedAt": "2026-12-06T06:13:32Z",
+  "cardCount": 116,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -798,6 +798,99 @@
           "url": "https://www.alliancebank.com.my/Rewards",
           "notes": "Official rewards table and RM100 voucher redemptions at 60,000 TBP.",
           "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "alliance-visa-signature",
+      "cardName": "Alliance Bank Visa Signature Credit Card",
+      "issuer": "Alliance Bank",
+      "issuerId": "abmb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Marginal tiered cashback on all eligible retail spend (including Apple Pay, Google Pay, Samsung Pay): RM1–RM1,000 earns 0.05% (max RM0.50), RM1,001–RM2,000 earns 0.50% (max RM5), RM2,001–RM3,000 earns 5.00% (max RM50), and RM3,001+ earns uncapped 0.25%. Modeled with the 5% marginal band (RM2,001–RM3,000, cap RM50) and uncapped 0.25% overflow.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "All retail spend RM2,001–RM3,000 (5% marginal band)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 50,
+          "minCycleSpend": 2001,
+          "lowerTierRate": 0.5,
+          "isMarginalTier": true,
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "All retail spend above RM3,000 (0.25% uncapped)",
+          "ratePercent": 0.25,
+          "rewardUnit": "CASHBACK",
+          "minCycleSpend": 3001,
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.alliancebank.com.my/personal/Cards/Credit-Cards/visa-signature-credit-card",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Alliance Bank Visa Signature product page (up to 5% cashback on retail spend)."
+        },
+        {
+          "url": "https://www.alliancebank.com.my/fees-and-charges",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Alliance Bank fees and charges schedule."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "alliance-privilege-visa-signature",
+      "cardName": "Alliance Privilege Visa Signature Credit Card",
+      "issuer": "Alliance Bank",
+      "issuerId": "abmb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "Exclusive for Alliance Privilege / Alliance Personal clients with AUM RM300,000+. Earns the same marginal tiered base cashback as Alliance Visa Signature (up to 5% on RM2,001–RM3,000, max RM50/month; 0.25% uncapped above RM3,000), plus up to 3% additional annual cashback (AUM-tiered, requires RM120,000+ annual spend, not modeled in monthly cycle rules).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "All retail spend RM2,001–RM3,000 (5% marginal band)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 50,
+          "minCycleSpend": 2001,
+          "lowerTierRate": 0.5,
+          "isMarginalTier": true,
+          "matchAllRetail": true
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "All retail spend above RM3,000 (0.25% uncapped)",
+          "ratePercent": 0.25,
+          "rewardUnit": "CASHBACK",
+          "minCycleSpend": 3001,
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.alliancebank.com.my/personal/Cards/Credit-Cards/visa-signature-credit-card-for-alliance-privilege",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Alliance Privilege Visa Signature product page."
+        },
+        {
+          "url": "https://www.alliancebank.com.my/faqs-revision-to-alliance-privilege-visa-signature",
+          "lastVerified": "2026-12-06",
+          "notes": "Official FAQ confirming base 5% cashback structure and annual AUM-tiered additional cashback."
         }
       ]
     },
@@ -3248,6 +3341,51 @@
           "url": "https://www.muamalat.com.my/downloads/documents/Credit-Card-Cardholde-Agreement-Tawarruq.pdf",
           "notes": "General Credit Card-i cardholder agreement.",
           "lastVerified": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bank-muamalat-eon-visa-platinum-i",
+      "cardName": "Muamalat EON Visa Platinum-i",
+      "issuer": "Bank Muamalat",
+      "issuerId": "bmmb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Shariah-compliant Tawarruq co-brand card. Earns 3% cashback on contactless retail spend (capped at RM50/month) and unlimited 1% cashback on overseas face-to-face retail spend. Also earns 1x Muamalat Reward Point per RM1 on eligible spend.",
+      "rules": [
+        {
+          "categoryKey": "CONTACTLESS",
+          "categoryName": "Contactless retail spend (3%, capped RM50/month)",
+          "ratePercent": 3,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 50,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": true,
+            "physicalPosOnly": true
+          }
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas face-to-face retail (1% unlimited)",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true,
+            "physicalPosOnly": true
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.muamalat.com.my/card/personal/credit-card-i/muamalat-eon-visa-platinum-i/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Muamalat EON Visa Platinum-i product page (3% contactless cap RM50, unlimited 1% overseas face-to-face)."
         }
       ]
     },
@@ -6573,6 +6711,624 @@
           "notes": "RM1,000 calendar-month spend. Weekends: 15% dining (RM20 cap), 10% groceries/pharmacy/convenience (RM15 shared cap), 10% physical petrol MCC5542 (RM15 cap). Weekday rate 0.5%.",
           "lastVerified": "2026-11-07",
           "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "hlb-opus",
+      "cardName": "Hong Leong Bank opus Credit Card",
+      "issuer": "Hong Leong Bank",
+      "issuerId": "hlb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "Invitation-only ceramic Visa Infinite Privilege card. Earns unlimited Enrich Points: RM1 = 1 Enrich Point on Dining, RM3 = 1 Enrich Point on Travel & Retail Shopping, RM5 = 1 Enrich Point on Other retail, plus accelerated 2.5 Enrich Points per RM1 spent in Singapore, UK, Japan, Thailand, and South Korea (5-country subset not separately enforced in schema). Reference value matches HLB Infinite P (RM50 / 5,000 Enrich Points = RM0.01/point).",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining (RM1 = 1 Enrich Point)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.01
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Travel (RM3 = 1 Enrich Point)",
+          "ratePercent": 0.3333,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.3333,
+            "assumedMyrPerPoint": 0.01
+          },
+          "spendIncrementMyr": 1,
+          "minTxAmount": 3,
+          "mccInclude": [
+            "3000-3299",
+            "3501-3999",
+            "4511",
+            "4722-4723",
+            "7011"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Retail shopping (RM3 = 1 Enrich Point)",
+          "ratePercent": 0.3333,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.3333,
+            "assumedMyrPerPoint": 0.01
+          },
+          "spendIncrementMyr": 1,
+          "minTxAmount": 3,
+          "mccInclude": [
+            "5309",
+            "5311",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5699",
+            "5977"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other eligible retail (RM5 = 1 Enrich Point)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Enrich Points",
+            "pointsPerMyr": 0.2,
+            "assumedMyrPerPoint": 0.01
+          },
+          "spendIncrementMyr": 1,
+          "minTxAmount": 5,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hlb.com.my/en/personal-banking/credit-cards/travel/hlb-opus-card.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HLB opus Visa Infinite Privilege product page."
+        },
+        {
+          "url": "https://www.hlb.com.my/content/dam/hlb/my/images/Personal/Credit_Cards/hlb-opus-card/hlb-opus-credit-card-tnc-bm.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HLB opus Credit Card T&C."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "hlb-gsc-gold",
+      "cardName": "Hong Leong GSC Gold Credit Card",
+      "issuer": "Hong Leong Bank",
+      "issuerId": "hlb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "notes": "Earns 3x GSC Reward Points on GSC spend, Overseas (foreign-currency) spend, and E-commerce (online) spend; 1x on other retail spend (plus extra 1x = 2x total when Other Retail Spend >= RM1,000 in a calendar month). Petrol, government, JomPAY, FPX, and HLB QR Pay excluded. Official redemption rate: 200 GSC Reward Points = RM1 at GSC (RM0.005/point).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "GSC cinemas spend (3x GSC Reward Points)",
+          "ratePercent": 1.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "GSC Reward Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "merchantsInclude": [
+            "GSC",
+            "Golden Screen Cinemas"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas foreign-currency spend (3x GSC Reward Points)",
+          "ratePercent": 1.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "GSC Reward Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "currencyExclude": [
+            "MYR"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "E-commerce online retail spend (3x GSC Reward Points)",
+          "ratePercent": 1.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "GSC Reward Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other retail spend (2x at RM1,000+/month, 1x below)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "GSC Reward Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "minCycleSpend": 1000,
+          "lowerTierRate": 0.5,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hlb.com.my/en/personal-banking/credit-cards/rewards-points/gsc-gold-and-platinum-cards.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HLB GSC Gold & Platinum product page."
+        },
+        {
+          "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/GSC/hlb-gsc-hl-credit-card-tnc-en.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official GSC HLB Credit Card T&C Clauses 23–29 (3x/1x+1x earn rates and 200 RP = RM1 redemption)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "hlb-gsc-platinum",
+      "cardName": "Hong Leong GSC Platinum Credit Card",
+      "issuer": "Hong Leong Bank",
+      "issuerId": "hlb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "notes": "Earns 3x GSC Reward Points on GSC spend, Overseas (foreign-currency) spend, and E-commerce (online) spend; 1x on other retail spend (plus extra 1x = 2x total when Other Retail Spend >= RM1,000 in a calendar month). Petrol, government, JomPAY, FPX, and HLB QR Pay excluded. Official redemption rate: 200 GSC Reward Points = RM1 at GSC (RM0.005/point).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "GSC cinemas spend (3x GSC Reward Points)",
+          "ratePercent": 1.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "GSC Reward Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "merchantsInclude": [
+            "GSC",
+            "Golden Screen Cinemas"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas foreign-currency spend (3x GSC Reward Points)",
+          "ratePercent": 1.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "GSC Reward Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "currencyExclude": [
+            "MYR"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "E-commerce online retail spend (3x GSC Reward Points)",
+          "ratePercent": 1.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "GSC Reward Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other retail spend (2x at RM1,000+/month, 1x below)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "GSC Reward Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "minCycleSpend": 1000,
+          "lowerTierRate": 0.5,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405",
+            "5541",
+            "5542"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hlb.com.my/en/personal-banking/credit-cards/rewards-points/gsc-gold-and-platinum-cards.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HLB GSC Gold & Platinum product page."
+        },
+        {
+          "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/GSC/hlb-gsc-hl-credit-card-tnc-en.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official GSC HLB Credit Card T&C Clauses 23–29 (3x/1x+1x earn rates and 200 RP = RM1 redemption)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "hlb-sutera-platinum",
+      "cardName": "Hong Leong Sutera Platinum Credit Card",
+      "issuer": "Hong Leong Bank",
+      "issuerId": "hlb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Unlimited 8x HLB Reward Points on selected online merchants (Lazada, Shopee, Grab, Foodpanda, Touch n Go, MYEG, Spotify, Netflix, iTunes, GSC), Groceries (MCC 5411), Pharmacies (MCC 5912), MyNews, 7-Eleven, Dining (MCC 5811/5812/5814), and Overseas non-MYR spend; 1x on other eligible retail. Valuation uses official Hong Leong Club Rewards OTSR rate of 500 Reward Points = RM1 (RM0.002/point).",
+      "rules": [
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Selected online merchants (8x HLB Reward Points)",
+          "ratePercent": 1.6,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HLB Reward Points",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "merchantsInclude": [
+            "Lazada",
+            "Shopee",
+            "Grab",
+            "Foodpanda",
+            "Touch 'n Go",
+            "MYEG",
+            "Spotify",
+            "Netflix",
+            "iTunes",
+            "GSC"
+          ],
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries, Pharmacies & Essentials (8x HLB Reward Points)",
+          "ratePercent": 1.6,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HLB Reward Points",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5411",
+            "5912"
+          ],
+          "merchantsInclude": [
+            "MyNews",
+            "7-Eleven"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining (8x HLB Reward Points)",
+          "ratePercent": 1.6,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HLB Reward Points",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas non-MYR spend (8x HLB Reward Points)",
+          "ratePercent": 1.6,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HLB Reward Points",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "currencyExclude": [
+            "MYR"
+          ],
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail spend (1x HLB Reward Point)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "HLB Reward Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6050",
+            "6051",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hlb.com.my/en/personal-banking/credit-cards/rewards-points/sutera-platinum-card.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official HLB Sutera Platinum product page: 8x categories and unlimited cap."
+        },
+        {
+          "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/CreditCard/Rewards/club-rewards-catalogue-tnc.pdf",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Hong Leong Club Rewards T&C Clause 8.2: 500 Reward Points = RM1 OTSR."
         }
       ]
     },

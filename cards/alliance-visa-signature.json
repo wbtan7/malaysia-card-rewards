@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "alliance-visa-signature",
+  "cardName": "Alliance Bank Visa Signature Credit Card",
+  "issuer": "Alliance Bank",
+  "issuerId": "abmb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Marginal tiered cashback on all eligible retail spend (including Apple Pay, Google Pay, Samsung Pay): RM1\u2013RM1,000 earns 0.05% (max RM0.50), RM1,001\u2013RM2,000 earns 0.50% (max RM5), RM2,001\u2013RM3,000 earns 5.00% (max RM50), and RM3,001+ earns uncapped 0.25%. Modeled with the 5% marginal band (RM2,001\u2013RM3,000, cap RM50) and uncapped 0.25% overflow.",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "All retail spend RM2,001\u2013RM3,000 (5% marginal band)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 50,
+      "minCycleSpend": 2001,
+      "lowerTierRate": 0.5,
+      "isMarginalTier": true,
+      "matchAllRetail": true
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "All retail spend above RM3,000 (0.25% uncapped)",
+      "ratePercent": 0.25,
+      "rewardUnit": "CASHBACK",
+      "minCycleSpend": 3001,
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.alliancebank.com.my/personal/Cards/Credit-Cards/visa-signature-credit-card",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Alliance Bank Visa Signature product page (up to 5% cashback on retail spend)."
+    },
+    {
+      "url": "https://www.alliancebank.com.my/fees-and-charges",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Alliance Bank fees and charges schedule."
+    }
+  ]
+}
