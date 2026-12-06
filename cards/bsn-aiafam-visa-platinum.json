@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "bsn-aiafam-visa-platinum",
+  "cardName": "BSN-AIAFAM Visa Platinum Credit Card",
+  "issuer": "Bank Simpanan Nasional (BSN)",
+  "issuerId": "bsn-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "availability": "PUBLIC",
+  "colorHex": "#00827F",
+  "cycle": "STATEMENT",
+  "minMonthlySpend": 0,
+  "maxMonthlyCashbackCap": 0,
+  "searchAliases": [
+    "bsn",
+    "aiafam",
+    "aia",
+    "insurance",
+    "cashback"
+  ],
+  "notes": "Earns unlimited 0.8% cashback on eligible AIAFAM insurance premium transactions (for cardholders not enrolled in the 12-month Zero Interest Plan, or for AIAFAM premiums below RM601) and unlimited 0.4% cashback on other eligible retail spend. Does not earn Happy Rewards points. Excludes government, charity, cash advances, balance transfers, and ZIP-enrolled AIAFAM premiums > RM601.",
+  "rules": [
+    {
+      "categoryKey": "INSURANCE",
+      "categoryName": "AIAFAM Insurance Premiums (0.8% Unlimited)",
+      "ratePercent": 0.8,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5960",
+        "6300"
+      ],
+      "mccExclude": [],
+      "merchantsInclude": [
+        "AIA",
+        "AIAFAM"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other Eligible Retail (0.4% Unlimited)",
+      "ratePercent": 0.4,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6050",
+        "6051",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/aiafam/supplementary_agreement.pdf",
+      "notes": "Official BSN-AIAFAM Visa Platinum Cardholder Agreement: 0.8% unlimited cashback on AIAFAM insurance premiums (non-ZIP / < RM601) and 0.4% unlimited cashback on other retail.",
+      "lastVerified": "2026-12-05",
+      "contentHash": null
+    }
+  ]
+}

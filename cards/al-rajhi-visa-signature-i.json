@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "al-rajhi-visa-signature-i",
+  "cardName": "alrajhi bank Malaysia Visa Signature Credit Card-i",
+  "issuer": "alrajhi bank Malaysia",
+  "issuerId": "alrajhi-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "availability": "PUBLIC",
+  "colorHex": "#1B365D",
+  "cycle": "STATEMENT",
+  "minMonthlySpend": 0,
+  "maxMonthlyCashbackCap": 0,
+  "searchAliases": [
+    "al rajhi",
+    "alrajhi",
+    "visa signature",
+    "overseas",
+    "islamic"
+  ],
+  "notes": "Earns 10% cashback on eligible overseas foreign-currency retail spending (capped at RM80 per statement cycle) and unlimited 0.6% cashback on all other eligible local MYR retail purchases. Cashback is computed in whole-RM blocks (spendIncrementMyr: 1) and credited on statement cycle date. Excludes non-Shariah merchants, cash advances, balance transfers, government, charity, JomPAY, FPX, and DuitNow QR.",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas Foreign-Currency Retail (10%)",
+      "ratePercent": 10,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 80,
+      "minTxAmount": 1,
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "currencyExclude": [
+        "MYR"
+      ],
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": true
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6050",
+        "6051",
+        "6211",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other Eligible Local Retail (0.6% Unlimited)",
+      "ratePercent": 0.6,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0,
+      "minTxAmount": 1,
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6050",
+        "6051",
+        "6211",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.alrajhibank.com.my/personal/cards/credit-cards/",
+      "notes": "Official product page: 10% overseas cashback (RM80/month cap) and unlimited 0.6% local retail cashback.",
+      "lastVerified": "2026-12-05",
+      "contentHash": null
+    },
+    {
+      "url": "https://www.alrajhibank.com.my/assets/files/ARBM_Cash_Back_TC_ENG_bc01b5ff5b.pdf",
+      "notes": "Official Credit Card-i Cashback Program Terms and Conditions.",
+      "lastVerified": "2026-12-05",
+      "contentHash": null
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-05T07:17:46Z",
-  "cardCount": 90,
+  "generatedAt": "2026-12-06T06:05:58Z",
+  "cardCount": 95,
   "cards": [
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -803,6 +803,280 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "al-rajhi-visa-platinum-i",
+      "cardName": "alrajhi bank Malaysia Visa Platinum Credit Card-i",
+      "issuer": "alrajhi bank Malaysia",
+      "issuerId": "alrajhi-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "availability": "PUBLIC",
+      "colorHex": "#0055A5",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5% cashback on Dining, Groceries, Online purchases, and Utilities (shared RM30 cap per statement cycle across principal & supplementary cards) and 0.2% unlimited cashback on other eligible retail. Whole-RM spend block rounding (spendIncrementMyr: 1). Excludes petrol, non-Shariah merchants, e-wallet reloads (MCC 6540), government, charity, JomPAY, FPX, DuitNow QR, instalments, and cash advances. Note: bonus-category spend after the RM30 cap does not fall back to 0.2%.",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining (5%)",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 5,
+          "minTxAmount": 1,
+          "spendIncrementMyr": 1,
+          "monthlyCap": 30,
+          "sharedCapGroup": "platinum-bonus",
+          "validFrom": "2026-03-18",
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6050",
+            "6051",
+            "6540",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries (5%)",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 5,
+          "minTxAmount": 1,
+          "spendIncrementMyr": 1,
+          "monthlyCap": 30,
+          "sharedCapGroup": "platinum-bonus",
+          "validFrom": "2026-03-18",
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6050",
+            "6051",
+            "6540",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "5411",
+            "5422",
+            "5441",
+            "5451",
+            "5462",
+            "5499"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online Purchases (5%)",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 5,
+          "minTxAmount": 1,
+          "spendIncrementMyr": 1,
+          "monthlyCap": 30,
+          "sharedCapGroup": "platinum-bonus",
+          "validFrom": "2026-03-18",
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6050",
+            "6051",
+            "6540",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          }
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Utilities (5%)",
+          "rewardUnit": "CASHBACK",
+          "ratePercent": 5,
+          "minTxAmount": 1,
+          "spendIncrementMyr": 1,
+          "monthlyCap": 30,
+          "sharedCapGroup": "platinum-bonus",
+          "validFrom": "2026-03-18",
+          "mccExclude": [
+            "5541",
+            "5542",
+            "6050",
+            "6051",
+            "6540",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ],
+          "mccInclude": [
+            "4812",
+            "4813",
+            "4814",
+            "4816",
+            "4821",
+            "4899",
+            "4900"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.alrajhibank.com.my/personal/cards/credit-cards/",
+          "lastVerified": "2026-12-05",
+          "notes": "Official issuer product page: 5% cashback on dining, groceries, online, utilities (RM30/month cap) and 0.2% unlimited on other eligible retail.",
+          "contentHash": null
+        },
+        {
+          "url": "https://www.alrajhibank.com.my/assets/files/ARBM_Cash_Back_TC_ENG_bc01b5ff5b.pdf",
+          "lastVerified": "2026-12-05",
+          "notes": "Official Credit Card-i Cashback Program Terms and Conditions (effective 18 March 2026).",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "al-rajhi-visa-signature-i",
+      "cardName": "alrajhi bank Malaysia Visa Signature Credit Card-i",
+      "issuer": "alrajhi bank Malaysia",
+      "issuerId": "alrajhi-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "availability": "PUBLIC",
+      "colorHex": "#1B365D",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 0,
+      "maxMonthlyCashbackCap": 0,
+      "searchAliases": [
+        "al rajhi",
+        "alrajhi",
+        "visa signature",
+        "overseas",
+        "islamic"
+      ],
+      "notes": "Earns 10% cashback on eligible overseas foreign-currency retail spending (capped at RM80 per statement cycle) and unlimited 0.6% cashback on all other eligible local MYR retail purchases. Cashback is computed in whole-RM blocks (spendIncrementMyr: 1) and credited on statement cycle date. Excludes non-Shariah merchants, cash advances, balance transfers, government, charity, JomPAY, FPX, and DuitNow QR.",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas Foreign-Currency Retail (10%)",
+          "ratePercent": 10,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 80,
+          "minTxAmount": 1,
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "currencyExclude": [
+            "MYR"
+          ],
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6050",
+            "6051",
+            "6211",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other Eligible Local Retail (0.6% Unlimited)",
+          "ratePercent": 0.6,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0,
+          "minTxAmount": 1,
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6050",
+            "6051",
+            "6211",
+            "6540",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.alrajhibank.com.my/personal/cards/credit-cards/",
+          "notes": "Official product page: 10% overseas cashback (RM80/month cap) and unlimited 0.6% local retail cashback.",
+          "lastVerified": "2026-12-05",
+          "contentHash": null
+        },
+        {
+          "url": "https://www.alrajhibank.com.my/assets/files/ARBM_Cash_Back_TC_ENG_bc01b5ff5b.pdf",
+          "notes": "Official Credit Card-i Cashback Program Terms and Conditions.",
+          "lastVerified": "2026-12-05",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "ambank-visa-platinum",
       "cardName": "AmBank Visa Platinum Card",
@@ -1572,6 +1846,258 @@
           "url": "https://www.bankrakyat.com.my/portal-main/article/customer-loyalty-programme",
           "lastVerified": "2026-12-03",
           "notes": "Issuer retail point cash redemption rate: RM0.10 per ten points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bsn-visa-cash-back",
+      "cardName": "BSN Visa Cash Back Credit Card",
+      "issuer": "Bank Simpanan Nasional (BSN)",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "availability": "PUBLIC",
+      "colorHex": "#00827F",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 3000,
+      "maxMonthlyCashbackCap": 0,
+      "searchAliases": [
+        "bsn",
+        "bsn cashback",
+        "visa cash back",
+        "groceries",
+        "dining",
+        "petrol"
+      ],
+      "notes": "Tiered cashback on local Groceries, Dining, and Petrol (capped at RM15 per category per month, max RM45 across the 3 categories): 5% at RM3,000+ monthly retail spend, 1% at RM1,000–RM2,999, and 0.2% below RM1,000. Unlimited 1% on overseas retail spend and 0.2% on other local retail spend per product page (note: older PDS versions listed a RM15 cap on other retail; current product page states unlimited). Schema v1 models the top RM3,000 tier (5%) with lowerTierRate 1% (mid tier RM1,000–RM2,999; below RM1,000 drops to 0.2%).",
+      "rules": [
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries (5% at RM3k+ / 1% at RM1k+)",
+          "ratePercent": 5,
+          "lowerTierRate": 1,
+          "minCycleSpend": 3000,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5411"
+          ],
+          "mccExclude": []
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining (5% at RM3k+ / 1% at RM1k+)",
+          "ratePercent": 5,
+          "lowerTierRate": 1,
+          "minCycleSpend": 3000,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ],
+          "mccExclude": []
+        },
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol (5% at RM3k+ / 1% at RM1k+)",
+          "ratePercent": 5,
+          "lowerTierRate": 1,
+          "minCycleSpend": 3000,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "mccExclude": []
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas Retail (1% Unlimited)",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": true
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other Local Retail (0.2% Unlimited)",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/page/bsn-visa-cash-back-credit-card",
+          "notes": "Official product page: tiered 5%/1%/0.2% on Groceries, Dining, Petrol (RM15 cap each), 1% unlimited overseas, 0.2% unlimited other local retail.",
+          "lastVerified": "2026-12-05",
+          "contentHash": null
+        },
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/visa_cash_back/tnc.pdf",
+          "notes": "Official BSN Visa Cash Back Credit Card Terms and Conditions.",
+          "lastVerified": "2026-12-05",
+          "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "bsn-aiafam-visa-platinum",
+      "cardName": "BSN-AIAFAM Visa Platinum Credit Card",
+      "issuer": "Bank Simpanan Nasional (BSN)",
+      "issuerId": "bsn-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "availability": "PUBLIC",
+      "colorHex": "#00827F",
+      "cycle": "STATEMENT",
+      "minMonthlySpend": 0,
+      "maxMonthlyCashbackCap": 0,
+      "searchAliases": [
+        "bsn",
+        "aiafam",
+        "aia",
+        "insurance",
+        "cashback"
+      ],
+      "notes": "Earns unlimited 0.8% cashback on eligible AIAFAM insurance premium transactions (for cardholders not enrolled in the 12-month Zero Interest Plan, or for AIAFAM premiums below RM601) and unlimited 0.4% cashback on other eligible retail spend. Does not earn Happy Rewards points. Excludes government, charity, cash advances, balance transfers, and ZIP-enrolled AIAFAM premiums > RM601.",
+      "rules": [
+        {
+          "categoryKey": "INSURANCE",
+          "categoryName": "AIAFAM Insurance Premiums (0.8% Unlimited)",
+          "ratePercent": 0.8,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5960",
+            "6300"
+          ],
+          "mccExclude": [],
+          "merchantsInclude": [
+            "AIA",
+            "AIAFAM"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other Eligible Retail (0.4% Unlimited)",
+          "ratePercent": 0.4,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 0,
+          "matchAllRetail": true,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6050",
+            "6051",
+            "7995",
+            "8398",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/aiafam/supplementary_agreement.pdf",
+          "notes": "Official BSN-AIAFAM Visa Platinum Cardholder Agreement: 0.8% unlimited cashback on AIAFAM insurance premiums (non-ZIP / < RM601) and 0.4% unlimited cashback on other retail.",
+          "lastVerified": "2026-12-05",
+          "contentHash": null
         }
       ]
     },
@@ -6856,6 +7382,120 @@
           "url": "https://www.sc.com/my/credit-cards/journey/",
           "lastVerified": "2026-12-03",
           "notes": "Issuer product page and 2:1 airline transfer."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "sc-simply-cash",
+      "cardName": "Standard Chartered Simply Cash Credit Card",
+      "issuer": "Standard Chartered Bank Malaysia",
+      "issuerId": "sc-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "availability": "UNKNOWN",
+      "colorHex": "#0072AA",
+      "cycle": "CALENDAR",
+      "minMonthlySpend": 2500,
+      "maxMonthlyCashbackCap": 40,
+      "searchAliases": [
+        "sc",
+        "scb",
+        "standard chartered",
+        "simply cash",
+        "petrol",
+        "groceries",
+        "dining"
+      ],
+      "notes": "Earns 15% cashback on Petrol (RM20 cap) and Selected Groceries + Dining (RM20 shared cap; total RM40/calendar month) when monthly retail spend is RM2,500+. Below RM2,500 spend, earns 0.5% capped at RM10/month. Listed in Standard Chartered's fee booklet and product page; not on the current public comparison list (availability: UNKNOWN). Excludes utilities, insurance, government, charity, JomPAY/FPX/DuitNow QR (MCC 8999), casino/quasi-cash, and instalment plans.",
+      "rules": [
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol (15% at RM2.5k+ / 0.5% below)",
+          "ratePercent": 15,
+          "lowerTierRate": 0.5,
+          "minCycleSpend": 2500,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 20,
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "mccExclude": []
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Selected Groceries (15% at RM2.5k+ / 0.5% below)",
+          "ratePercent": 15,
+          "lowerTierRate": 0.5,
+          "minCycleSpend": 2500,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 20,
+          "sharedCapGroup": "grocery-dining",
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [],
+          "mccExclude": [],
+          "merchantsInclude": [
+            "AEON",
+            "AEON BIG",
+            "Ben's Independent Grocer",
+            "Cold Storage",
+            "ECONSAVE",
+            "Everrise",
+            "Giant",
+            "Jaya Grocer",
+            "Lotus's",
+            "Lulu Hypermarket",
+            "Mercato",
+            "Mydin",
+            "Servay",
+            "Village Grocer"
+          ]
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining (15% at RM2.5k+ / 0.5% below)",
+          "ratePercent": 15,
+          "lowerTierRate": 0.5,
+          "minCycleSpend": 2500,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 20,
+          "sharedCapGroup": "grocery-dining",
+          "matchAllRetail": false,
+          "channels": {
+            "contactlessOnly": false,
+            "physicalPosOnly": false,
+            "onlineOnly": false,
+            "overseasOnly": false
+          },
+          "mccInclude": [
+            "5812",
+            "5814"
+          ],
+          "mccExclude": []
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sc.com/my/credit-cards/simply-cash/",
+          "notes": "Official Standard Chartered Simply Cash product page: 15% cashback at RM2,500+ calendar month spend (RM20 Petrol cap + RM20 shared Selected Groceries & Dining cap; 0.5% capped at RM10 below RM2,500), eligible grocery merchant list, dining MCCs 5812/5814, and exclusions.",
+          "lastVerified": "2026-12-05",
+          "contentHash": null
         }
       ]
     },

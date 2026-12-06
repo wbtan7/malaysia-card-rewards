@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "sc-simply-cash",
+  "cardName": "Standard Chartered Simply Cash Credit Card",
+  "issuer": "Standard Chartered Bank Malaysia",
+  "issuerId": "sc-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "availability": "UNKNOWN",
+  "colorHex": "#0072AA",
+  "cycle": "CALENDAR",
+  "minMonthlySpend": 2500,
+  "maxMonthlyCashbackCap": 40,
+  "searchAliases": [
+    "sc",
+    "scb",
+    "standard chartered",
+    "simply cash",
+    "petrol",
+    "groceries",
+    "dining"
+  ],
+  "notes": "Earns 15% cashback on Petrol (RM20 cap) and Selected Groceries + Dining (RM20 shared cap; total RM40/calendar month) when monthly retail spend is RM2,500+. Below RM2,500 spend, earns 0.5% capped at RM10/month. Listed in Standard Chartered's fee booklet and product page; not on the current public comparison list (availability: UNKNOWN). Excludes utilities, insurance, government, charity, JomPAY/FPX/DuitNow QR (MCC 8999), casino/quasi-cash, and instalment plans.",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Petrol (15% at RM2.5k+ / 0.5% below)",
+      "ratePercent": 15,
+      "lowerTierRate": 0.5,
+      "minCycleSpend": 2500,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 20,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5541",
+        "5542"
+      ],
+      "mccExclude": []
+    },
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Selected Groceries (15% at RM2.5k+ / 0.5% below)",
+      "ratePercent": 15,
+      "lowerTierRate": 0.5,
+      "minCycleSpend": 2500,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 20,
+      "sharedCapGroup": "grocery-dining",
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [],
+      "mccExclude": [],
+      "merchantsInclude": [
+        "AEON",
+        "AEON BIG",
+        "Ben's Independent Grocer",
+        "Cold Storage",
+        "ECONSAVE",
+        "Everrise",
+        "Giant",
+        "Jaya Grocer",
+        "Lotus's",
+        "Lulu Hypermarket",
+        "Mercato",
+        "Mydin",
+        "Servay",
+        "Village Grocer"
+      ]
+    },
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining (15% at RM2.5k+ / 0.5% below)",
+      "ratePercent": 15,
+      "lowerTierRate": 0.5,
+      "minCycleSpend": 2500,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 20,
+      "sharedCapGroup": "grocery-dining",
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5812",
+        "5814"
+      ],
+      "mccExclude": []
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.sc.com/my/credit-cards/simply-cash/",
+      "notes": "Official Standard Chartered Simply Cash product page: 15% cashback at RM2,500+ calendar month spend (RM20 Petrol cap + RM20 shared Selected Groceries & Dining cap; 0.5% capped at RM10 below RM2,500), eligible grocery merchant list, dining MCCs 5812/5814, and exclusions.",
+      "lastVerified": "2026-12-05",
+      "contentHash": null
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "bsn-visa-cash-back",
+  "cardName": "BSN Visa Cash Back Credit Card",
+  "issuer": "Bank Simpanan Nasional (BSN)",
+  "issuerId": "bsn-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "availability": "PUBLIC",
+  "colorHex": "#00827F",
+  "cycle": "STATEMENT",
+  "minMonthlySpend": 3000,
+  "maxMonthlyCashbackCap": 0,
+  "searchAliases": [
+    "bsn",
+    "bsn cashback",
+    "visa cash back",
+    "groceries",
+    "dining",
+    "petrol"
+  ],
+  "notes": "Tiered cashback on local Groceries, Dining, and Petrol (capped at RM15 per category per month, max RM45 across the 3 categories): 5% at RM3,000+ monthly retail spend, 1% at RM1,000–RM2,999, and 0.2% below RM1,000. Unlimited 1% on overseas retail spend and 0.2% on other local retail spend per product page (note: older PDS versions listed a RM15 cap on other retail; current product page states unlimited). Schema v1 models the top RM3,000 tier (5%) with lowerTierRate 1% (mid tier RM1,000–RM2,999; below RM1,000 drops to 0.2%).",
+  "rules": [
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Groceries (5% at RM3k+ / 1% at RM1k+)",
+      "ratePercent": 5,
+      "lowerTierRate": 1,
+      "minCycleSpend": 3000,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5411"
+      ],
+      "mccExclude": []
+    },
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining (5% at RM3k+ / 1% at RM1k+)",
+      "ratePercent": 5,
+      "lowerTierRate": 1,
+      "minCycleSpend": 3000,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5814"
+      ],
+      "mccExclude": []
+    },
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Petrol (5% at RM3k+ / 1% at RM1k+)",
+      "ratePercent": 5,
+      "lowerTierRate": 1,
+      "minCycleSpend": 3000,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15,
+      "matchAllRetail": false,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [
+        "5541",
+        "5542"
+      ],
+      "mccExclude": []
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas Retail (1% Unlimited)",
+      "ratePercent": 1,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": true
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other Local Retail (0.2% Unlimited)",
+      "ratePercent": 0.2,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 0,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": false,
+        "physicalPosOnly": false,
+        "onlineOnly": false,
+        "overseasOnly": false
+      },
+      "mccInclude": [],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.bsn.com.my/page/bsn-visa-cash-back-credit-card",
+      "notes": "Official product page: tiered 5%/1%/0.2% on Groceries, Dining, Petrol (RM15 cap each), 1% unlimited overseas, 0.2% unlimited other local retail.",
+      "lastVerified": "2026-12-05",
+      "contentHash": null
+    },
+    {
+      "url": "https://www.bsn.com.my/cms/upload/pdf/personal/cards/visa_cash_back/tnc.pdf",
+      "notes": "Official BSN Visa Cash Back Credit Card Terms and Conditions.",
+      "lastVerified": "2026-12-05",
+      "contentHash": null
+    }
+  ]
+}
