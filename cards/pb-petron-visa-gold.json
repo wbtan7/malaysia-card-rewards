@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "pb-petron-visa-gold",
+  "cardName": "PB-Petron Visa Gold Credit Card",
+  "issuer": "Public Bank",
+  "issuerId": "pbb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Tiered cash rebate at Petron service stations (PBB-acquired terminals): <=RM100 0.5%, >RM100\u2013200 1%, >RM200\u2013500 2%, >RM500\u2013800 3%, >RM800 5%, capped at RM50/month combined. Unlimited 0.1% Cash MegaBonus on other local and overseas retail purchases.",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Petron service stations (5% at >RM800/mo, capped RM50)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 50,
+      "minCycleSpend": 800.01,
+      "lowerTierRate": 3,
+      "tierSpendByCategory": true,
+      "merchantsInclude": [
+        "Petron"
+      ],
+      "mccInclude": [
+        "5541",
+        "5542"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other retail purchases (0.1% unlimited)",
+      "ratePercent": 0.1,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pbebank.com/en/cards/our-cards/pb-petron-visa-gold-credit-card/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official PB-Petron Visa Gold product page (tiered 0.5%\u20135% Petron cap RM50 + 0.1% other)."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "hsbc-premier-travel-mastercard",
+  "cardName": "HSBC Premier Travel Mastercard Credit Card",
+  "issuer": "HSBC Bank Malaysia",
+  "issuerId": "hsbc-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "availability": "INVITATION_ONLY",
+  "notes": "By invitation only for HSBC Premier Elite customers (min TRB RM3,000,000). Earns 1.1 Air Miles per RM1 overseas spend and 1 Air Mile per RM4 local spend (min RM4). Official Premier Travel Rewards Catalogue converts 10,000 Air Miles = 10,000 Enrich Points (1:1); valued at RM0.02/mile.",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas spend (1.1 Air Miles / RM1)",
+      "ratePercent": 2.2,
+      "rewardUnit": "MILES",
+      "pointsSpec": {
+        "pointName": "HSBC Air Miles",
+        "pointsPerMyr": 1.1,
+        "assumedMyrPerPoint": 0.02
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local spend (1 Air Mile / RM4)",
+      "ratePercent": 0.5,
+      "rewardUnit": "MILES",
+      "pointsSpec": {
+        "pointName": "HSBC Air Miles",
+        "pointsPerMyr": 0.25,
+        "assumedMyrPerPoint": 0.02
+      },
+      "minTxAmount": 4,
+      "spendIncrementMyr": 4,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.hsbc.com.my/credit-cards/products/premier-travel/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official HSBC Premier Travel Mastercard product page."
+    },
+    {
+      "url": "https://sp.hsbc.com.my/rewardspremiertravel",
+      "lastVerified": "2026-12-06",
+      "notes": "Official HSBC Premier Travel Rewards Catalogue (10,000 Air Miles = 10,000 Enrich Points)."
+    }
+  ]
+}

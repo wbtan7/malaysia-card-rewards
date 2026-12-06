@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "pb-platinum-mastercard",
+  "cardName": "PB Platinum Mastercard Credit Card",
+  "issuer": "Public Bank",
+  "issuerId": "pbb-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 1x VIP Point per RM1 eligible retail spend (3-year expiry). Valuation uses official 1 May 2026 PB Preferred Redemption e-Catalogue rate of 12,500 Points = 1,000 Enrich Points at RM0.02/mile (RM0.0016/point).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "All eligible retail spend (1x VIP Point)",
+      "ratePercent": 0.16,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "VIP Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.0016
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pbebank.com/en/cards/our-cards/pb-platinum-mastercard-credit-card/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official PB Platinum Mastercard product page."
+    },
+    {
+      "url": "https://www.pbebank.com/en/announcements/revision-of-air-miles-redemption-points-in-pb-preferred-redemption-e-catalogue/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official 1 May 2026 air miles conversion: 12,500 Points = 1,000 Enrich Points."
+    }
+  ]
+}

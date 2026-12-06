@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "pb-aia-visa-gold",
+  "cardName": "PB-AIA Visa Gold Credit Card",
+  "issuer": "Public Bank",
+  "issuerId": "pbb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 0.2% cash rebate on AIA insurance premiums acquired by PBB at AIA branches (excludes internet/e-commerce and Direct Debit) and unlimited 0.1% Cash MegaBonus on other retail purchases.",
+  "rules": [
+    {
+      "categoryKey": "INSURANCE",
+      "categoryName": "AIA insurance premiums at AIA branches (0.2%)",
+      "ratePercent": 0.2,
+      "rewardUnit": "CASHBACK",
+      "merchantsInclude": [
+        "AIA"
+      ],
+      "mccInclude": [
+        "6300"
+      ],
+      "channels": {
+        "physicalPosOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other retail purchases (0.1% unlimited)",
+      "ratePercent": 0.1,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pbebank.com/media/3rjfqkys/credit-pbb-05122023en.pdf",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Public Bank Credit Card Product Disclosure Sheet (PB-AIA Visa Gold)."
+    }
+  ]
+}

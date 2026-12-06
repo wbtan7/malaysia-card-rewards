@@ -47,3 +47,8 @@ Reviewed 2026-12-03. The lists below are based on the issuer sources cited for e
 - PB Scholar Debit Card
 
 [Issuer disclosure sheets](https://www.pbebank.com/en/cards/cards-help-centre/credit-card-debit-card-product-disclosure-sheet/) provide a cross-check. No standalone prepaid card was identified on the cited comparison page.
+
+## 2026-12-06 Catalog Completion
+
+- All 16 personal reward-bearing Public Bank / Public Islamic Bank credit cards are issuer-verified and merged into `cards/` (including `pb-mutual-gold-visa-platinum`, `pb-platinum-mastercard`, `pb-visa-signature`, `pb-world-mastercard`, `pb-aia-visa-gold`, `pb-petron-visa-gold`).
+- Deferred / excluded (2/18): **PB Visa Business** and **PB Visa Commercial** (corporate/commercial cards excluded from personal consumer modeling).

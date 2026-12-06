@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "hsbc-amanah-mpower-platinum-i",
+  "cardName": "HSBC Amanah MPower Platinum Credit Card-i",
+  "issuer": "HSBC Amanah Malaysia",
+  "issuerId": "hsbcamanah-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 8% bonus cashback (at RM2,000+ monthly spend; 1% below RM2,000) on Petrol, participating Groceries (Giant, Lotus's, AEON BiG, Mydin), and selected eWallets (Samsung Pay, GrabPay, Touch 'n Go, FavePay), capped at RM15 per category per month. Other eligible retail earns 0.2% cashback.",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Petrol (8% at RM2,000+ spend, 1% below, cap RM15/mo)",
+      "ratePercent": 8,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15,
+      "minCycleSpend": 2000,
+      "lowerTierRate": 1,
+      "mccInclude": [
+        "5541",
+        "5542"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Participating groceries \u2014 Giant, Lotus's, AEON BiG, Mydin (8% at RM2,000+, cap RM15/mo)",
+      "ratePercent": 8,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15,
+      "minCycleSpend": 2000,
+      "lowerTierRate": 1,
+      "merchantsInclude": [
+        "Giant",
+        "Lotus's",
+        "AEON BiG",
+        "Mydin"
+      ],
+      "mccInclude": [
+        "5411"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "EWALLET",
+      "categoryName": "Selected eWallets \u2014 TNG, GrabPay, FavePay, Samsung Pay (8% at RM2,000+, cap RM15/mo)",
+      "ratePercent": 8,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 15,
+      "minCycleSpend": 2000,
+      "lowerTierRate": 1,
+      "merchantsInclude": [
+        "Touch 'n Go",
+        "GrabPay",
+        "FavePay",
+        "Samsung Pay"
+      ],
+      "mccInclude": [
+        "6540"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail spend (0.2%)",
+      "ratePercent": 0.2,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.hsbcamanah.com.my/credit-cards/products/mpower-platinum-i/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official HSBC Amanah MPower Platinum Credit Card-i product page."
+    }
+  ]
+}

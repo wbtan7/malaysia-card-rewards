@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "hsbc-amanah-premier-world-i",
+  "cardName": "HSBC Amanah Premier World Mastercard Credit Card-i",
+  "issuer": "HSBC Amanah Malaysia",
+  "issuerId": "hsbcamanah-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "availability": "INVITATION_ONLY",
+  "notes": "Exclusively for HSBC Amanah Premier customers. Earns unlimited 1% cashback on all overseas spend and unlimited 0.5% cashback on all local retail spend.",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas spend (1% unlimited)",
+      "ratePercent": 1,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local retail spend (0.5% unlimited)",
+      "ratePercent": 0.5,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.hsbcamanah.com.my/credit-cards/products/premier-world-mastercard-i/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official HSBC Amanah Premier World Mastercard Credit Card-i product page (1% overseas, 0.5% local unlimited)."
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "hsbc-premier-world-mastercard",
+  "cardName": "HSBC Premier World Mastercard Credit Card",
+  "issuer": "HSBC Bank Malaysia",
+  "issuerId": "hsbc-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "availability": "INVITATION_ONLY",
+  "notes": "For HSBC Premier customers (min TRB RM300,000; no annual fee). Earns 10x Reward Points on overseas spend (+ 5x bonus if Premier criteria met, valid until 31 Dec 2026), 8x on contactless, 5x on selected online merchants (Lazada, Shopee, Grab, Zalora, Fave, Happy Fresh), 5x on groceries, and 1x on other retail. Valuation: 67,000 RP = RM100 (RM0.001493/point).",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas spend (10x RP base)",
+      "ratePercent": 1.493,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HSBC Reward Points",
+        "pointsPerMyr": 10,
+        "assumedMyrPerPoint": 0.001493
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "CONTACTLESS",
+      "categoryName": "Contactless spend (8x RP)",
+      "ratePercent": 1.1944,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HSBC Reward Points",
+        "pointsPerMyr": 8,
+        "assumedMyrPerPoint": 0.001493
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "contactlessOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Selected online merchants (5x RP)",
+      "ratePercent": 0.7465,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HSBC Reward Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.001493
+      },
+      "spendIncrementMyr": 1,
+      "merchantsInclude": [
+        "Lazada",
+        "Shopee",
+        "Grab",
+        "Zalora",
+        "Fave",
+        "Happy Fresh"
+      ],
+      "channels": {
+        "onlineOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Groceries (5x RP)",
+      "ratePercent": 0.7465,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HSBC Reward Points",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.001493
+      },
+      "spendIncrementMyr": 1,
+      "mccInclude": [
+        "5411"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail (1x RP)",
+      "ratePercent": 0.1493,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "HSBC Reward Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.001493
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.hsbc.com.my/credit-cards/products/premier-world-mastercard/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official HSBC Premier World Mastercard product page."
+    },
+    {
+      "url": "https://www.hsbc.com.my/credit-cards/compare/premier-world-mastercard/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official HSBC Premier World Mastercard compare page."
+    }
+  ]
+}

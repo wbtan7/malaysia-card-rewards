@@ -30,3 +30,7 @@ The [issuer card menu](https://www.bankrakyat.com.my/portal-main/article/credit-
 - [Visa Debit Card-i](https://www.bankrakyat.com.my/portal-main/article/visa-debit-card-i) — eligible Rizq account; see the [combined debit disclosure](https://www.bankrakyat.com.my/assets/documents/pds/PDS%20DEBIT%20%28ENG%29.pdf) for the product/account distinction.
 
 No separate prepaid product was verified in the issuer materials reviewed. Rewards-conversion programmes are not separate card products.
+
+## 2026-12-06 Catalog Completion
+
+- All 12 Bank Rakyat Credit Card-i products are issuer-verified against Bank Rakyat's PDS & T&Cs and merged into `cards/` (12/12 complete).

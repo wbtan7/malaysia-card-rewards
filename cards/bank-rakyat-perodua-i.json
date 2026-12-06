@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "bank-rakyat-perodua-i",
+  "cardName": "Bank Rakyat Perodua Credit Card-i",
+  "issuer": "Bank Rakyat",
+  "issuerId": "bankrakyat-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 1 Rakyat Reward Point per RM10 on eligible Shariah-compliant retail spend (cash conversion RM0.10 per 10 points = 0.1%).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Eligible Shariah-compliant retail (1 pt / RM10)",
+      "ratePercent": 0.1,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "Rakyat Rewards Points",
+        "pointsPerMyr": 0.1,
+        "assumedMyrPerPoint": 0.01
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "7995"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://brick.bankrakyat.com.my/assets/pdf/cc/PDS_CRE_CRD_%28ENG%29_V13.pdf",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Bank Rakyat Credit Card-i PDS."
+    },
+    {
+      "url": "https://www.bankrakyat.com.my/portal-main/article/customer-loyalty-programme",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Rakyat Rewards cash conversion rate (RM0.10 per 10 points)."
+    }
+  ]
+}

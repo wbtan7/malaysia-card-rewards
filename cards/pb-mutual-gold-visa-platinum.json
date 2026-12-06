@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "pb-mutual-gold-visa-platinum",
+  "cardName": "Mutual Gold-PB Visa Platinum Credit Card",
+  "issuer": "Public Bank",
+  "issuerId": "pbb-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "availability": "INVITATION_ONLY",
+  "notes": "By invitation only for Public Mutual fundholders. Earns unlimited 0.2% Cash MegaBonus on local and overseas retail purchases, plus an additional 0.3% Mutual Gold Cash Bonus accumulated annually and credited on the cardmember's birthday (capped RM100 for Mutual Gold or RM300 for Mutual Elite/Signature/Platinum/Prestige; annual birthday bonus not modeled in monthly cycle).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "All eligible local and overseas retail (0.2% unlimited)",
+      "ratePercent": 0.2,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pbebank.com/en/cards/our-cards/mutual-gold-pb-visa-platinum-credit-card/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Mutual Gold-PB Visa Platinum product page."
+    }
+  ]
+}
