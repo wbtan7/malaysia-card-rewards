@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "affin-bhpetrol-mastercard",
+  "cardName": "AFFIN BHPetrol Mastercard Credit Card",
+  "issuer": "AFFIN Bank",
+  "issuerId": "affin-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "tierBasis": "STATEMENT_BALANCE",
+  "notes": "Earns up to 10% cashback on weekends at BHPetrol (10% with previous balance RM3,000+, 5% below; 2% on weekdays), capped RM50/month, plus 1x AFFIN Rewards Point on other retail (20,000 pts = 1,000 Enrich = RM0.001/pt).",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "BHPetrol (10% weekends at RM3,000+ bal, 2% weekdays, cap RM50)",
+      "ratePercent": 10,
+      "weekdayRate": 2,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 50,
+      "minCycleSpend": 3000,
+      "lowerTierRate": 5,
+      "merchantsInclude": [
+        "BHPetrol"
+      ],
+      "mccInclude": [
+        "5541",
+        "5542"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other retail spend (1x AFFIN Rewards Point)",
+      "ratePercent": 0.1,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AFFIN Rewards Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.affinalways.com/affin-bank-bhpetrol",
+      "lastVerified": "2026-12-06",
+      "notes": "Official AFFIN BHPetrol Mastercard product page."
+    }
+  ]
+}

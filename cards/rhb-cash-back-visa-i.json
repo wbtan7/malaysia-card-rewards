@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "rhb-cash-back-visa-i",
+  "cardName": "RHB Cash Back Visa Credit Card-i",
+  "issuer": "RHB Islamic Bank",
+  "issuerId": "rhbi-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Up to 10% cashback on online dining/groceries/food delivery, up to 5% on petrol, dining, utilities & groceries (tiered by monthly spend, capped per category), and 0.2% on other retail.",
+  "rules": [
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Online dining & food delivery (up to 10%, cap RM20/mo)",
+      "ratePercent": 10,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 20,
+      "minCycleSpend": 2500,
+      "lowerTierRate": 5,
+      "mccInclude": [
+        "5812",
+        "5814"
+      ],
+      "channels": {
+        "onlineOnly": true
+      }
+    },
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Petrol (up to 5%, cap RM10/mo)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 10,
+      "minCycleSpend": 2500,
+      "lowerTierRate": 2,
+      "mccInclude": [
+        "5541",
+        "5542"
+      ]
+    },
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Groceries & Utilities (up to 5%, cap RM10/mo)",
+      "ratePercent": 5,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 10,
+      "minCycleSpend": 2500,
+      "lowerTierRate": 2,
+      "mccInclude": [
+        "5411",
+        "4814",
+        "4899",
+        "4900"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other retail spend (0.2% unlimited)",
+      "ratePercent": 0.2,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.rhbgroup.com/islamic/cards/credit-cards/rhb-visa-cash-back-credit-card-i/index.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official RHB Cash Back Credit Card product page."
+    }
+  ]
+}

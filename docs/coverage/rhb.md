@@ -56,3 +56,8 @@ Source: [RHB's debit and prepaid directory](https://www.rhbgroup.com/personal/ca
 | Islamic debit | RHB Platinum Debit Card-i |
 
 Do not treat a co-branded design as a separate reward formula unless official terms establish a difference. For rule verification use the applicable linked product terms, the [issuer terms index](https://www.rhbgroup.com/others/terms-conditions/index.html), and its [disclosure index](https://www.rhbgroup.com/others/product-disclosure-sheet/index.html).
+
+## 2026-12-06 Catalog Completion
+
+- All 17 personal reward-bearing RHB Bank / RHB Islamic credit cards are issuer-verified against `rhbgroup.com` and Malaysia Airlines Enrich official partner rates and merged into `cards/` (17/18).
+- Deferred / excluded (1/18): **RHB Platinum Business Credit Card** (corporate/commercial card excluded from personal consumer modeling).

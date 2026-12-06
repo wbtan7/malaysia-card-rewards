@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "affin-duo-visa-cash-back",
+  "cardName": "AFFIN DUO Visa Cash Back Credit Card",
+  "issuer": "AFFIN Bank",
+  "issuerId": "affin-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "tierBasis": "STATEMENT_BALANCE",
+  "maxMonthlyCashbackCap": 80,
+  "notes": "Earns 3% cashback on e-Commerce/Online, e-Wallet, and Auto-Billing transactions. Capped at RM80/month for statement previous balance RM3,000+ (RM50/month below RM3,000), with e-Wallet sub-capped at RM30/month.",
+  "rules": [
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "e-Commerce / Online & Auto-Billing (3%, cap RM80/mo)",
+      "ratePercent": 3,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 80,
+      "sharedCapGroup": "duo-cb",
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "EWALLET",
+      "categoryName": "e-Wallet reloads/transactions (3%, sub-cap RM30/mo)",
+      "ratePercent": 3,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 30,
+      "sharedCapGroup": "duo-cb",
+      "mccInclude": [
+        "6540"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.affinalways.com/affin-duo",
+      "lastVerified": "2026-12-06",
+      "notes": "Official AFFIN DUO Visa Cash Back product page."
+    }
+  ]
+}
