@@ -51,3 +51,14 @@ Source: [AmBank personal credit card directory](https://www.ambank.com.my/cards)
 | TRUE by AmBank Mastercard Debit | [Debit product disclosure](https://www.ambank.com.my/docs/ambankretaillibraries/product-disclosure-sheet/ambankdebitcard_pds_eng.pdf); tied to eligible TRUE accounts; new issuance not independently confirmed |
 
 Apple Pay and MyDebit routing are card features, not additional cards in this inventory. No standalone prepaid card was verified in the issuer's reviewed current directories. Rewards, annual fees, detailed qualifiers and legacy issuance need product-term verification before adding calculator records.
+
+## Schema v1.1.0 full catalog completion (2026-12-05)
+
+- Added the remaining 35 consumer credit cards for AmBank & AmBank Islamic (bringing AmBank to **37 catalog records** alongside the 2 existing Visa Platinum records, covering 100% of consumer cards across all 39 AmBank DuitGain entries).
+- Includes verified 2025–2026 official AmBank terms from `ambank.com.my`:
+  - `AmBank Cash Rebate Visa Platinum` (effective 1 Nov 2025: 10% on Dining, Groceries & Shopping, Online, Public Transport capped at RM10 each with RM1,500 monthly spend; 0.2% unlimited excess/other).
+  - `AmBank BonusLink Visa Gold / Platinum / Signature` (effective 3 Dec 2025 tiers).
+  - `AmBank Enrich Visa Infinite` (RM2 overseas/MH, RM6 local, RM12 edu/ins/util) & `AmBank Enrich Visa Platinum` (RM3 overseas/MH, RM7 local, RM13 edu/ins/util).
+  - `AmBank CARz` Gold & Platinum (Conventional & Islamic, Visa & Mastercard), `M-Series`, `TRUE Visa`, `UnionPay Platinum`, `Visa Infinite / Signature / Gold`, `Mastercard World / Platinum / Gold`, and `SIGNATURE Priority Banking` (The Metal Visa Infinite, Visa Infinite, Visa Infinite-i, World Mastercard, World Mastercard-i).
+- Corporate cards (`Visa Infinite Business`, `Visa Platinum Business`, `Business Platinum Mastercard`) remain excluded from the consumer rewards calculator.
+

@@ -1,0 +1,183 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "ambank-enrich-visa-platinum",
+  "cardName": "AmBank Enrich Visa Platinum Credit Card",
+  "issuer": "AmBank",
+  "issuerId": "ambank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Direct Enrich Points earn (valued at RM0.02/pt for comparison): RM3 = 1 Enrich Point overseas & on Malaysia Airlines; RM7 = 1 Enrich Point local retail & other airlines; RM13 = 1 Enrich Point on local education, insurance & utilities (capped at 8,000 Enrich Points per statement cycle).",
+  "rules": [
+    {
+      "categoryKey": "TRAVEL",
+      "categoryName": "Malaysia Airlines spend (1 Enrich Point per RM3)",
+      "ratePercent": 0.6666,
+      "rewardUnit": "MILES",
+      "pointsSpec": {
+        "pointName": "Enrich Points",
+        "pointsPerMyr": 0.3333,
+        "assumedMyrPerPoint": 0.02
+      },
+      "mccExclude": [
+        "0000",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "3100",
+        "4511"
+      ],
+      "merchantsInclude": [
+        "Malaysia Airlines",
+        "Enrich"
+      ]
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail (1 Enrich Point per RM3)",
+      "ratePercent": 0.6666,
+      "rewardUnit": "MILES",
+      "pointsSpec": {
+        "pointName": "Enrich Points",
+        "pointsPerMyr": 0.3333,
+        "assumedMyrPerPoint": 0.02
+      },
+      "mccExclude": [
+        "0000",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Local retail & other airlines (1 Enrich Point per RM7)",
+      "ratePercent": 0.2858,
+      "rewardUnit": "MILES",
+      "pointsSpec": {
+        "pointName": "Enrich Points",
+        "pointsPerMyr": 0.1429,
+        "assumedMyrPerPoint": 0.02
+      },
+      "mccExclude": [
+        "0000",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405",
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ],
+      "matchAllRetail": true
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Local education, insurance & utilities (1 Enrich Point per RM13, cap 8,000 pts)",
+      "ratePercent": 0.1538,
+      "rewardUnit": "MILES",
+      "pointsSpec": {
+        "pointName": "Enrich Points",
+        "pointsPerMyr": 0.0769,
+        "assumedMyrPerPoint": 0.02
+      },
+      "mccExclude": [
+        "0000",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "4814",
+        "4900",
+        "6300",
+        "5960",
+        "8211",
+        "8220",
+        "8241",
+        "8244",
+        "8249",
+        "8299"
+      ],
+      "monthlyCap": 160.0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ambank.com.my/cards/credit-cards/ambank-enrich-visa-platinum-credit-card",
+      "notes": "RM3 overseas & Malaysia Airlines = 1 Enrich Point; RM7 local & other airlines = 1 Enrich Point; RM13 local edu/ins/util = 1 Enrich Point (cap 8,000 pts/cycle).",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.ambank.com.my/docs/ambankretaillibraries/credit-cards-doc/terms-and-conditions/enrichvisacreditcardstnc.pdf",
+      "notes": "AmBank Enrich Visa Card Terms & Conditions (2026).",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

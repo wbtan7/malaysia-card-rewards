@@ -1,0 +1,175 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "ambank-bonuslink-visa-gold",
+  "cardName": "AmBank BonusLink Visa Gold Card",
+  "issuer": "AmBank",
+  "issuerId": "ambank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns BonusLink Points (100 BLP = RM1 reference): RM1 = 1 BLP on Shell & Parkson (bonus capped at 3,000 BLP/mo), RM2 = 1 BLP on local dining/grocery/shopping & overseas, RM8 = 1 BLP on other retail.",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Shell petrol & Parkson shopping (1 BLP/RM, cap 3,000 BLP/mo)",
+      "ratePercent": 1.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "BonusLink Points",
+        "pointsPerMyr": 1.0,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "0000",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5541",
+        "5542",
+        "5311"
+      ],
+      "merchantsInclude": [
+        "Shell",
+        "Parkson"
+      ],
+      "monthlyCap": 30.0
+    },
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Local dining, grocery, shopping & overseas (0.5 BLP/RM)",
+      "ratePercent": 0.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "BonusLink Points",
+        "pointsPerMyr": 0.5,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "0000",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5813",
+        "5814",
+        "5411",
+        "5422",
+        "5441",
+        "5451",
+        "5462",
+        "5499",
+        "5311",
+        "5611",
+        "5621",
+        "5631",
+        "5651",
+        "5661",
+        "5691",
+        "5944",
+        "5999"
+      ]
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail (0.5 BLP/RM)",
+      "ratePercent": 0.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "BonusLink Points",
+        "pointsPerMyr": 0.5,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "0000",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      }
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail (1 BLP per RM8)",
+      "ratePercent": 0.125,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "BonusLink Points",
+        "pointsPerMyr": 0.125,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "0000",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ambank.com.my/cards/credit-cards/ambank-bonuslink-visa-gold-card",
+      "notes": "RM1 = 1 BLP Shell & Parkson (cap 3,000 BLP), RM2 = 1 BLP dining/grocery/shopping/overseas, RM8 = 1 BLP other.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.ambank.com.my/announcements/2025/revision-in-the-features-of-ambank-bonuslink-visa-card",
+      "notes": "Effective 3 Dec 2025 BonusLink Visa card features.",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

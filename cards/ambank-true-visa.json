@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "ambank-true-visa",
+  "cardName": "AmBank TRUE Visa Card",
+  "issuer": "AmBank",
+  "issuerId": "ambank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 3% cash rebate on eligible online transactions capped at RM30 per month.",
+  "rules": [
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Eligible online retail cashback (3%, cap RM30/mo)",
+      "ratePercent": 3.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "0000",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      },
+      "monthlyCap": 30.0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ambank.com.my/cards/credit-cards/ambank-true-visa-card",
+      "notes": "3% cash rebate on eligible online transactions capped at RM30/month.",
+      "lastVerified": "2026-12-05"
+    }
+  ],
+  "maxMonthlyCashbackCap": 30.0
+}

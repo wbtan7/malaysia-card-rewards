@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "ambank-islamic-mastercard-gold",
+  "cardName": "AmBank Islamic Mastercard Gold Card-i",
+  "issuer": "AmBank Islamic",
+  "issuerId": "ambank-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 1X AmBonus Point per RM1 on eligible retail (no points on petrol or e-wallet reloads). Valued at RM50 credit = 32,000 AmBonus Points (RM0.0015625/pt).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Eligible retail spend (1X AmBonus Point/RM)",
+      "ratePercent": 0.1562,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AmBonus Points",
+        "pointsPerMyr": 1.0,
+        "assumedMyrPerPoint": 0.0015625
+      },
+      "mccExclude": [
+        "0000",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-mastercard-gold-card",
+      "notes": "1X AmBonus Point per RM1 retail.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambonusrewardsprogramtncengbm.pdf",
+      "notes": "AmBonus Rewards Program T&Cs.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+      "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}

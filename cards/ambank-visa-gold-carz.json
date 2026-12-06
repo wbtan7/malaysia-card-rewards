@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "ambank-visa-gold-carz",
+  "cardName": "AmBank Visa Gold CARz Card",
+  "issuer": "AmBank",
+  "issuerId": "ambank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Petrol cashback up to 3% (headline revolver rate; lower tier applies for full-balance payers) capped at RM80/card/month, plus 1X AmBonus Point on non-petrol eligible retail.",
+  "rules": [
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Petrol cashback (up to 3%, cap RM80/mo)",
+      "ratePercent": 3.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "0000",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "mccInclude": [
+        "5541",
+        "5542"
+      ],
+      "monthlyCap": 80.0
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Non-petrol eligible retail (1X AmBonus Point/RM)",
+      "ratePercent": 0.1562,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AmBonus Points",
+        "pointsPerMyr": 1.0,
+        "assumedMyrPerPoint": 0.0015625
+      },
+      "mccExclude": [
+        "0000",
+        "5541",
+        "5542",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ambank.com.my/cards/credit-cards/ambank-ambank-islamic-carz-gold-card",
+      "notes": "Up to 3% petrol cashback capped at RM80/month; 1X AmBonus Point on non-petrol retail.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/carztnc.pdf",
+      "notes": "AmBank CARz Card Terms & Conditions.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.ambank.com.my/docs/ambankretaillibraries/promotions-doc/ambonusrewards/ambonusrewardscatalogue.pdf",
+      "notes": "AmBonus redemption catalogue: RM50 credit = 32,000 points.",
+      "lastVerified": "2026-12-05"
+    }
+  ],
+  "maxMonthlyCashbackCap": 80.0
+}

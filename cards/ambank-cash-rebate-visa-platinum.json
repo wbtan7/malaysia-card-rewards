@@ -1,0 +1,189 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "ambank-cash-rebate-visa-platinum",
+  "cardName": "AmBank Cash Rebate Visa Platinum Card",
+  "issuer": "AmBank",
+  "issuerId": "ambank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Effective 1 November 2025: with RM1,500 minimum monthly spend, earns 10% cashback on Dining, Groceries & Shopping, Online, and Public Transport (capped at RM10 per category per month; subsequent spend beyond cap earns 0.2% unlimited), plus 0.2% unlimited on other eligible retail.",
+  "rules": [
+    {
+      "categoryKey": "DINING",
+      "categoryName": "Dining cashback (10% with RM1,500 spend, cap RM10/mo)",
+      "ratePercent": 10.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "0000",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "minCycleSpend": 1500.0,
+      "lowerTierRate": 0.2,
+      "monthlyCap": 10.0,
+      "mccInclude": [
+        "5811",
+        "5812",
+        "5813",
+        "5814"
+      ]
+    },
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "Groceries & shopping cashback (10% with RM1,500 spend, cap RM10/mo)",
+      "ratePercent": 10.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "0000",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "minCycleSpend": 1500.0,
+      "lowerTierRate": 0.2,
+      "monthlyCap": 10.0,
+      "mccInclude": [
+        "5411",
+        "5422",
+        "5441",
+        "5451",
+        "5462",
+        "5499",
+        "5311",
+        "5611",
+        "5621",
+        "5631",
+        "5651",
+        "5661",
+        "5691",
+        "5944",
+        "5999"
+      ]
+    },
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Online spend cashback (10% with RM1,500 spend, cap RM10/mo)",
+      "ratePercent": 10.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "0000",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "minCycleSpend": 1500.0,
+      "lowerTierRate": 0.2,
+      "monthlyCap": 10.0,
+      "matchAllRetail": true,
+      "channels": {
+        "onlineOnly": true
+      }
+    },
+    {
+      "categoryKey": "TRANSPORT",
+      "categoryName": "Public transport cashback (10% with RM1,500 spend, cap RM10/mo)",
+      "ratePercent": 10.0,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "0000",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "minCycleSpend": 1500.0,
+      "lowerTierRate": 0.2,
+      "monthlyCap": 10.0,
+      "mccInclude": [
+        "4111",
+        "4112",
+        "4121",
+        "4131"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail (0.2% unlimited)",
+      "ratePercent": 0.2,
+      "rewardUnit": "CASHBACK",
+      "mccExclude": [
+        "0000",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ambank.com.my/cards/credit-cards/ambank-cash-rebate-visa-platinum-card",
+      "notes": "Effective 1 Nov 2025: 10% cashback on Dining, Groceries & Shopping, Online, Public Transport (cap RM10 each) with RM1,500 monthly spend; 0.2% unlimited other/excess.",
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "url": "https://www.ambank.com.my/docs/ambankretaillibraries/terms-and-conditions/ambank-cash-rebate-platinum-card-tnc.pdf",
+      "notes": "Official Cash Rebate Terms & Conditions (Nov 2025).",
+      "lastVerified": "2026-12-05"
+    }
+  ],
+  "minMonthlySpend": 1500.0
+}

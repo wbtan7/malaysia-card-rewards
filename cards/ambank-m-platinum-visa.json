@@ -1,0 +1,85 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "ambank-m-platinum-visa",
+  "cardName": "AmBank M-Platinum Visa Card",
+  "issuer": "AmBank",
+  "issuerId": "ambank-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 3 BonusLink Points per RM20 retail spend and 2X (6 BLP per RM20) on overseas spend. Valued at 100 BLP = RM1.",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas retail (6 BonusLink Points per RM20 / 2X)",
+      "ratePercent": 0.3,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "BonusLink Points",
+        "pointsPerMyr": 0.3,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "0000",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "spendIncrementMyr": 20.0
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Eligible retail (3 BonusLink Points per RM20)",
+      "ratePercent": 0.15,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "BonusLink Points",
+        "pointsPerMyr": 0.15,
+        "assumedMyrPerPoint": 0.01
+      },
+      "mccExclude": [
+        "0000",
+        "6010",
+        "6011",
+        "6050",
+        "6051",
+        "6540",
+        "7995",
+        "8398",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399",
+        "9402",
+        "9405"
+      ],
+      "matchAllRetail": true,
+      "spendIncrementMyr": 20.0
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ambank.com.my/cards/credit-cards/ambank-m-platinum-card",
+      "notes": "3 BonusLink Points per RM20 spent (2X overseas).",
+      "lastVerified": "2026-12-05"
+    }
+  ]
+}
