@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "uob-lazada",
+  "cardName": "Lazada UOB Credit Card",
+  "issuer": "UOB",
+  "issuerId": "uob-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 10x UNIRM per RM1 on Lazada & Lazada Wallet spend and 1x UNIRM on other retail (20,000 UNIRM = 1,000 Enrich @ RM0.02/mile = RM0.001/pt).",
+  "rules": [
+    {
+      "categoryKey": "ONLINE",
+      "categoryName": "Lazada & Lazada Wallet spend (10x UNIRM)",
+      "ratePercent": 1.0,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 10,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "merchantsInclude": [
+        "Lazada",
+        "Lazada Wallet"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail (1x UNIRM)",
+      "ratePercent": 0.1,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.uob.com.my/personal/cards/credit-cards/lazada-uob-credit-card.page",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Lazada UOB Credit Card product page."
+    }
+  ]
+}

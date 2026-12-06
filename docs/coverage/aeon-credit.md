@@ -19,3 +19,8 @@ The [March 2026 credit card disclosure](https://myaeoncredit.com.my/wp-content/u
 - [AEON Member Plus Visa prepaid card](https://myaeoncredit.com.my/cards/prepaid-cards/) is distinct from the Member Plus credit cards.
 - [Touch 'n Go Zing Card](https://myaeoncredit.com.my/cards/other-cards/) is listed as a linked, auto-reloading card for supplementary holders, not a general-purpose network credit or debit card. Fresh issuance is not confirmed.
 - No separate debit card was verified in this review. AEON Bank's Visa Debit Card-i belongs to a separate issuer.
+
+## 2026-12-06 Catalog Completion
+
+- All 11 active reward-bearing AEON Credit cards are issuer-verified against `myaeoncredit.com.my` and merged into `cards/` (11/13).
+- Deferred / superseded (2/13): **AEON BiG Visa Gold** and **AEON BiG Visa Classic** have been consolidated into the **AEON Member Plus (AMP) Visa Gold & Classic** cards on `myaeoncredit.com.my/cards/credit-cards/`.

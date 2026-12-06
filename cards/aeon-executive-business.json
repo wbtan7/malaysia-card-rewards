@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "aeon-executive-business",
+  "cardName": "AEON Credit Executive Business Card",
+  "issuer": "AEON Credit Service",
+  "issuerId": "aeoncredit-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "CALENDAR",
+  "availability": "INVITATION_ONLY",
+  "notes": "By invitation only. Earns 1% cashback at AEON Stores & AEON BiG and 0.5% cashback on all other retail transactions.",
+  "rules": [
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "AEON Stores & AEON BiG (1% cashback)",
+      "ratePercent": 1,
+      "rewardUnit": "CASHBACK",
+      "merchantsInclude": [
+        "AEON",
+        "AEON BiG"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "All other retail transactions (0.5% cashback)",
+      "ratePercent": 0.5,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://myaeoncredit.com.my/cards/credit-cards/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official AEON Credit Service credit cards listing."
+    }
+  ]
+}

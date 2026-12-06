@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "uob-prvi-miles",
+  "cardName": "UOB PRVI Miles Card",
+  "issuer": "UOB",
+  "issuerId": "uob-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 5x UNIRM on overseas & travel spend and 1x UNIRM on other local retail (20,000 UNIRM = 1,000 Enrich @ RM0.02/mile = RM0.001/pt).",
+  "rules": [
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas spend (5x UNIRM)",
+      "ratePercent": 0.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "TRAVEL",
+      "categoryName": "Travel \u2014 airlines, hotels & travel agencies (5x UNIRM)",
+      "ratePercent": 0.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 5,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "mccInclude": [
+        "3000-3299",
+        "3501-3999",
+        "4511",
+        "4722",
+        "7011"
+      ],
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other local retail (1x UNIRM)",
+      "ratePercent": 0.1,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.uob.com.my/personal/cards/credit-cards/uob-prvi-miles-card.page",
+      "lastVerified": "2026-12-06",
+      "notes": "Official UOB PRVI Miles product page."
+    },
+    {
+      "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/uob.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Enrich conversion: 20,000 UNIRinggit = 1,000 Enrich Points."
+    }
+  ]
+}

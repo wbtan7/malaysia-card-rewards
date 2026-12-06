@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "uob-world-mastercard",
+  "cardName": "UOB World Mastercard",
+  "issuer": "UOB",
+  "issuerId": "uob-my",
+  "cardType": "CREDIT",
+  "network": "MASTERCARD",
+  "currency": "MYR",
+  "cycle": "STATEMENT",
+  "notes": "Earns 12x UNIRM on selected e-commerce & e-wallet reloads (Touch 'n Go, Boost, BigPay, iTunes \u2014 capped at RM300 spend per merchant/month) and 1x UNIRM on other retail (20,000 UNIRM = 1,000 Enrich @ RM0.02/mile = RM0.001/pt).",
+  "rules": [
+    {
+      "categoryKey": "EWALLET",
+      "categoryName": "Selected e-commerce & e-wallet reloads \u2014 TNG, Boost, BigPay, iTunes (12x UNIRM)",
+      "ratePercent": 1.2,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 12,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "monthlyCap": 14.4,
+      "merchantsInclude": [
+        "Touch 'n Go",
+        "Boost",
+        "BigPay",
+        "iTunes"
+      ],
+      "mccInclude": [
+        "6540"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail spend (1x UNIRM)",
+      "ratePercent": 0.1,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "UNIRinggit",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.001
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6010",
+        "6011",
+        "6012",
+        "6051",
+        "6540",
+        "7995",
+        "9211",
+        "9222",
+        "9223",
+        "9311",
+        "9399"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.uob.com.my/personal/cards/credit-cards/uob-world-mastercard.page",
+      "lastVerified": "2026-12-06",
+      "notes": "Official UOB World Mastercard product page."
+    },
+    {
+      "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/uob.html",
+      "lastVerified": "2026-12-06",
+      "notes": "Official Enrich conversion: 20,000 UNIRinggit = 1,000 Enrich Points."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "aeon-biker-infinite-visa",
+  "cardName": "AEON Biker Infinite Visa Card",
+  "issuer": "AEON Credit Service",
+  "issuerId": "aeoncredit-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "CALENDAR",
+  "maxMonthlyCashbackCap": 100,
+  "notes": "Total cashback capped at RM100/month. Earns 8% on motorcycle spare parts/accessories/services (MCC 5532/5533/5571, MYR), 8% on overseas foreign-currency spend, 2% on petrol (MCC 5541/5542, cap RM20/mo), 2% on insurance (MCC 5960/6300, cap RM20/mo), and 0.5% on other local MYR retail (excludes e-wallet top-ups).",
+  "rules": [
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Spare parts, accessories & motor services (8%)",
+      "ratePercent": 8,
+      "rewardUnit": "CASHBACK",
+      "mccInclude": [
+        "5532",
+        "5533",
+        "5571"
+      ]
+    },
+    {
+      "categoryKey": "OVERSEAS",
+      "categoryName": "Overseas foreign-currency spend (8%)",
+      "ratePercent": 8,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "channels": {
+        "overseasOnly": true
+      },
+      "currencyExclude": [
+        "MYR"
+      ]
+    },
+    {
+      "categoryKey": "PETROL",
+      "categoryName": "Petrol (2%, cap RM20/mo)",
+      "ratePercent": 2,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 20,
+      "mccInclude": [
+        "5541",
+        "5542"
+      ]
+    },
+    {
+      "categoryKey": "INSURANCE",
+      "categoryName": "Insurance (2%, cap RM20/mo)",
+      "ratePercent": 2,
+      "rewardUnit": "CASHBACK",
+      "monthlyCap": 20,
+      "mccInclude": [
+        "5960",
+        "6300"
+      ]
+    },
+    {
+      "categoryKey": "OTHER",
+      "categoryName": "Other MYR retail (0.5%)",
+      "ratePercent": 0.5,
+      "rewardUnit": "CASHBACK",
+      "matchAllRetail": true,
+      "mccExclude": [
+        "6540"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://myaeoncredit.com.my/aeon-cards/aeon-biker-infinite-visa-card/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official AEON Biker Infinite Visa product page."
+    }
+  ]
+}

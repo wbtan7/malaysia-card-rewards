@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/v1/card.schema.json",
+  "schemaVersion": "1.1.0",
+  "id": "aeon-classic-visa",
+  "cardName": "AEON Member Plus (AMP) Visa Classic Credit Card",
+  "issuer": "AEON Credit Service",
+  "issuerId": "aeoncredit-my",
+  "cardType": "CREDIT",
+  "network": "VISA",
+  "currency": "MYR",
+  "cycle": "CALENDAR",
+  "notes": "Earns 3x AEON Points at AEON Stores & AEON BiG and 1x AEON Point on other retail (200 AEON Points = RM1). Also offers 5% cashback on AEON Thank You Day (20th & 28th of each month).",
+  "rules": [
+    {
+      "categoryKey": "GROCERIES",
+      "categoryName": "AEON Stores & AEON BiG (3x AEON Points)",
+      "ratePercent": 1.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AEON Points",
+        "pointsPerMyr": 3,
+        "assumedMyrPerPoint": 0.005
+      },
+      "spendIncrementMyr": 1,
+      "merchantsInclude": [
+        "AEON",
+        "AEON BiG",
+        "MaxValu",
+        "Daiso",
+        "AEON Wellness"
+      ]
+    },
+    {
+      "categoryKey": "RETAIL",
+      "categoryName": "Other eligible retail (1x AEON Point)",
+      "ratePercent": 0.5,
+      "rewardUnit": "POINTS",
+      "pointsSpec": {
+        "pointName": "AEON Points",
+        "pointsPerMyr": 1,
+        "assumedMyrPerPoint": 0.005
+      },
+      "spendIncrementMyr": 1,
+      "matchAllRetail": true
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://myaeoncredit.com.my/aeon-cards/aeon-member-plus-visa-classic-credit-card/",
+      "lastVerified": "2026-12-06",
+      "notes": "Official AEON Credit Service product page (200 AEON Points = RM1)."
+    }
+  ]
+}

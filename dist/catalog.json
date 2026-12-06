@@ -1,9 +1,673 @@
 {
   "$schema": "../schema/v1/catalog.schema.json",
   "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-06T06:16:26Z",
-  "cardCount": 139,
+  "generatedAt": "2026-12-06T06:19:45Z",
+  "cardCount": 173,
   "cards": [
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "aeon-biker-gold-visa",
+      "cardName": "AEON Biker Gold Visa Card",
+      "issuer": "AEON Credit Service",
+      "issuerId": "aeoncredit-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "maxMonthlyCashbackCap": 50,
+      "notes": "Total cashback capped at RM50/month. Earns 5% on motorcycle spare parts/accessories/services (MCC 5532/5533/5571, MYR), 2% on petrol (MCC 5541/5542, cap RM15/mo), 2% on insurance (MCC 5960/6300, cap RM15/mo), and 0.5% on other local MYR retail (excludes e-wallet top-ups).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Spare parts, accessories & motor services (5%)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "mccInclude": [
+            "5532",
+            "5533",
+            "5571"
+          ]
+        },
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol (2%, cap RM15/mo)",
+          "ratePercent": 2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15,
+          "mccInclude": [
+            "5541",
+            "5542"
+          ]
+        },
+        {
+          "categoryKey": "INSURANCE",
+          "categoryName": "Insurance (2%, cap RM15/mo)",
+          "ratePercent": 2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15,
+          "mccInclude": [
+            "5960",
+            "6300"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other MYR retail (0.5%)",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6540"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://myaeoncredit.com.my/aeon-cards/aeon-biker-gold-visa-card/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official AEON Biker Gold Visa product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "aeon-biker-infinite-visa",
+      "cardName": "AEON Biker Infinite Visa Card",
+      "issuer": "AEON Credit Service",
+      "issuerId": "aeoncredit-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "maxMonthlyCashbackCap": 100,
+      "notes": "Total cashback capped at RM100/month. Earns 8% on motorcycle spare parts/accessories/services (MCC 5532/5533/5571, MYR), 8% on overseas foreign-currency spend, 2% on petrol (MCC 5541/5542, cap RM20/mo), 2% on insurance (MCC 5960/6300, cap RM20/mo), and 0.5% on other local MYR retail (excludes e-wallet top-ups).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Spare parts, accessories & motor services (8%)",
+          "ratePercent": 8,
+          "rewardUnit": "CASHBACK",
+          "mccInclude": [
+            "5532",
+            "5533",
+            "5571"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas foreign-currency spend (8%)",
+          "ratePercent": 8,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "currencyExclude": [
+            "MYR"
+          ]
+        },
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol (2%, cap RM20/mo)",
+          "ratePercent": 2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 20,
+          "mccInclude": [
+            "5541",
+            "5542"
+          ]
+        },
+        {
+          "categoryKey": "INSURANCE",
+          "categoryName": "Insurance (2%, cap RM20/mo)",
+          "ratePercent": 2,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 20,
+          "mccInclude": [
+            "5960",
+            "6300"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other MYR retail (0.5%)",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6540"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://myaeoncredit.com.my/aeon-cards/aeon-biker-infinite-visa-card/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official AEON Biker Infinite Visa product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "aeon-executive-business",
+      "cardName": "AEON Credit Executive Business Card",
+      "issuer": "AEON Credit Service",
+      "issuerId": "aeoncredit-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "availability": "INVITATION_ONLY",
+      "notes": "By invitation only. Earns 1% cashback at AEON Stores & AEON BiG and 0.5% cashback on all other retail transactions.",
+      "rules": [
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "AEON Stores & AEON BiG (1% cashback)",
+          "ratePercent": 1,
+          "rewardUnit": "CASHBACK",
+          "merchantsInclude": [
+            "AEON",
+            "AEON BiG"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "All other retail transactions (0.5% cashback)",
+          "ratePercent": 0.5,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://myaeoncredit.com.my/cards/credit-cards/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official AEON Credit Service credit cards listing."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "aeon-classic-mastercard",
+      "cardName": "AEON Member Plus (AMP) Mastercard Classic Credit Card",
+      "issuer": "AEON Credit Service",
+      "issuerId": "aeoncredit-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "notes": "Earns 3x AEON Points at AEON Stores & AEON BiG and 1x AEON Point on other retail (200 AEON Points = RM1). Also offers 5% cashback on AEON Thank You Day (20th & 28th of each month).",
+      "rules": [
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "AEON Stores & AEON BiG (3x AEON Points)",
+          "ratePercent": 1.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "merchantsInclude": [
+            "AEON",
+            "AEON BiG",
+            "MaxValu",
+            "Daiso",
+            "AEON Wellness"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1x AEON Point)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://myaeoncredit.com.my/cards/credit-cards/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official AEON Credit Service product page (200 AEON Points = RM1)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "aeon-gold-mastercard",
+      "cardName": "AEON Member Plus (AMP) Mastercard Gold Credit Card",
+      "issuer": "AEON Credit Service",
+      "issuerId": "aeoncredit-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "notes": "Earns 5% cashback on dining, 3x AEON Points at AEON Stores & AEON BiG, and 1x AEON Point on other retail (200 AEON Points = RM1). Also offers 8% cashback on AEON Thank You Day (20th & 28th of each month).",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining spend (5% cashback)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "AEON Stores & AEON BiG (3x AEON Points)",
+          "ratePercent": 1.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "merchantsInclude": [
+            "AEON",
+            "AEON BiG",
+            "MaxValu",
+            "Daiso",
+            "AEON Wellness"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1x AEON Point)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://myaeoncredit.com.my/aeon-cards/aeon-member-plus-mastercard-gold-credit-card/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official AEON Credit Service product page (200 AEON Points = RM1)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "aeon-platinum-mastercard",
+      "cardName": "AEON Member Plus (AMP) Mastercard Platinum Credit Card",
+      "issuer": "AEON Credit Service",
+      "issuerId": "aeoncredit-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "notes": "Earns 2% cashback on online spending, 6x AEON Points on overseas spend, 5x AEON Points at AEON Stores & AEON BiG, and 1x AEON Point on other retail (200 AEON Points = RM1). Also offers 10% cashback on AEON Thank You Day (20th & 28th of each month, capped RM100/month; date-of-month promo noted here).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (6x AEON Points)",
+          "ratePercent": 3.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 6,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "AEON Stores & AEON BiG (5x AEON Points)",
+          "ratePercent": 2.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "merchantsInclude": [
+            "AEON",
+            "AEON BiG",
+            "MaxValu",
+            "Daiso",
+            "AEON Wellness"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online spending (2% cashback)",
+          "ratePercent": 2,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1x AEON Point)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://myaeoncredit.com.my/aeon-cards/aeon-member-plus-mastercard-platinum-credit-card/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official AEON Credit Service product page (200 AEON Points = RM1)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "aeon-classic-visa",
+      "cardName": "AEON Member Plus (AMP) Visa Classic Credit Card",
+      "issuer": "AEON Credit Service",
+      "issuerId": "aeoncredit-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "notes": "Earns 3x AEON Points at AEON Stores & AEON BiG and 1x AEON Point on other retail (200 AEON Points = RM1). Also offers 5% cashback on AEON Thank You Day (20th & 28th of each month).",
+      "rules": [
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "AEON Stores & AEON BiG (3x AEON Points)",
+          "ratePercent": 1.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "merchantsInclude": [
+            "AEON",
+            "AEON BiG",
+            "MaxValu",
+            "Daiso",
+            "AEON Wellness"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1x AEON Point)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://myaeoncredit.com.my/aeon-cards/aeon-member-plus-visa-classic-credit-card/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official AEON Credit Service product page (200 AEON Points = RM1)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "aeon-gold-visa",
+      "cardName": "AEON Member Plus (AMP) Visa Gold Credit Card",
+      "issuer": "AEON Credit Service",
+      "issuerId": "aeoncredit-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "notes": "Earns 5% cashback on dining, 3x AEON Points at AEON Stores & AEON BiG, and 1x AEON Point on other retail (200 AEON Points = RM1). Also offers 8% cashback on AEON Thank You Day (20th & 28th of each month).",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining spend (5% cashback)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "AEON Stores & AEON BiG (3x AEON Points)",
+          "ratePercent": 1.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "merchantsInclude": [
+            "AEON",
+            "AEON BiG",
+            "MaxValu",
+            "Daiso",
+            "AEON Wellness"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1x AEON Point)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://myaeoncredit.com.my/aeon-cards/aeon-member-plus-visa-gold-credit-card/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official AEON Credit Service product page (200 AEON Points = RM1)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "aeon-platinum-visa",
+      "cardName": "AEON Member Plus (AMP) Visa Platinum Credit Card",
+      "issuer": "AEON Credit Service",
+      "issuerId": "aeoncredit-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "notes": "Earns 2% cashback on online spending, 6x AEON Points on overseas spend, 5x AEON Points at AEON Stores & AEON BiG, and 1x AEON Point on other retail (200 AEON Points = RM1). Also offers 10% cashback on AEON Thank You Day (20th & 28th of each month, capped RM100/month; date-of-month promo noted here).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (6x AEON Points)",
+          "ratePercent": 3.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 6,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          }
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "AEON Stores & AEON BiG (5x AEON Points)",
+          "ratePercent": 2.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "merchantsInclude": [
+            "AEON",
+            "AEON BiG",
+            "MaxValu",
+            "Daiso",
+            "AEON Wellness"
+          ]
+        },
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online spending (2% cashback)",
+          "ratePercent": 2,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          }
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1x AEON Point)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://myaeoncredit.com.my/aeon-cards/aeon-member-plus-visa-platinum-credit-card/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official AEON Credit Service product page (200 AEON Points = RM1)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "aeon-japan-club-kl",
+      "cardName": "Japan Club of Kuala Lumpur Credit Card",
+      "issuer": "AEON Credit Service",
+      "issuerId": "aeoncredit-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "notes": "Affinity card for Japan Club of Kuala Lumpur members. Earns 1x AEON Point per RM1 (200 AEON Points = RM1) plus 8% cashback at AEON Stores & AEON BiG on the 20th & 28th of each month.",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Eligible retail spend (1x AEON Point)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://myaeoncredit.com.my/cards/credit-cards/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official AEON Credit Service credit cards listing."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "aeon-motorcycle-association-gold-visa",
+      "cardName": "Motorcycle Association Affinity Gold Visa",
+      "issuer": "AEON Credit Service",
+      "issuerId": "aeoncredit-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "CALENDAR",
+      "notes": "Earns 0.7% cash rebate on Mforce transactions and 1x AEON Point per RM1 on other retail (200 AEON Points = RM1).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Mforce transactions (0.7% cash rebate)",
+          "ratePercent": 0.7,
+          "rewardUnit": "CASHBACK",
+          "merchantsInclude": [
+            "Mforce"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other eligible retail (1x AEON Point)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "AEON Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.005
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://myaeoncredit.com.my/aeon-cards/motorcycle-association-affinity-gold-visa/",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Motorcycle Association Affinity Gold Visa product page."
+        }
+      ]
+    },
     {
       "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
@@ -6154,6 +6818,160 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "cimb-cash-rebate-platinum",
+      "cardName": "CIMB Cash Rebate Platinum Credit Card",
+      "issuer": "CIMB",
+      "issuerId": "cimb-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Lifetime annual fee waived. Earns 5% cashback (at RM3,000+ monthly spend; 2% below RM3,000) on Groceries, Petrol, Cinema, Mobile & Utility Bill Payments via Standing Instruction, capped at RM30/month total; unlimited 0.2% cashback on other retail & online spend.",
+      "rules": [
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries, Petrol, Cinema & Standing Instruction Bills (5% at RM3,000+, 2% below, cap RM30)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 30,
+          "minCycleSpend": 3000,
+          "lowerTierRate": 2,
+          "mccInclude": [
+            "5411",
+            "5541",
+            "5542",
+            "7832",
+            "4814",
+            "4899",
+            "4900"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other retail & online spend (0.2% unlimited)",
+          "ratePercent": 0.2,
+          "rewardUnit": "CASHBACK",
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/cards/credit-card/cimb-cash-rebate-platinum-credit-card.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official CIMB Cash Rebate Platinum product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "cimb-e-credit-card",
+      "cardName": "CIMB e Credit Card",
+      "issuer": "CIMB",
+      "issuerId": "cimb-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 12x Bonus Points on eDAY (10th of every month) and selected e-wallet/online/auto-billing featured partners, and 1x Bonus Point on other retail spend (500 BP = RM1 = RM0.002/pt).",
+      "rules": [
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Selected online & e-wallet spend (up to 12x BP on eDAY / featured)",
+          "ratePercent": 2.4,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 12,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail spend (1x BP)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/cards/credit-card/cimb-e-credit-card.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official CIMB e Credit Card product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "cimb-petronas-visa-infinite-i",
       "cardName": "CIMB Petronas Visa Infinite-i",
@@ -6690,6 +7508,777 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "cimb-preferred-visa-infinite-i",
+      "cardName": "CIMB Preferred Visa Infinite-i Credit Card",
+      "issuer": "CIMB",
+      "issuerId": "cimb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "Shariah-compliant card exclusively for CIMB Preferred members. Earns 8x Bonus Points on Local Dining, Overseas spend, and Zakat payments, and 1x Bonus Point on other Shariah-compliant retail (500 BP = RM1 = RM0.002/pt).",
+      "rules": [
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Local dining (8x BP)",
+          "ratePercent": 1.6,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5814"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (8x BP)",
+          "ratePercent": 1.6,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail spend (1x BP)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/cards/credit-card/cimb-preferred-visa-infinite-i-credit-card.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official CIMB Preferred Visa Infinite-i product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "cimb-private-wealth-world-elite",
+      "cardName": "CIMB Private Wealth World Elite Credit Card",
+      "issuer": "CIMB",
+      "issuerId": "cimb-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "By invitation for CIMB Private Wealth clients. Earns 10x Bonus Points on Overseas, Airlines & Duty Free stores, 2x Bonus Points on other local spend, and 1x Bonus Point on Local Education, Insurance & Utilities (500 BP = RM1 = RM0.002/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (10x BP)",
+          "ratePercent": 2.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Airlines & Duty Free stores (10x BP)",
+          "ratePercent": 2.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "3000-3299",
+            "4511",
+            "5309"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "INSURANCE",
+          "categoryName": "Local Education, Insurance & Utilities (1x BP)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "4900",
+            "6300",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other local retail spend (2x BP)",
+          "ratePercent": 0.4,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/cards/credit-card/cimb-private-wealth-world-elite-credit-card.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official CIMB Private Wealth World Elite product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "cimb-travel-platinum",
+      "cardName": "CIMB Travel Platinum Credit Card",
+      "issuer": "CIMB",
+      "issuerId": "cimb-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "No annual fee. Earns 5x Bonus Points on Overseas, Airlines & Duty Free stores and 1x Bonus Point on other local retail (500 BP = RM1 = RM0.002/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (5x BP)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Airlines & Duty Free stores (5x BP)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "3000-3299",
+            "4511",
+            "5309"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other local retail spend (1x BP)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/cards/credit-card/cimb-travel-platinum-credit-card.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official CIMB Travel Platinum product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "cimb-travel-world",
+      "cardName": "CIMB Travel World Credit Card",
+      "issuer": "CIMB",
+      "issuerId": "cimb-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 8x Bonus Points on Overseas, Airlines & Duty Free stores, 2x Bonus Points on other local retail, and 1x Bonus Point on Local Education, Insurance & Utilities (500 BP = RM1 = RM0.002/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (8x BP)",
+          "ratePercent": 1.6,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Airlines & Duty Free stores (8x BP)",
+          "ratePercent": 1.6,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 8,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "3000-3299",
+            "4511",
+            "5309"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "INSURANCE",
+          "categoryName": "Local Education, Insurance & Utilities (1x BP)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "4900",
+            "6300",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other local retail spend (2x BP)",
+          "ratePercent": 0.4,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/cards/credit-card/cimb-travel-world-credit-card.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official CIMB Travel World product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "cimb-travel-world-elite",
+      "cardName": "CIMB Travel World Elite Credit Card",
+      "issuer": "CIMB",
+      "issuerId": "cimb-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 10x Bonus Points on Overseas, Airlines & Duty Free stores, 2x Bonus Points on other local retail, and 1x Bonus Point on Local Education, Insurance & Utilities (500 BP = RM1 = RM0.002/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (10x BP)",
+          "ratePercent": 2.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Airlines & Duty Free stores (10x BP)",
+          "ratePercent": 2.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "3000-3299",
+            "4511",
+            "5309"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "INSURANCE",
+          "categoryName": "Local Education, Insurance & Utilities (1x BP)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "4900",
+            "6300",
+            "8211",
+            "8220",
+            "8241",
+            "8244",
+            "8249",
+            "8299"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other local retail spend (2x BP)",
+          "ratePercent": 0.4,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/cards/credit-card/cimb-travel-world-elite-credit-card.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official CIMB Travel World Elite product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "cimb-visa-infinite",
+      "cardName": "CIMB Visa Infinite Credit Card",
+      "issuer": "CIMB",
+      "issuerId": "cimb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5x Bonus Points on Overseas & Dining spend and 1x Bonus Point on other retail (500 BP = RM1 = RM0.002/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (5x BP)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining spend (5x BP)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail spend (1x BP)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/cards/credit-card/cimb-visa-infinite-credit-card.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official CIMB Visa Infinite product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "cimb-visa-platinum",
       "cardName": "CIMB Visa Platinum Credit Card",
@@ -6744,6 +8333,228 @@
         }
       ],
       "issuerId": "cimb-my"
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "cimb-visa-signature",
+      "cardName": "CIMB Visa Signature Credit Card",
+      "issuer": "CIMB",
+      "issuerId": "cimb-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Free-for-life Visa Signature earning 5x Bonus Points on Overseas & Dining spend and 1x Bonus Point on other retail (500 BP = RM1 = RM0.002/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (5x BP)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining spend (5x BP)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail spend (1x BP)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/cards/credit-card/cimb-visa-signature-credit-card.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official CIMB Visa Signature product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "cimb-world-mastercard",
+      "cardName": "CIMB World Mastercard Credit Card",
+      "issuer": "CIMB",
+      "issuerId": "cimb-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5x Bonus Points on Overseas & Dining spend and 1x Bonus Point on other retail (500 BP = RM1 = RM0.002/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (5x BP)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining spend (5x BP)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail spend (1x BP)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "Bonus Points",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6050",
+            "6051",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399",
+            "9402",
+            "9405"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cimb.com.my/en/personal/day-to-day-banking/cards/credit-card/cimb-world-mastercard-credit-card.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official CIMB World Mastercard product page."
+        }
+      ]
     },
     {
       "$schema": "../schema/v1/card.schema.json",
@@ -12568,6 +14379,598 @@
     },
     {
       "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "uob-lazada",
+      "cardName": "Lazada UOB Credit Card",
+      "issuer": "UOB",
+      "issuerId": "uob-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 10x UNIRM per RM1 on Lazada & Lazada Wallet spend and 1x UNIRM on other retail (20,000 UNIRM = 1,000 Enrich @ RM0.02/mile = RM0.001/pt).",
+      "rules": [
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Lazada & Lazada Wallet spend (10x UNIRM)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "merchantsInclude": [
+            "Lazada",
+            "Lazada Wallet"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail (1x UNIRM)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/personal/cards/credit-cards/lazada-uob-credit-card.page",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Lazada UOB Credit Card product page."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "uob-evol",
+      "cardName": "UOB EVOL Card",
+      "issuer": "UOB",
+      "issuerId": "uob-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Effective 1 January 2026: earns 10% cashback on online spend (min RM1,000 monthly retail spend, capped RM15/month), 5% cashback on e-wallet top-ups (min RM1,000 monthly retail spend, capped RM15/month), 5x UNIRinggit on dining & entertainment, and 1x UNIRinggit on other retail (20,000 UNIRM = 1,000 Enrich @ RM0.02/mile = RM0.001/pt).",
+      "rules": [
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Online spend (10% cashback, min RM1,000 spend, cap RM15/mo)",
+          "ratePercent": 10,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15,
+          "minCycleSpend": 1000,
+          "matchAllRetail": true,
+          "channels": {
+            "onlineOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "EWALLET",
+          "categoryName": "e-Wallet top-ups (5% cashback, min RM1,000 spend, cap RM15/mo)",
+          "ratePercent": 5,
+          "rewardUnit": "CASHBACK",
+          "monthlyCap": 15,
+          "minCycleSpend": 1000,
+          "mccInclude": [
+            "6540"
+          ]
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining & entertainment (5x UNIRM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814",
+            "7832",
+            "7922",
+            "7929"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other retail spend (1x UNIRM)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/personal/cards/credit-cards/uob-evol-card.page",
+          "lastVerified": "2026-12-06",
+          "notes": "Official UOB EVOL Card product page (effective 1 Jan 2026 rates)."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/uob.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Enrich partner table: 20,000 UNIRinggit = 1,000 Enrich Points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "uob-ladys-classic",
+      "cardName": "UOB Lady's Classic Card",
+      "issuer": "UOB",
+      "issuerId": "uob-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 10x UNIRM on fashion (capped 8,000 UNIRM/month), 5x UNIRM on groceries MCC 5411 (capped 8,000 UNIRM/month), and 1x UNIRM on other retail (20,000 UNIRM = 1,000 Enrich @ RM0.02/mile = RM0.001/pt).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Fashion & beauty MCCs (10x UNIRM, cap 8,000 UNIRM/mo)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 8,
+          "mccInclude": [
+            "5094",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5697",
+            "5698",
+            "5699",
+            "5941",
+            "5944",
+            "5977"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries MCC 5411 (5x UNIRM, cap 8,000 UNIRM/mo)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 8,
+          "mccInclude": [
+            "5411"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other eligible retail (1x UNIRM)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/personal/cards/credit-cards/uob-ladys-card.page",
+          "lastVerified": "2026-12-06",
+          "notes": "Official UOB Lady's Card product page (Classic 8,000 UNIRM cap)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "uob-ladys-platinum",
+      "cardName": "UOB Lady's Platinum Card",
+      "issuer": "UOB",
+      "issuerId": "uob-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 10x UNIRM on fashion (capped 15,000 UNIRM/month), 5x UNIRM on groceries MCC 5411 (capped 15,000 UNIRM/month), and 1x UNIRM on other retail (20,000 UNIRM = 1,000 Enrich @ RM0.02/mile = RM0.001/pt).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Fashion & beauty MCCs (10x UNIRM, cap 15,000 UNIRM/mo)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 15,
+          "mccInclude": [
+            "5094",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5697",
+            "5698",
+            "5699",
+            "5941",
+            "5944",
+            "5977"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries MCC 5411 (5x UNIRM, cap 15,000 UNIRM/mo)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 15,
+          "mccInclude": [
+            "5411"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other eligible retail (1x UNIRM)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/personal/cards/credit-cards/uob-ladys-card.page",
+          "lastVerified": "2026-12-06",
+          "notes": "Official UOB Lady's Card product page (Platinum 15,000 UNIRM cap)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "uob-ladys-solitaire",
+      "cardName": "UOB Lady's Solitaire Card",
+      "issuer": "UOB",
+      "issuerId": "uob-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 10x UNIRM on fashion (capped 20,000 UNIRM/month), 5x UNIRM on groceries MCC 5411 (capped 20,000 UNIRM/month), 5x UNIRM on overseas/foreign-currency spend, and 1x UNIRM on other retail (20,000 UNIRM = 1,000 Enrich @ RM0.02/mile = RM0.001/pt).",
+      "rules": [
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Fashion & beauty MCCs (10x UNIRM, cap 20,000 UNIRM/mo)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 20,
+          "mccInclude": [
+            "5094",
+            "5611",
+            "5621",
+            "5631",
+            "5641",
+            "5651",
+            "5655",
+            "5661",
+            "5691",
+            "5697",
+            "5698",
+            "5699",
+            "5941",
+            "5944",
+            "5977"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "GROCERIES",
+          "categoryName": "Groceries MCC 5411 (5x UNIRM, cap 20,000 UNIRM/mo)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 20,
+          "mccInclude": [
+            "5411"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas & foreign-currency spend (5x UNIRM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "currencyExclude": [
+            "MYR"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "OTHER",
+          "categoryName": "Other eligible retail (1x UNIRM)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/personal/cards/credit-cards/uob-ladys-card.page",
+          "lastVerified": "2026-12-06",
+          "notes": "Official UOB Lady's Card product page (Solitaire 20,000 UNIRM cap + 5x overseas)."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
       "schemaVersion": "1.0.0",
       "id": "uob-one-classic",
       "cardName": "UOB One Classic",
@@ -12978,6 +15381,877 @@
           "notes": "RM1,500 statement-month eligible spend unlocks 10%, capped RM15 each for petrol, selected grocers, dining and Grab. Below threshold: 0.2%.",
           "lastVerified": "2026-11-07",
           "contentHash": null
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "uob-preferred",
+      "cardName": "UOB Preferred Card",
+      "issuer": "UOB",
+      "issuerId": "uob-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 10x UNIRM on streaming platforms (Netflix, Amazon Prime, HBO Max, YouTube Premium), 5x UNIRM on dining, entertainment & groceries, 3x UNIRM on petrol & recurring transactions, and 1x UNIRM on other local retail (20,000 UNIRM = 1,000 Enrich @ RM0.02/mile = RM0.001/pt).",
+      "rules": [
+        {
+          "categoryKey": "ONLINE",
+          "categoryName": "Streaming platforms — Netflix, Amazon Prime, HBO Max, YouTube Premium (10x UNIRM)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "merchantsInclude": [
+            "Netflix",
+            "Amazon Prime",
+            "HBO Max",
+            "YouTube Premium"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining, entertainment & groceries (5x UNIRM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5411",
+            "5811",
+            "5812",
+            "5813",
+            "5814",
+            "7832",
+            "7922"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "PETROL",
+          "categoryName": "Petrol & recurring transactions (3x UNIRM)",
+          "ratePercent": 0.3,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 3,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5541",
+            "5542"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other local retail (1x UNIRM)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/personal/cards/credit-cards/uob-preferred-card.page",
+          "lastVerified": "2026-12-06",
+          "notes": "Official UOB Preferred Card product page (10x/5x/3x/1x UNIRM)."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/uob.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Enrich partner table: 20,000 UNIRinggit = 1,000 Enrich Points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "uob-privilege-banking-visa-infinite",
+      "cardName": "UOB Privilege Banking Visa Infinite Card",
+      "issuer": "UOB",
+      "issuerId": "uob-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "Exclusively for UOB Privilege Banking clients. Earns 10x UNIRM on overseas spend, 5x UNIRM on dining, and 1x UNIRM on other retail. Official Enrich conversion: 10,000 UNIRM = 1,000 Enrich Points @ RM0.02/mile (RM0.002/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (10x UNIRM)",
+          "ratePercent": 2.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining spend (5x UNIRM)",
+          "ratePercent": 1.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other retail spend (1x UNIRM)",
+          "ratePercent": 0.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/privilegebanking/banking/card-visa-infinite.page",
+          "lastVerified": "2026-12-06",
+          "notes": "Official UOB Privilege Banking Visa Infinite product page."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/uob.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Enrich conversion: 10,000 UNIRinggit = 1,000 Enrich Points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "uob-prvi-miles",
+      "cardName": "UOB PRVI Miles Card",
+      "issuer": "UOB",
+      "issuerId": "uob-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 5x UNIRM on overseas & travel spend and 1x UNIRM on other local retail (20,000 UNIRM = 1,000 Enrich @ RM0.02/mile = RM0.001/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (5x UNIRM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Travel — airlines, hotels & travel agencies (5x UNIRM)",
+          "ratePercent": 0.5,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "3000-3299",
+            "3501-3999",
+            "4511",
+            "4722",
+            "7011"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other local retail (1x UNIRM)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/personal/cards/credit-cards/uob-prvi-miles-card.page",
+          "lastVerified": "2026-12-06",
+          "notes": "Official UOB PRVI Miles product page."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/uob.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Enrich conversion: 20,000 UNIRinggit = 1,000 Enrich Points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "uob-prvi-miles-elite",
+      "cardName": "UOB PRVI Miles Elite Card",
+      "issuer": "UOB",
+      "issuerId": "uob-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 10x UNIRM on overseas spend (12x in Singapore, Thailand, Vietnam & Indonesia — 4-country subset noted here), 5x UNIRM on airlines, and 1x UNIRM on local retail. Official Enrich/KrisFlyer/Asia Miles conversion: 12,000 UNIRM = 1,000 miles @ RM0.02/mile (RM0.001667/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (10x UNIRM; 12x in SG/TH/VN/ID)",
+          "ratePercent": 1.667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "TRAVEL",
+          "categoryName": "Airlines spend (5x UNIRM)",
+          "ratePercent": 0.8335,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "3000-3299",
+            "4511"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local retail spend (1x UNIRM)",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/personal/cards/credit-cards/uob-prvi-miles-elite-card.page",
+          "lastVerified": "2026-12-06",
+          "notes": "Official UOB PRVI Miles Elite product page."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/uob.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Enrich conversion: 12,000 UNIRinggit = 1,000 Enrich Points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "uob-visa-infinite",
+      "cardName": "UOB Visa Infinite Card",
+      "issuer": "UOB",
+      "issuerId": "uob-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 10x UNIRM on overseas spend, 5x UNIRM on dining, and 1x UNIRM on other retail. Official Enrich conversion: 12,000 UNIRM = 1,000 Enrich Points @ RM0.02/mile (RM0.001667/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (10x UNIRM)",
+          "ratePercent": 1.667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining spend (5x UNIRM)",
+          "ratePercent": 0.8335,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other retail spend (1x UNIRM)",
+          "ratePercent": 0.1667,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001667
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/personal/cards/credit-cards/uob-visa-infinite-card.page",
+          "lastVerified": "2026-12-06",
+          "notes": "Official UOB Visa Infinite product page."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/uob.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Enrich conversion: 12,000 UNIRinggit = 1,000 Enrich Points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "uob-visa-infinite-metal",
+      "cardName": "UOB Visa Infinite Metal Card",
+      "issuer": "UOB",
+      "issuerId": "uob-my",
+      "cardType": "CREDIT",
+      "network": "VISA",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "By invitation only. Earns 10x UNIRM on overseas spend, 5x UNIRM on dining, and 1x UNIRM on other retail. Official Enrich conversion: 5,000 UNIRM = 1,000 Enrich Points @ RM0.02/mile (RM0.004/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (10x UNIRM)",
+          "ratePercent": 4.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 10,
+            "assumedMyrPerPoint": 0.004
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "DINING",
+          "categoryName": "Dining spend (5x UNIRM)",
+          "ratePercent": 2.0,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 5,
+            "assumedMyrPerPoint": 0.004
+          },
+          "spendIncrementMyr": 1,
+          "mccInclude": [
+            "5811",
+            "5812",
+            "5813",
+            "5814"
+          ],
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other retail spend (1x UNIRM)",
+          "ratePercent": 0.4,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.004
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/personal/cards/credit-cards/uob-visa-infinite-metal-card.page",
+          "lastVerified": "2026-12-06",
+          "notes": "Official UOB Visa Infinite Metal product page."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/uob.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Enrich conversion: 5,000 UNIRinggit = 1,000 Enrich Points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "uob-world-mastercard",
+      "cardName": "UOB World Mastercard",
+      "issuer": "UOB",
+      "issuerId": "uob-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "notes": "Earns 12x UNIRM on selected e-commerce & e-wallet reloads (Touch 'n Go, Boost, BigPay, iTunes — capped at RM300 spend per merchant/month) and 1x UNIRM on other retail (20,000 UNIRM = 1,000 Enrich @ RM0.02/mile = RM0.001/pt).",
+      "rules": [
+        {
+          "categoryKey": "EWALLET",
+          "categoryName": "Selected e-commerce & e-wallet reloads — TNG, Boost, BigPay, iTunes (12x UNIRM)",
+          "ratePercent": 1.2,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 12,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "monthlyCap": 14.4,
+          "merchantsInclude": [
+            "Touch 'n Go",
+            "Boost",
+            "BigPay",
+            "iTunes"
+          ],
+          "mccInclude": [
+            "6540"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Other eligible retail spend (1x UNIRM)",
+          "ratePercent": 0.1,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.001
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/personal/cards/credit-cards/uob-world-mastercard.page",
+          "lastVerified": "2026-12-06",
+          "notes": "Official UOB World Mastercard product page."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/uob.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Enrich conversion: 20,000 UNIRinggit = 1,000 Enrich Points."
+        }
+      ]
+    },
+    {
+      "$schema": "../schema/v1/card.schema.json",
+      "schemaVersion": "1.1.0",
+      "id": "uob-zenith",
+      "cardName": "UOB Zenith Card",
+      "issuer": "UOB",
+      "issuerId": "uob-my",
+      "cardType": "CREDIT",
+      "network": "MASTERCARD",
+      "currency": "MYR",
+      "cycle": "STATEMENT",
+      "availability": "INVITATION_ONLY",
+      "notes": "By invitation only. Earns 2x UNIRM on overseas spend and 1x UNIRM on local retail spend (plus annual spend/relationship bonus points). Official Enrich conversion: 7,400 UNIRM = 1,000 Enrich Points @ RM0.02/mile (RM0.002703/pt).",
+      "rules": [
+        {
+          "categoryKey": "OVERSEAS",
+          "categoryName": "Overseas spend (2x UNIRM)",
+          "ratePercent": 0.5406,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 2,
+            "assumedMyrPerPoint": 0.002703
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "channels": {
+            "overseasOnly": true
+          },
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        },
+        {
+          "categoryKey": "RETAIL",
+          "categoryName": "Local retail spend (1x UNIRM)",
+          "ratePercent": 0.2703,
+          "rewardUnit": "POINTS",
+          "pointsSpec": {
+            "pointName": "UNIRinggit",
+            "pointsPerMyr": 1,
+            "assumedMyrPerPoint": 0.002703
+          },
+          "spendIncrementMyr": 1,
+          "matchAllRetail": true,
+          "mccExclude": [
+            "6010",
+            "6011",
+            "6012",
+            "6051",
+            "6540",
+            "7995",
+            "9211",
+            "9222",
+            "9223",
+            "9311",
+            "9399"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uob.com.my/personal/cards/credit-cards/uob-zenith-mastercard.page",
+          "lastVerified": "2026-12-06",
+          "notes": "Official UOB Zenith Card product page."
+        },
+        {
+          "url": "https://enrich.malaysiaairlines.com/en/partners/financial-services/uob.html",
+          "lastVerified": "2026-12-06",
+          "notes": "Official Enrich conversion: 7,400 UNIRinggit = 1,000 Enrich Points."
         }
       ]
     },
